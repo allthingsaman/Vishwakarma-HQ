@@ -1,0 +1,117 @@
+# SH-001: The Vishwakarma website
+
+- **Status:** waiting for yes
+- **Project:** all six (ClipKaro, PostKaro, EditKaro, DesignKaro, Vidur, Tulika AI). The website shows them; it changes
+  none of their code. It is a new repo of its own, designed and built with DesignKaro.
+- **Kind:** feature (a new website)
+- **Size:** big, in three phases, one window each, then the publish
+- **Asked:** 18 Dec 2026, a message in the chat
+- **Choices:** 18 Dec 2026, "go with your picks" (the picks are under "What was decided")
+- **Approved:** <date and your words, when you say yes>
+- **Spec:** [spec.md](spec.md)
+
+## What you want
+In your words (18 Dec 2026):
+- "Make a branding page … to showcase all of our Vishwakarma project, because all of its project live mostly in
+  Claude Code. Only Post Karo has a web interface. Apart from that, all of us are just skills. So we need a web
+  interface to showcase these things."
+- "Don't make it only a single page. Keep it a contact us page as well."
+- "The branding page should be feature rich. It should look whole on different level."
+- "Use the bestest skills from design karo … I want this to be visual treat. If anyone has clicked on the link and
+  come here, he should be eager to read the whole thing, eager to explore this website."
+- "Use motion graphics and all to make it feature rich."
+- "If you need a mascot or animation on Vishwakarma as well, you can tell me … if I can just prompt it and some free
+  tool can generate some animation."
+
+## What was decided (your "go with your picks", 18 Dec 2026)
+1. **The idea:** Vishwakarma is the divine architect, so the site is the architect's blueprint: a deep blueprint navy,
+   chalk-white line drawings, and one sunshine yellow. The colours come from your mascots (the royal-blue bluebirds
+   with yellow beaks and shoes, Vidur's navy).
+2. **What visitors remember:** one video's journey through the family, played as they scroll. Vidur suggests the
+   idea, EditKaro edits it, ClipKaro cuts the clips, PostKaro posts them, and the numbers come back to Vidur. Shown
+   with real screenshots and real output, never mock-ups.
+3. **Pages:** Home (the branding page), Contact, a 404 page, then one page per tool (six; Tulika's page asks people to
+   help build it).
+4. **Motion:** DesignKaro's top level, "cinematic". Motion plays once and stops: nothing floats or loops forever.
+   Every page is complete for people who turn motion off, and with JavaScript off.
+5. **Phones first:** most visitors will come from Instagram and Telegram. The big scroll story is for laptops; phones
+   get the same journey in a lighter form.
+6. **Who it is for:** first, creators and builders, who should try a tool (on GitHub). Second, people who can help:
+   someone who can back Tulika AI, a collaborator, or a company that wants to work with you.
+7. **The address:** a new public repo `vishwakarma`, served free by GitHub Pages at
+   `https://allthingsaman.github.io/vishwakarma/`. A custom domain costs money: your call, later.
+8. **Contact:** a form through Web3Forms (free for 250 messages a month), which sends each message to your inbox.
+   Also on the page: the e-mail already shown on `allthingsaman.github.io`, your GitHub and your LinkedIn.
+9. **Language:** English, with Hindi headings and names (विश्वकर्मा). A full Hindi version later.
+10. **You on the page:** "Built by one creator", with your name and GitHub. A photo of you and two or three lines in
+    your own words go there if you give them; without them, the section is text only.
+11. **Real material:** clips already posted on your channels may play in the opening; the code-made Hindi map film
+    from Tulika's Phase 0 may be shown. You see the list of clips before anything goes online.
+12. **Vidur's picture** stays a painting: the elder among the birds.
+13. **Vishwakarma's own mascot is a hamsa** (the swan or goose he rides in his most common picture), so the family
+    stays a family of birds and nobody draws a god as a cartoon. The site's logo is a hamsa drawn in the architect's
+    lines, made by code.
+
+## What only you can give
+Each can come at any point; until it comes, the site shows a clearly marked gap (never something made up).
+1. **Two mascot stickers**, made in the same tool as the bluebirds, with the ClipKaro bluebird attached as the
+   reference picture:
+   - **The hamsa:** *Sticker illustration in exactly the same style as the attached bluebird sticker (thick white
+     die-cut outline, bold black lines, glossy cartoon shading, royal blue and sunshine yellow accents). A friendly
+     white hamsa (Indian swan) as the master architect of a team of birds: a brass drafting compass in one wing, a
+     rolled blue blueprint under the other, a small yellow pencil behind its head. Full body, centred, transparent
+     background, no text.*
+   - **Tulika AI:** *Same sticker style as the attached bluebird. The same bluebird as a painter: a big paintbrush
+     whose wet stroke turns into a film strip with small scenes (a map, a comic panel, mountains), a small yellow
+     beret, blue and yellow paint splashes. Full body, transparent background, no text.*
+2. **The Web3Forms key:** sign up at web3forms.com with the e-mail that should receive the messages; the key comes by
+   e-mail. It is made to sit in a public page, so it is not a secret.
+3. **Your LinkedIn link**, and (optional) a photo of you and two or three lines in your own words.
+4. **Your yes on the clips** that play on the site (Claude shows you a sheet of them).
+5. **At the publish:** create the empty public repo `vishwakarma` on github.com, say "push", then turn on Pages
+   (the repo's Settings, Pages, branch `main`, folder `/ (root)`).
+6. **Optional, any time:** if you want the mascots to really move (a wave, a flap), make a 4-second clip of each
+   sticker on a flat green background with a free image-to-video tool. Claude cuts the background out and makes it
+   play once when the visitor reaches it.
+
+## Why
+- Five of the six tools live inside Claude Code as skills. Only PostKaro has screens of its own. Someone who opens a
+  link has nothing to look at except GitHub pages of text and GIFs.
+- This repo's front page is a good map, but it is a document. A pitch needs a place people want to explore.
+- Tulika AI needs resources that aren't there yet. A page that shows what Phase 0 already made, and asks for help, is
+  the way to find them.
+
+## Done when
+1. On the laptop, the site opens with Home, Contact and 404 (phases 1 and 2), then the six tool pages (phase 3).
+2. `node ~/.claude/skills/designkaro/scripts/dk.mjs check <the site's folder>` says 0 FAIL, and every WARN is fixed
+   or has its reason written next to it.
+3. `node ~/.claude/skills/designkaro/scripts/dk.mjs shots <the site's folder>` leaves no browser finding open on any
+   page: no sideways scroll down to 360 px, nothing running into anything, contrast, broken pictures, console errors,
+   pinned stages that never move, a scroll left locked. With motion off, and with JavaScript off, every page is still
+   complete.
+4. Every picture, number and sentence is real: from the repos, VISION.md, the projects' pages here, or your words.
+   No channel numbers or earnings. No names of other creators, channels or rival tools. Gaps are marked and listed.
+5. The versions shown are the real latest ones, read live from GitHub, with the version at build time as the
+   fallback.
+6. The first screen is ready in about 1 MB, before the videos load, and each video is about 1.5 MB or less
+   (targets, measured in phase 2).
+7. A fresh reviewer who sees only the screenshots and the brief finds nothing generic left (DesignKaro's review),
+   and you have looked at it on your laptop and your phone.
+8. A test message sent from the Contact page reaches your inbox (you confirm).
+9. Nothing is pushed until you say so. After the push and Pages, the site answers at
+   `https://allthingsaman.github.io/vishwakarma/`, and this repo's front page and each project's page here link to it.
+
+## The way back
+The site is a new folder and a new repo. Nothing in the six projects changes. To take it offline: turn off Pages in
+the repo's settings, or make the repo private. The links to it in this repo go with one commit.
+
+## Not in this task
+- A custom domain (it costs money: your call, later).
+- A full Hindi version of the site.
+- Visitor counting (analytics).
+- Contact messages arriving on Telegram through Vidur (Web3Forms sends to e-mail only on the free plan).
+- A blog or news page.
+- Mascot clips that move: built in phase 3 only if you have made them by then; otherwise a small task later.
+
+## Result
+<Filled when done: the date, the commits (in the site's repo), what came out different from the spec, what to watch.>

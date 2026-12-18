@@ -53,3 +53,9 @@ task here (TA-001 onwards), split into one window per piece.
 | ID | Task | Kind | Status |
 |---|---|---|---|
 | | No tasks yet. | | |
+
+## Shared tasks
+
+| ID | Task | Projects | Status |
+|---|---|---|---|
+| SH-001 | [The Vishwakarma website](../shared/tasks/pending/001-vishwakarma-website/task.md) | all six | waiting for yes |

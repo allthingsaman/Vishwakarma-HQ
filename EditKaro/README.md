@@ -44,3 +44,9 @@ EditKaro's.
 EK-001 to EK-007 came from the owner's review of a benchmark re-edit (15 Dec 2026). EK-008 and EK-009 were Claude's
 ideas, approved by the owner. EK-010 to EK-012 were the owner's ideas of 16 Dec 2026, built in phases, one window
 each. EK-013 was his idea of 17 Dec 2026, before a release.
+
+## Shared tasks
+
+| ID | Task | Projects | Status |
+|---|---|---|---|
+| SH-001 | [The Vishwakarma website](../shared/tasks/pending/001-vishwakarma-website/task.md) | all six | waiting for yes |

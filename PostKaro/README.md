@@ -22,3 +22,9 @@ EditKaro make the videos; PostKaro gives every clip its title and caption for ea
 | | No tasks yet. | | |
 
 Work before December 2026 is recorded in PostKaro's release pages on GitHub.
+
+## Shared tasks
+
+| ID | Task | Projects | Status |
+|---|---|---|---|
+| SH-001 | [The Vishwakarma website](../shared/tasks/pending/001-vishwakarma-website/task.md) | all six | waiting for yes |

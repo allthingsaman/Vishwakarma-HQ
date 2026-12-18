@@ -21,3 +21,9 @@ advice from real numbers, never flattery.
 | | No tasks yet. | | |
 
 Work before December 2026 is recorded in Vidur's `CHANGELOG.md` and `docs/roadmap.md`.
+
+## Shared tasks
+
+| ID | Task | Projects | Status |
+|---|---|---|---|
+| SH-001 | [The Vishwakarma website](../shared/tasks/pending/001-vishwakarma-website/task.md) | all six | waiting for yes |

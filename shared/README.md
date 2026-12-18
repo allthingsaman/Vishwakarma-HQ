@@ -10,4 +10,4 @@ A shared task is built in one window per project, in the order its spec gives, e
 
 | ID | Task | Projects | Status |
 |---|---|---|---|
-| | No tasks yet. | | |
+| SH-001 | [The Vishwakarma website](tasks/pending/001-vishwakarma-website/task.md) | all six (it shows them; its code is a new repo) | waiting for yes |

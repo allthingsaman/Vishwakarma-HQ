@@ -22,3 +22,9 @@ released on 18 Dec 2026, built before this repo existed, so they have no task.
 | | No tasks yet. | | |
 
 Work before December 2026 is recorded in DesignKaro's `CHANGELOG.md`.
+
+## Shared tasks
+
+| ID | Task | Projects | Status |
+|---|---|---|---|
+| SH-001 | [The Vishwakarma website](../shared/tasks/pending/001-vishwakarma-website/task.md) | all six | waiting for yes |
