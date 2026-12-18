@@ -1,6 +1,6 @@
 # SH-001: The Vishwakarma website
 
-- **Status:** approved
+- **Status:** building: phases 1, 2 and 3 done; the publish waits for your word
 - **Project:** all six (ClipKaro, PostKaro, EditKaro, DesignKaro, Vidur, Tulika AI). The website shows them; it changes
   none of their code. It is a new repo of its own, designed and built with DesignKaro.
 - **Kind:** feature (a new website)
@@ -147,3 +147,27 @@ the repo's settings, or make the repo private. The links to it in this repo go w
 - The fresh-eyes review said "fix"; the fixes are in (`c26e2cb`), listed under "Changes while building" in the spec.
 - Still to come from you: the Web3Forms key, the LinkedIn link, the hamsa and Tulika stickers, your photo (if you
   want one in "Built by").
+
+**Phase 3, done 18 Dec 2026** (same repo, branch `develop`, local; GitHub has no `vishwakarma` repo yet):
+- The six tool pages (`a9414a5`): ClipKaro, EditKaro, PostKaro, Vidur, DesignKaro and Tulika AI. Each has its mascot
+  (it travels from its card on Home), its line and live version, "Get it" with the real install lines and a copy
+  button, "See it work" from its README, "How it works", "What comes next", and the previous and next tool.
+  DesignKaro's page has the two before-and-after dividers; Tulika's has its phases and "Help build it".
+- One script makes all six (`tools/make-tool-pages.py`): change a tool's text there, not in its page.
+- Home's cards and every footer now link to the tool pages; `sitemap.xml` and `robots.txt` are in.
+- Different from the spec (each is under "Changes while building" in the spec): Vidur's report panels are blurred
+  below the first lines, because they show channel numbers; EditKaro's posters show the edit, not your face;
+  "How it works" is on every page, written from each README.
+- Checks: `dk check` 0 FAIL, 0 WARN (13 allowed, each with its reason in the code); `dk shots` on all nine pages
+  0 FAIL. The WARNs that stay: R15 on Home (as in phase 2) and R19 (the local server's cache header). Browser tests:
+  the divider (keys, the glide, drag, "reduce motion"), the copy buttons (copied text is exact; if the clipboard is
+  refused the line is selected), every local link and file on all ten pages, and every GitHub link.
+- The fresh-eyes review said "fix". Fixed (`000e71d`): ClipKaro's first film opens on a full picture; the previous and
+  next links run in a line (ClipKaro has no "Before it", Tulika AI no "Next"); PostKaro says to install ClipKaro
+  first; the blurred Vidur panels carry a "Numbers blurred" tag. Checked and left as they are, with the reason: the
+  "tiny text" (measured: 17 to 24 px, captions 14 px, light on navy; the reviewer judged from shrunken sheets); the
+  "empty boxes with JavaScript off" (a real browser with JavaScript off shows every picture; only the check's
+  screenshot missed them); the install line one tap below the first screen (the "Get" button goes to it, with what
+  it needs beside it); and the same page plan for all six (on purpose: one family, one layout).
+- Still to come from you: the hamsa and Tulika stickers, the Web3Forms key, the LinkedIn link, your photo (optional),
+  your look on the laptop and phone, then the publish (create the repo `vishwakarma`; see the spec's publish steps).

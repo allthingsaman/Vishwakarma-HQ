@@ -306,8 +306,11 @@ the header, as the favicon, on the share image, and on the 404 page.
 2. Before pushing, scan for keys and private paths (the Web3Forms key is public by design):
    `git grep -nE "(sk-|gsk_|nvapi-|AIza|tvly-|ghp_)"`, plus a look for laptop paths and names of other creators or
    tools.
-3. `git push git@github.com-personal:allthingsaman/vishwakarma.git main`. Never `gh`.
-4. He turns on Pages: Settings, Pages, branch `main`, folder `/ (root)`.
+3. `git push git@github.com-personal:allthingsaman/vishwakarma.git develop`. Never `gh`. Claude pushes only to
+   `develop` (his rule from 18 Dec 2026); `main` is his.
+4. He makes `main` from `develop` on github.com (the branch menu, "View all branches", "New branch", source
+   `develop`), then turns on Pages: Settings, Pages, branch `main`, folder `/ (root)`. Later changes reach the site
+   when he merges `develop` into `main`.
 5. `dk shots https://allthingsaman.github.io/vishwakarma/`, also as a returning visitor (`--returning`).
 6. Add the links: this repo's front page (at the top), each project's page here, the top `CLAUDE.md` (the site's
    folder: Vishwakarma's front page, not a seventh project), `HANDOVER.md`, and the memory note `vishwakarma-hq.md`.
@@ -365,3 +368,27 @@ A static site has no unit tests. These are the checks:
 - After the fresh-eyes review (phase 2): the quiet link in the opening goes to the tools (`#family`) instead of
   Contact, so the main action is one tap from the first screen; Contact stays in the menu, the footer and "Built by".
   The seven lines are set as a drawing's numbered notes, one per row.
+
+- Phase 3, 18 Dec 2026: the six tool pages come from one script, `tools/make-tool-pages.py` in the site repo, with
+  the header and footer taken from `contact.html`, so they cannot drift apart.
+- "How it works" is on every tool page, as numbered steps written from each README, not only where a repo has a
+  picture of it. Vidur's own picture of it is left out: it names other tools.
+- EditKaro's before-and-after videos: each poster is a frame where the edit shows (the B-roll shot, the CUT card, the
+  TV bars, the badge, the words behind his head, the pile of photos), not the first frame, which was only his face.
+- Vidur's 7 AM and 9 AM report panels show channel numbers in his README. On the site, everything below the first
+  lines is blurred (the "no channel numbers" rule), and the captions say so. Home's journey uses the same panels.
+- Vidur's LinkedIn picture is cropped to the two screens that show the post and the Post button; the third quotes
+  other people's names.
+- The before-and-after divider is DesignKaro's Draggable recipe plus a keyboard glide: Page Up, Page Down, Home and
+  End glide; arrow steps, drags and "reduce motion" move at once. The recipe alone fails DesignKaro's own motion
+  check (M3: GSAP with no "reduce motion" branch); that is a fix for DesignKaro later.
+- Sections with one short list ("What comes next", Tulika's studio, phases and needs) put the heading on the left
+  and the list on the right on wide screens, after `dk shots` flagged a narrow column alone on a wide screen.
+- On phones, Tulika's phases table stacks each phase (its name and the rented card on one line, what it makes
+  below), so no column runs off the screen.
+- Long install lines wrap after a slash, never inside a word; the copy button copies the exact line. If the
+  clipboard is refused, the line is selected for Ctrl+C.
+- The publish pushes `develop` only (his rule from 18 Dec 2026): he makes `main` and turns on Pages.
+- After the fresh-eyes review (phase 3): ClipKaro's live-clipping poster is second 8, where the posted clip shows
+  (its first frame is a half-empty panel); the previous and next links run in a line, not a loop, because "Before it:
+  Tulika AI" on ClipKaro's page read oddly for a planned tool; blurred pictures carry a "Numbers blurred" tag.
