@@ -91,7 +91,7 @@ Read the skill's `SKILL.md` in full before building. The parts that matter most 
 |---|---|
 | ClipKaro | `docs/media/`: hook-first, two-people, deep-clip, live-clipping, gameplay, gameplay-friends, compilation (GIFs); studio, caption-looks, captions-clear, landscape (PNGs) |
 | EditKaro | `docs/media/`: hero (raw beside the edit), clean-cut, broll, cold-open, graphics, words-behind, blur, gestures, photo-pile (GIFs); storyboard, critic, how-it-works, library, library-tables (PNGs); resolve-broll, resolve-face (JPGs) |
-| PostKaro | none of its own; ClipKaro's README shows PostKaro's Studio page (`docs/media/studio.png`) |
+| PostKaro | none in a README of its own; ClipKaro's README shows PostKaro's Studio page (`docs/media/studio.png`); plus screenshots of PostKaro itself (his word, 18 Dec 2026) |
 | Vidur | `docs/images/`: hero (GIF of real posts), chat-day, chat-tap (Telegram, other creators' names already blurred), card-instagram, card-linkedin, post-framed, post-split, tab-setup, how-it-works |
 | DesignKaro | `docs/images/`: conference, route, focus (GIFs); redesign-before/after, flask-before/after, writer, devtool (WebP) |
 | Tulika AI | `TulikaAI/phase0/results/engine-hyperframes.mp4`: the 60-second Hindi map film, 1920×1080, 4.8 MB, no sound |
@@ -105,7 +105,8 @@ Read the skill's `SKILL.md` in full before building. The parts that matter most 
   and none carries another channel's watermark (his word, 18 Dec 2026, in place of "prefer clips of the owner
   talking"). Show him a sheet of the chosen clips before anything goes online.
 - **Pictures come from the READMEs** (his word, 18 Dec 2026): they already show the real thing; never a random
-  picture. New PostKaro screenshots only if a part needs a screen no README shows.
+  picture. **Each tool shows only its own material** (his word, 18 Dec 2026): PostKaro uses screenshots of PostKaro
+  itself, never ClipKaro's live-clipping demo ("they are completely different things").
 - **PostKaro screenshots, only if needed:** PostKaro's own memory notes say how to screenshot it and restart it safely:
   `~/.claude/projects/-home-amanu-Desktop-Vishwakarma-PostKaro/memory/`. Never restart it while it is posting. Blur
   account e-mails and anything private. Good screens: the Queue, the Schedule window (when and where every post
@@ -185,7 +186,7 @@ the header, as the favicon, on the share image, and on the 404 page.
    - **Vidur:** the idea, from a Telegram screenshot.
    - **EditKaro:** the raw recording beside the edit.
    - **ClipKaro:** a hook-first clip.
-   - **PostKaro:** its Studio page, from ClipKaro's README.
+   - **PostKaro:** its own post page, captured from PostKaro running on the laptop: one clip, live on all three.
    - **Back to Vidur:** a real card or report, "the next idea is better".
 
    Each stop has its mascot and one line. On phones: five stacked steps with the same material and a plain vertical
@@ -356,3 +357,11 @@ A static site has no unit tests. These are the checks:
 - The journey uses the "one-at-a-time viewer" recipe of `references/gsap/scroll.md` instead of the pinned chapter:
   each stop has a big picture or video, and five of them can't stay on one screen.
 - The tool pages show the name in Roman letters only.
+- 18 Dec 2026, his word: each tool shows only its own material. The PostKaro journey stop shows PostKaro's own post
+  page (a screenshot of it running, read-only); its Claude Code tab shows the Studio, with no ClipKaro demo.
+- Web3Forms, checked in its docs on 18 Dec 2026: the redirect to a thanks page works on the free plan only on the
+  same domain (ours is); the spam-trap field `botcheck` still works, though the docs now prefer a captcha; the
+  answer to a fetch carries its message either at the top or under `body`, so the page reads both.
+- After the fresh-eyes review (phase 2): the quiet link in the opening goes to the tools (`#family`) instead of
+  Contact, so the main action is one tap from the first screen; Contact stays in the menu, the footer and "Built by".
+  The seven lines are set as a drawing's numbered notes, one per row.

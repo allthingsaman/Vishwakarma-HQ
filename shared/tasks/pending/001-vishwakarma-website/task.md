@@ -122,10 +122,28 @@ the repo's settings, or make the repo private. The links to it in this repo go w
 - The base and the Blueprint look (`67adcfa`), the media from the READMEs (`a180fb8`), the hamsa mark and favicon
   (`2202bc4`), the opening (`5d27b8c`), the journey (`b69a6df`).
 - Different from the spec, on your word: Roman letters only; clips that start on b-roll, in 720×1280; pictures only
-  from the READMEs (the PostKaro stop uses its Studio page from ClipKaro's README, so no new screenshots).
+  from the READMEs, and each tool only its own (the PostKaro stop shows PostKaro's own post page, captured from it
+  running; its Studio picture moved to its Claude Code tab).
 - The journey is DesignKaro's one-at-a-time stage (each step replaces the last), not the pinned chapter where steps
   pile up: five big pictures can't share one screen.
 - Checks: `dk check` 0 FAIL, 1 WARN (the share picture, phase 2); `dk shots` 0 FAIL, 0 WARN; a browser test of the
   stage (each step's video plays on stage and pauses when it leaves).
 - Your word, 18 Dec: build all three phases one after another, take the recommended option at each choice, and list
   the choices at the end.
+
+**Phase 2, done 18 Dec 2026** (same repo, local, not pushed):
+- The rest of Home (`5754a1a`): the week and its chores, the family of six with live versions and release counts
+  from GitHub (the build-day numbers stay if GitHub doesn't answer), the Claude Code tabs, the seven lines, Tulika
+  AI with its map film, and "Built by one creator".
+- Contact, thanks and 404 (`b786d92`): the form checks each field and sends through Web3Forms; without JavaScript it
+  posts and lands on the thanks page. **Until your Web3Forms key is in, it sends nothing** and says plainly to use
+  the e-mail beside it. The 404 page works at any address under the site.
+- Share picture (1200×630) and icons, drawn by code from the mark (`tools/make-share.sh`); a title, description,
+  canonical address and share tags on every page.
+- Weight: the first screen is about 0.8 MB before videos; every video is 1.3 MB or less.
+- Checks: `dk check` 0 FAIL, 0 WARN (6 allowed, each with its reason in the code); `dk shots` 0 FAIL. The WARNs that
+  stay: R15 (five text edges on Home, each on purpose), R19 (the local test server sends no cache header; GitHub
+  Pages sends a 10-minute one). A browser test of the form (errors, the topic from the link, the no-key message).
+- The fresh-eyes review said "fix"; the fixes are in (`c26e2cb`), listed under "Changes while building" in the spec.
+- Still to come from you: the Web3Forms key, the LinkedIn link, the hamsa and Tulika stickers, your photo (if you
+  want one in "Built by").
