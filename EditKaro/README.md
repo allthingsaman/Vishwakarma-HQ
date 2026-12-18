@@ -1,0 +1,46 @@
+# EditKaro
+
+**A raw recording in, a finished edit out.** Record one long take, mistakes and all. EditKaro cuts the retakes,
+finds the B-roll, adds the words, graphics, effects and sounds, and hands over the edit in DaVinci Resolve, where the
+creator checks and exports it. Made for creators who talk to the camera, in Hindi, Hinglish or English.
+
+- **Code:** [github.com/allthingsaman/EditKaro](https://github.com/allthingsaman/EditKaro) (its README, user guide and
+  `CHANGELOG.md`)
+- **State:** complete. What is left is polish and new ideas.
+- **Building a task:** a fresh Claude window opened inside the `EditKaro` folder (its skills load only there), on the
+  `develop` branch. How EditKaro tests and releases: its own `CLAUDE.md`.
+- **Rules for its tasks:** tests use made-up examples (Ramayan ones), never a real video's lines. Never name the
+  subject of the test video in a task or a spec: a fresh window re-edits that video as a fair test (`check.py` looks).
+- **New tasks from an edit:** the studio skill offers EditKaro's own fixes noted during an edit as new tasks; each yes
+  becomes a task here.
+
+## Ideas waiting to become tasks
+
+None now. The owner's next edits bring the next ideas; later ideas are in EditKaro's `docs/future-enhancements.md`.
+
+## Tasks
+
+Tasks EK-001 to EK-014 were made inside EditKaro's repo as "vision 001" to "vision 014" (its `vision/` folder) and moved
+here on 18 Dec 2026, unchanged. The commit ids in their results belong to EditKaro's repo, and file paths in them are
+EditKaro's.
+
+| ID | Task | Kind | Status |
+|---|---|---|---|
+| EK-001 | [The cut catches every fumble](tasks/done/001-cut-catches-fumbles/task.md) | default | done |
+| EK-002 | [Names checked early, every name gets a picture](tasks/done/002-names-early/task.md) | default | done |
+| EK-003 | [Your links first](tasks/done/003-your-links-first/task.md) | default | done |
+| EK-004 | [The hook and the graphics in it](tasks/done/004-hook-and-graphics/task.md) | default | done |
+| EK-005 | [An action without words stays](tasks/done/005-action-without-words/task.md) | default | done |
+| EK-006 | [Your preferences reach every helper](tasks/done/006-preferences-reach-helpers/task.md) | preference | done |
+| EK-007 | [Windows and Resolve fixes](tasks/done/007-windows-resolve-fixes/task.md) | bug fix | done |
+| EK-008 | [The critic hears the cut](tasks/done/008-critic-hears-the-cut/task.md) | proposed by Claude | done |
+| EK-009 | [A faster full edit](tasks/done/009-faster-full-edit/task.md) | proposed by Claude | done (17 Dec; ideas 1-4, 6; idea 5 dropped) |
+| EK-010 | [A B-roll library that remembers](tasks/done/010-broll-library/task.md) | default | done (17 Dec 2026, all five phases; search by meaning kept) |
+| EK-011 | [Learning from every video, and smarter searches](tasks/done/011-learning-and-smart-search/task.md) | default | done (17 Dec 2026, all five phases) |
+| EK-012 | [B-roll beyond YouTube: GIFs from anywhere, other video sites](tasks/done/012-beyond-youtube/task.md) | default | done (17 Dec) |
+| EK-013 | [A README you can see](tasks/done/013-visual-readme/task.md) | docs | done (17 Dec); README work needs no task from now on |
+| EK-014 | [EditKaro's material on another drive](tasks/done/014-links-to-another-drive/task.md) | bug fix | done (17 Dec, 2.1.1) |
+
+EK-001 to EK-007 came from the owner's review of a benchmark re-edit (15 Dec 2026). EK-008 and EK-009 were Claude's
+ideas, approved by the owner. EK-010 to EK-012 were the owner's ideas of 16 Dec 2026, built in phases, one window
+each. EK-013 was his idea of 17 Dec 2026, before a release.

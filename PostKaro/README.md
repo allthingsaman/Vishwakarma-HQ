@@ -1,0 +1,24 @@
+# PostKaro
+
+**Posts clips and long videos to YouTube, Instagram and Facebook, from the creator's own laptop.** ClipKaro and
+EditKaro make the videos; PostKaro gives every clip its title and caption for each platform, posts at good times
+(right away, at a chosen time, spread out, or one every hour), and reads every post's views afterwards.
+
+- **Code:** [github.com/allthingsaman/PostKaro](https://github.com/allthingsaman/PostKaro) (its README and docs)
+- **State:** complete. What is left is polish and new ideas.
+- **Building a task:** a fresh Claude window opened inside the `PostKaro` folder. How PostKaro runs its tests: the end of its
+  README. Test on a copy, never on the running app (another home folder and another port).
+
+## Ideas waiting to become tasks
+
+- **Reject a clip:** designed, waits for the owner's okay.
+- **A last stable release** (perhaps 1.0.0, the owner's pick).
+- **Long videos on the real platforms:** posting a long video has not been tried on a live account yet.
+
+## Tasks
+
+| ID | Task | Kind | Status |
+|---|---|---|---|
+| | No tasks yet. | | |
+
+Work before December 2026 is recorded in PostKaro's release pages on GitHub.

@@ -1,0 +1,24 @@
+# ClipKaro
+
+**A long video or a live stream in, short clips out.** ClipKaro finds the best moments and makes standing (9:16)
+videos for YouTube Shorts, Instagram Reels and TikTok: framed on whoever is talking, opening on the best line, with
+captions that appear word by word, in Hindi, Hinglish and English.
+
+- **Code:** [github.com/allthingsaman/ClipKaro](https://github.com/allthingsaman/ClipKaro) (its README, user guide and
+  every version so far)
+- **State:** complete. What is left is polish and new ideas.
+- **Building a task:** a fresh Claude window opened inside the `ClipKaro` folder (the clipping skills load only there).
+  How ClipKaro tests, branches and releases: its own `CLAUDE.md`.
+
+## Ideas waiting to become tasks
+
+- **3.1.1:** the fixes from the owner's test of every part of 3.0 and 3.1 (ClipKaro's `docs/test-list.md`).
+- **Cheaper models for the helpers,** where a blind test shows no drop in quality (on hold, the owner's call).
+
+## Tasks
+
+| ID | Task | Kind | Status |
+|---|---|---|---|
+| | No tasks yet. | | |
+
+Work before December 2026 is recorded in ClipKaro's own docs (`docs/roadmap-v3.md` and the release pages).

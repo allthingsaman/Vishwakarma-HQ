@@ -1,0 +1,14 @@
+# Anything that must stay on the laptop goes in a private/ folder (any level).
+private/
+
+# Keys and logins never belong here.
+*.env
+.env*
+*.pem
+*.key
+
+# Clutter
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
