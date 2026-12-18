@@ -1,14 +1,15 @@
 # SH-003: A free domain for Vishwakarma (for the website and the email sender)
 
-- **Status:** waiting for yes
+- **Status:** approved; your clicks come first (see [steps.md](steps.md)), then EU.org's review, then one window for the site
 - **Project:** shared. It touches the website (the `vishwakarma` repo from SH-001) and gives SH-002 its sender
   address.
 - **Kind:** feature (setup)
 - **Size:** small. About 20 minutes of your clicks, then EU.org's review (its page says "a few days"), then one short
   window for the site.
 - **Asked:** 18 Dec 2026, a message in the chat
-- **Approved:** (waiting)
+- **Approved:** 18 Dec 2026, "yes, approve SH-003, write the steps"
 - **Spec:** [spec.md](spec.md)
+- **Your steps:** [steps.md](steps.md)
 
 ## What you want
 In your words (18 Dec 2026): "at.vishwakarma.com if it is free", and "I want it to be fully free. I don't want to pay
@@ -22,7 +23,10 @@ is already their live website. Only the owner of a domain can make names under i
 1. **Ask EU.org for `vishwakarma.eu.org`.** EU.org is a non-profit that gives domains for free. No card is needed.
    A person reviews each request; its page says this "can take a few days". On 18 Dec 2026 nobody held the name. If
    EU.org asks for a name one level down, we take the closest one it offers.
-2. **Its address book (DNS) on Cloudflare's free plan.** It needs no card, and EU.org needs it before you apply.
+2. **Its address book (DNS) on Cloudflare's free plan.** It needs no card. EU.org wants working nameservers before
+   you apply, but Cloudflare usually refuses a name that EU.org has not approved yet. So the request may use
+   Hurricane Electric's free DNS (no card) as a stand-in, and the name moves to Cloudflare after the yes. (Changed
+   18 Dec 2026, after approval: this is *how*, not *what*.)
 3. **Email forwarding with Cloudflare Email Routing (free):** `releases@` and `hello@` the domain go to your Gmail.
    Kit needs this for SH-002. It forwards only; there is no inbox to look after.
 4. **The website moves to `https://vishwakarma.eu.org/`.** GitHub Pages serves our own domain with a free lock
@@ -34,7 +38,7 @@ is already their live website. Only the owner of a domain can make names under i
    address book. Before asking, the builder checks that Kit's records and the forward can work there.
 
 ## How it stays safe
-- Two-factor login on Cloudflare and on EU.org's account.
+- Two-factor login on Cloudflare, and on EU.org's and Hurricane Electric's accounts where they offer it.
 - **The domain is verified in your GitHub account**, so no other GitHub user can point our name at their own site.
 - The lock is forced on (https only), and only the records we need exist. DNSSEC is turned on if EU.org accepts it;
   it stops anyone faking our address book.

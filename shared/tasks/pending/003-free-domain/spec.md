@@ -34,6 +34,19 @@ Tools change from week to week, and this spec may be older than the newest ones.
   - Rules: follow Internet standards, and no spam or phishing. Small commercial sites are accepted only "as a very
     last resort". Vishwakarma is free, open-source tools, so it fits.
   - On 18 Dec 2026, `vishwakarma.eu.org` had no nameservers, so nobody held it.
+  - Names right under EU.org: "Only subdomains of 4 characters or more will be registered automatically", and the
+    manager may refuse one there when a name one level down would do ([top-policy](https://nic.eu.org/top-policy.html)).
+  - EU.org gives only the delegation: "only domain delegation (NS records) is provided." Its pages say nothing about
+    DNSSEC, a renewal fee or changing nameservers later; the guides below change them from the account.
+- **Cloudflare and a name that is not approved yet:** guides written by people who did it (2021 to 2023) say
+  Cloudflare refuses to add an `eu.org` name before EU.org approves it ("is not a registered domain"). They apply with
+  Hurricane Electric's free DNS (`dns.he.net`), then point the name at Cloudflare after the yes. Sources:
+  [einverne](https://einverne.github.io/post/2022/07/eu-org-free-domain-apply.html),
+  [indexedev](https://indexedev.com/post/how-to-get-a-free-eu-org-domain-and-set-it-up-with-cloudflare/),
+  [51sec](https://www.51sec.org/2021/04/04/apply-permanent-free-domain-name-from-eu-org/). These are older than this
+  spec, so step 1 of the plan tries Cloudflare first.
+- **The GitHub Student Pack's domains** (Name.com, .TECH, Namecheap) are free for the first year only; the second
+  year costs money, or the name is lost. Ruled out by the ₹0 rule.
   - Sources: [nic.eu.org](https://nic.eu.org/), [policy](https://nic.eu.org/policy.html),
     [register](https://nic.eu.org/register.html).
 - **is-a.dev (the second choice):**
@@ -63,27 +76,33 @@ Tools change from week to week, and this spec may be older than the newest ones.
   base.
 
 ## The plan
-1. **Cloudflare, with the owner:**
-   - a free account with two-factor login;
-   - "Add a site" `vishwakarma.eu.org` on the free plan;
-   - note its two nameservers.
+The owner's clicks for steps 1 to 3 are written out in [steps.md](steps.md).
+
+1. **Nameservers for the request, with the owner:**
+   - a free Cloudflare account with two-factor login, and "Add a site" `vishwakarma.eu.org` on the free plan;
+   - if Cloudflare takes it, note its two nameservers;
+   - if it says the name is not registered, a free Hurricane Electric DNS account instead: add the domain there and
+     note its nameservers (`ns1.he.net` to `ns5.he.net`).
 2. **EU.org, with the owner:**
    - an account with two-factor login if offered;
-   - request the domain with Cloudflare's two nameservers;
+   - request the domain with the nameservers from step 1;
    - wait for the review;
    - if it names another place for the domain, take the closest name and tell him.
-3. **When approved, the address book in Cloudflare** (every record "DNS only", grey cloud, so GitHub can issue its
+3. **After the yes, only if Hurricane Electric was used:** add the site in Cloudflare, put Cloudflare's two
+   nameservers in the domain's record at EU.org, wait until Cloudflare says "Active", then delete the zone at
+   Hurricane Electric.
+4. **When approved, the address book in Cloudflare** (every record "DNS only", grey cloud, so GitHub can issue its
    certificate):
    - GitHub Pages' four A records and four AAAA records for the root, and `www` as a CNAME to
      `allthingsaman.github.io`;
    - the TXT record from the account's "Verified domains" page (Settings, Pages);
    - a CAA record that allows Let's Encrypt only;
    - DNSSEC on, with its DS record given to EU.org if EU.org takes one.
-4. **Email Routing:**
+5. **Email Routing:**
    - turn it on and add his Gmail as the destination (he clicks the check email);
    - rules `releases@` and `hello@` to that Gmail;
    - test both.
-5. **The site** (one commit):
+6. **The site** (one commit):
    - a `CNAME` file containing `vishwakarma.eu.org`;
    - `BASE` set to the new address;
    - the canonical and share links, `sitemap.xml` and `robots.txt` updated;
@@ -91,9 +110,9 @@ Tools change from week to week, and this spec may be older than the newest ones.
    - the tool pages run again.
 
    Push `develop`; he merges into `main`.
-6. **GitHub Pages:** set the domain in the repo's Pages settings and tick "Enforce HTTPS" once the certificate is
+7. **GitHub Pages:** set the domain in the repo's Pages settings and tick "Enforce HTTPS" once the certificate is
    there.
-7. **Check:**
+8. **Check:**
    - `curl -I` on both addresses (the github.io one should redirect);
    - `dk shots` on the new address with `--returning`;
    - every link on every page.
@@ -110,11 +129,14 @@ Tools change from week to week, and this spec may be older than the newest ones.
 
 ## Cost and risk
 - **Money:** ₹0.
-- **Time:** about 20 minutes of his clicks, then EU.org's wait, then under an hour for the site.
+- **Time:** about 20 minutes of his clicks (10 more if Hurricane Electric is needed), then EU.org's wait, then under
+  an hour for the site.
 
 What could go wrong:
 - **EU.org's review takes long or says no.** The site keeps its github.io address meanwhile. Then try is-a.dev (task
   point 6).
+- **Hurricane Electric refuses the name, or asks for a card.** Stop (₹0 rule) and try another free DNS host that
+  answers for a name before it is delegated; if none works, go to is-a.dev.
 - **A record is mistyped.** Everything is undone by removing the domain in the Pages settings.
 
 ## Changes while building
