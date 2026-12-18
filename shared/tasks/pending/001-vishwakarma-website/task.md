@@ -182,5 +182,10 @@ laptop, with files compressed as GitHub Pages serves them): accessibility, best 
   start (about 1 MB on Home). Loading the posters only when near the screen would lift it: offered, not done.
   Laptops: 99 to 100. No layout shift on any page.
 
+**Then the posters, 18 Dec 2026** (`9d2cba6`, his yes to "fix the video posters"): a video's poster used to download at
+once wherever the video was. Now the players below the first screen get theirs one screen ahead (without script a
+picture shows the same frame), and Home's small mascot marks use 144 and 320 px files instead of 480 px. Lighthouse
+on a phone: Home 91 (the start of the page 997 -> 477 KB), the tool pages 99; laptops 100.
+
 - Still to come from you: the hamsa and Tulika stickers, the Web3Forms key, the LinkedIn link, your photo (optional),
   your look on the laptop and phone, then the publish (create the repo `vishwakarma`; see the spec's publish steps).

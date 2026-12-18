@@ -1,13 +1,13 @@
 # SH-002: Release emails (subscribe on the website, get an email when a tool has a new release)
 
-- **Status:** waiting for yes
+- **Status:** approved; where the list and the site run is an open question (below)
 - **Project:** all six. The form lives on the Vishwakarma website (the `vishwakarma` repo from SH-001). The sending is
   one small workflow, kept in that repo and called from each tool that publishes releases on GitHub: ClipKaro,
   PostKaro, EditKaro, DesignKaro and Vidur (its public repo). Tulika AI (on hold) gets a "tell me when it opens" box.
 - **Kind:** feature
 - **Size:** one window (the form, the privacy page and the sending workflow), then one short commit in each tool repo
 - **Asked:** 18 Dec 2026, a message in the chat
-- **Approved:** (waiting)
+- **Approved:** 18 Dec 2026, "yes, approve SH-002"
 - **Spec:** [spec.md](spec.md)
 
 ## What you want
@@ -34,6 +34,12 @@ if any of the product has a new release, they get email."
 - Make an API key in Kit. Paste it as a secret named `KIT_API_KEY` in the GitHub settings of the five tool repos
   (Settings, then Secrets and variables, then Actions). The key never goes into any file.
 - Merge each repo's `develop` into `main` as usual. A tool's emails start with its first release after that.
+
+## Open question (18 Dec 2026)
+With his yes he asked whether the website and the whole email setup (the list and the sending) could run on the
+same free server as Vidur, with a domain of its own. The options are in the chat of 18 Dec 2026. If he picks his
+own server, the list moves from Kit to that server: that changes *what* is built, so the spec gets a new version
+and his yes before building. Either way this task builds after SH-001 is online.
 
 ## Why
 Five of the six tools publish releases on GitHub, some every few days. Someone who finds a tool on the website today
