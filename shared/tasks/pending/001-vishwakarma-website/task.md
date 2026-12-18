@@ -42,11 +42,15 @@ In your words (18 Dec 2026):
    `https://allthingsaman.github.io/vishwakarma/`. A custom domain costs money: your call, later.
 8. **Contact:** a form through Web3Forms (free for 250 messages a month), which sends each message to your inbox.
    Also on the page: the e-mail already shown on `allthingsaman.github.io`, your GitHub and your LinkedIn.
-9. **Language:** English, with Hindi headings and names (विश्वकर्मा). A full Hindi version later.
+9. **Language:** English only, in Roman letters, for a global audience: no Devanagari script on the site (your word,
+   18 Dec 2026, in place of "English with Hindi headings"). One exception you allowed: the Tulika map film keeps its
+   Hindi place names, because the English name sits under each one.
 10. **You on the page:** "Built by one creator", with your name and GitHub. A photo of you and two or three lines in
     your own words go there if you give them; without them, the section is text only.
 11. **Real material:** clips already posted on your channels may play in the opening; the code-made Hindi map film
-    from Tulika's Phase 0 may be shown. You see the list of clips before anything goes online.
+    from Tulika's Phase 0 may be shown. You see the list of clips before anything goes online. The clips are chosen
+   for their b-roll: each one starts on a good b-roll picture, not on your face, and plays in high quality (your
+   word, 18 Dec 2026).
 12. **Vidur's picture** stays a painting: the elder among the birds.
 13. **Vishwakarma's own mascot is a hamsa** (the swan or goose he rides in his most common picture), so the family
     stays a family of birds and nobody draws a god as a cartoon. The site's logo is a hamsa drawn in the architect's
@@ -114,4 +118,14 @@ the repo's settings, or make the repo private. The links to it in this repo go w
 - Mascot clips that move: built in phase 3 only if you have made them by then; otherwise a small task later.
 
 ## Result
-<Filled when done: the date, the commits (in the site's repo), what came out different from the spec, what to watch.>
+**Phase 1, done 18 Dec 2026** (site repo `~/Desktop/Vishwakarma/Vishwakarma-Site`, local, not pushed):
+- The base and the Blueprint look (`67adcfa`), the media from the READMEs (`a180fb8`), the hamsa mark and favicon
+  (`2202bc4`), the opening (`5d27b8c`), the journey (`b69a6df`).
+- Different from the spec, on your word: Roman letters only; clips that start on b-roll, in 720×1280; pictures only
+  from the READMEs (the PostKaro stop uses its Studio page from ClipKaro's README, so no new screenshots).
+- The journey is DesignKaro's one-at-a-time stage (each step replaces the last), not the pinned chapter where steps
+  pile up: five big pictures can't share one screen.
+- Checks: `dk check` 0 FAIL, 1 WARN (the share picture, phase 2); `dk shots` 0 FAIL, 0 WARN; a browser test of the
+  stage (each step's video plays on stage and pauses when it leaves).
+- Your word, 18 Dec: build all three phases one after another, take the recommended option at each choice, and list
+  the choices at the end.
