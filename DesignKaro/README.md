@@ -12,8 +12,8 @@ Vishwakarma tools.
 
 ## Ideas waiting to become tasks
 
-- **Scroll pages (1.3.0):** pages checked as a visitor scrolls them, and footage that scrubs smoothly on a phone.
-  Being built on the laptop in December 2026, before this repo existed, so it has no task.
+None now. Scroll pages (1.3.0: pages checked as a visitor scrolls them, footage that scrubs smoothly on a phone) were
+released on 18 Dec 2026, built before this repo existed, so they have no task.
 
 ## Tasks
 
