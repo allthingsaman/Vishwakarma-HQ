@@ -169,5 +169,18 @@ the repo's settings, or make the repo private. The links to it in this repo go w
   "empty boxes with JavaScript off" (a real browser with JavaScript off shows every picture; only the check's
   screenshot missed them); the install line one tap below the first screen (the "Get" button goes to it, with what
   it needs beside it); and the same page plan for all six (on purpose: one family, one layout).
+**After phase 3, 18 Dec 2026: speed on phones** (`4719fba`, same branch, local). Lighthouse on every page (phone and
+laptop, with files compressed as GitHub Pages serves them): accessibility, best practices and SEO 100 everywhere
+(best practices 96 only while GitHub's version-number answers were rate-limited by the tests themselves). Two fixes:
+- On phones the header grew 76 px until the script folded the links into the Menu button, so the page jumped
+  (layout shift 0.087). A one-line script in each page's head now folds it before the first paint. Without
+  JavaScript the links stay in the page, as before.
+- On phones Home's lead line (the largest thing on the first screen) waited for the motion script. It is there at
+  once now; the headline, the mark and the buttons still play the opening.
+- Speed after: phones 94 to 100 on the tool pages, Contact and Tulika; Home on a phone 99 with real throttling
+  (lead at 1.6 s) and 84 in Google's quick simulation, which counts the video posters that every page loads at the
+  start (about 1 MB on Home). Loading the posters only when near the screen would lift it: offered, not done.
+  Laptops: 99 to 100. No layout shift on any page.
+
 - Still to come from you: the hamsa and Tulika stickers, the Web3Forms key, the LinkedIn link, your photo (optional),
   your look on the laptop and phone, then the publish (create the repo `vishwakarma`; see the spec's publish steps).
