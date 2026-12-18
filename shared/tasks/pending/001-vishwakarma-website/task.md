@@ -1,13 +1,13 @@
 # SH-001: The Vishwakarma website
 
-- **Status:** waiting for yes
+- **Status:** approved
 - **Project:** all six (ClipKaro, PostKaro, EditKaro, DesignKaro, Vidur, Tulika AI). The website shows them; it changes
   none of their code. It is a new repo of its own, designed and built with DesignKaro.
 - **Kind:** feature (a new website)
 - **Size:** big, in three phases, one window each, then the publish
 - **Asked:** 18 Dec 2026, a message in the chat
 - **Choices:** 18 Dec 2026, "go with your picks" (the picks are under "What was decided")
-- **Approved:** <date and your words, when you say yes>
+- **Approved:** 18 Dec 2026, "yes, approved"
 - **Spec:** [spec.md](spec.md)
 
 ## What you want

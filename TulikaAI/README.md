@@ -58,4 +58,4 @@ task here (TA-001 onwards), split into one window per piece.
 
 | ID | Task | Projects | Status |
 |---|---|---|---|
-| SH-001 | [The Vishwakarma website](../shared/tasks/pending/001-vishwakarma-website/task.md) | all six | waiting for yes |
+| SH-001 | [The Vishwakarma website](../shared/tasks/pending/001-vishwakarma-website/task.md) | all six | approved (18 Dec 2026) |

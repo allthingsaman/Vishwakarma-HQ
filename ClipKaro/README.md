@@ -27,4 +27,4 @@ Work before December 2026 is recorded in ClipKaro's own docs (`docs/roadmap-v3.m
 
 | ID | Task | Projects | Status |
 |---|---|---|---|
-| SH-001 | [The Vishwakarma website](../shared/tasks/pending/001-vishwakarma-website/task.md) | all six | waiting for yes |
+| SH-001 | [The Vishwakarma website](../shared/tasks/pending/001-vishwakarma-website/task.md) | all six | approved (18 Dec 2026) |
