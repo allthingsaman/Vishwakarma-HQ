@@ -94,3 +94,10 @@ One commit for steps 1 to 4 with the tests, one for the docs and version.
   has none waiting on YouTube; the Result should say so if there are some by then.
 
 ## Changes while building
+- Step 0, 19 Dec 2026: nothing newer to use. YouTube's `videoCategories.list` for India (regionCode IN) was asked
+  through the API: the categories a video can take are Film & Animation, Autos & Vehicles, Music, Pets & Animals,
+  Sports, Travel & Events, Gaming, People & Blogs, Comedy, Entertainment, News & Politics, Howto & Style, Education
+  and Science & Technology. There is no combined one (the owner asked about "Gaming and Entertainment"), and
+  "Anime/Animation" is listed but cannot be given to a video.
+- `PUT /api/settings` also refuses a default category that is not a number, so a bad default never reaches YouTube.
+- The page's code is `catRow()` in `web/app.js`, with `.cats` in `web/style.css` (two columns, one on a phone).

@@ -1,6 +1,6 @@
 # PK-002: A YouTube category for each channel
 
-- **Status:** building
+- **Status:** done (19 Dec 2026)
 - **Project:** PostKaro
 - **Kind:** feature
 - **Size:** one window (small: about an hour of building)
@@ -50,3 +50,21 @@ PostKaro then uses one category for all channels, exactly as in 0.19.1.
 - Instagram and Facebook have no category for each post, so nothing changes there.
 
 ## Result
+Done on 19 Dec 2026 as **PostKaro 0.20.0**, commits `ffaa93f` (the feature and its tests) and `9fb6e2a` (docs and
+version) on PostKaro's `develop` branch (pushed to GitHub's `develop`; the owner merges it into `main`).
+
+- His question while it was being built: is there a combined "Gaming and Entertainment" category? YouTube's own list
+  for India (asked through the API that day) has none: a video has exactly one category. So his gaming channel got
+  **Gaming**, as he said: "if not, then just gaming".
+- In his own PostKaro, Gaming Things is on Gaming, and the other four channels are on "Same as default"
+  (Entertainment). His running PostKaro was restarted on 0.20.0 at about 17:55 IST, with nothing uploading.
+- All 135 tests pass, 2 of them new.
+- It was checked in a headless browser on a copy with five made-up channels, on a laptop screen and a phone screen:
+  saving, reloading, and "Same as default" following a new default. His real Accounts page was looked at afterwards,
+  read-only.
+
+Different from the spec: none in what it does. The default's dropdown is also checked now (a default that is not a
+category id is refused).
+
+What to watch: the first Short his gaming channel gets after this should show the Gaming category in YouTube Studio.
+His older Shorts there still say Entertainment until he changes them in YouTube Studio.
