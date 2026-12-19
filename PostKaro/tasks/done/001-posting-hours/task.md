@@ -1,6 +1,6 @@
 # PK-001: Posting hours (no uploads at night)
 
-- **Status:** building
+- **Status:** done (19 Dec 2026)
 - **Project:** PostKaro
 - **Kind:** feature
 - **Size:** one window
@@ -45,4 +45,18 @@ It is off by default, so nothing changes until he switches it on.
   PostKaro only stops making up times outside his posting hours.
 
 ## Result
-<Filled when done.>
+Done on 19 Dec 2026 as **PostKaro 0.19.0**, commit `43c3edd` on PostKaro's `develop` branch (pushed to GitHub's
+`develop`; the owner merges it into `main`).
+
+- His example works exactly as asked: 6 clips over 3 days with 9:00 to 21:00 go at 9:00 and 15:00 on each day.
+- All 133 tests pass, 10 of them new.
+- The page's arithmetic matches the server's on 114 cases.
+- It was checked in a headless browser on a copy of PostKaro (its own folder and port): the When line, Fill in
+  times, and saving the setting on the Accounts page, on a laptop screen and a phone screen.
+- His running PostKaro was restarted on 0.19.0 at 11:39 IST, with nothing uploading.
+- **Posting hours is off until he switches it on** (Accounts, Posting defaults).
+
+Different from the spec: the line under the choices says "one every day" (not "12 h") when the gap is whole
+posting days, and the Resume and Retry window says the nights are skipped.
+
+What to watch: his first real spread with the setting on.

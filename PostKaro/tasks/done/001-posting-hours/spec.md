@@ -85,4 +85,10 @@ His message of 19 Dec 2026 (in the chat): clips spread over days go live at nigh
   is off by one hour on that one day. India has no summer time.
 
 ## Changes while building
-<Empty until building.>
+- Step 0 was done the same day the spec was written (19 Dec 2026): nothing newer was needed, because this is plain
+  date arithmetic.
+- The line under the When choices says "one every day" (or "every 2 days") when the gap is whole posting days, and
+  "one every 6 h of posting hours, 2 a day" otherwise. The first try showed "one every 12 h of posting hours" for
+  "One every 1 day", which read wrong.
+- The Resume and Retry window says "Nights skipped: only 09:00 to 21:00." under its choices.
+- The Accounts row keeps From and To on one line on a phone.
