@@ -1,6 +1,6 @@
 # CK-001: Webcam zoom (no empty room in the webcam)
 
-- **Status:** building
+- **Status:** done (19 Dec 2026)
 - **Project:** ClipKaro
 - **Kind:** feature
 - **Size:** one window
@@ -42,3 +42,13 @@ Every clip of that stream showed a third of empty room in the webcam, and their 
 - Round webcams (they keep the whole circle).
 
 ## Result
+19 Dec 2026. ClipKaro commit `36f340e` on `develop` (pushed), in v3.1.1.
+
+- On his GTA 6 stream, 24 of 47 clips zoom (1.13x to 1.4x); the other 23 already had the people filling the webcam
+  well enough. About 2 seconds a clip, no Claude usage. Tests: 233 pass, 7 of them new.
+- Different from the spec: the zoom limits are 1.12x to 1.4x (the spec said 1.15x to 1.5x). At 1.5x a clip where one
+  player had his head turned away was zoomed too far. Only faces the finder is at least 0.85 sure of count, because
+  a picture on his wall was found as a face (0.74, real faces 0.90 to 0.95). The room around the faces was tuned on
+  his clips: 0.9 face heights at the sides, 0.5 above, 0.8 below.
+- To watch: a player whose face stays turned away for a whole clip is not seen, so the zoom can cut his shoulder.
+  `"cam_zoom": false` on that clip fixes it.

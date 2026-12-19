@@ -63,3 +63,7 @@ back), `CHANGELOG.md`, the clip-video skill (section 3, one line).
 - Risk: the zoom softens a small webcam. Capped at 1.5x.
 
 ## Changes while building
+- Limits 1.12x to 1.4x instead of 1.15x to 1.5x, and a face counts only when the finder is at least 0.85 sure:
+  both found on his stream (see the Result in task.md).
+- Room around the faces tuned on his clips: 0.9 face heights at the sides, 0.5 above, 0.8 below (1.3 below gave no
+  zoom at all, because the webcam is wide).
