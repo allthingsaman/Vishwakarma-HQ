@@ -1,11 +1,11 @@
 # PK-002: A YouTube category for each channel
 
-- **Status:** waiting for yes
+- **Status:** building
 - **Project:** PostKaro
 - **Kind:** feature
 - **Size:** one window (small: about an hour of building)
 - **Asked:** 19 Dec 2026, in a PostKaro window, while he looked at the Accounts page
-- **Approved:**
+- **Approved:** 19 Dec 2026, in the same PostKaro window: "yes, build it"
 - **Spec:** [spec.md](spec.md)
 
 ## What you want
