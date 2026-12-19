@@ -12,7 +12,7 @@ captions that appear word by word, in Hindi, Hinglish and English.
 
 ## Ideas waiting to become tasks
 
-- **3.1.1:** the fixes from the owner's test of every part of 3.0 and 3.1 (ClipKaro's `docs/test-list.md`).
+- **3.2.1:** the fixes from the owner's test of every part of 3.0, 3.1 and 3.2 (ClipKaro's `docs/test-list.md`).
 - **Cheaper models for the helpers,** where a blind test shows no drop in quality (on hold, the owner's call).
 
 ## Tasks
@@ -21,7 +21,7 @@ captions that appear word by word, in Hindi, Hinglish and English.
 |---|---|---|---|
 | CK-001 | [Webcam zoom (no empty room in the webcam)](tasks/done/001-webcam-zoom/task.md) | feature | done (19 Dec 2026) |
 | CK-002 | [Webcam zoom v2 (tighter, follows the people inside a clip)](tasks/done/002-webcam-zoom-follows/task.md) | feature | done (19 Dec 2026) |
-| CK-003 | [Webcam zoom only where it is needed (a quick check once per video)](tasks/pending/003-webcam-check-once/task.md) | feature | building (approved 19 Dec 2026) |
+| CK-003 | [Webcam zoom only where it is needed (a quick check once per video)](tasks/done/003-webcam-check-once/task.md) | feature | done (19 Dec 2026) |
 
 Work before December 2026 is recorded in ClipKaro's own docs (`docs/roadmap-v3.md` and the release pages).
 

@@ -1,6 +1,6 @@
 # CK-003: Webcam zoom only where it is needed (a quick check once per video)
 
-- **Status:** building
+- **Status:** done (19 Dec 2026)
 - **Project:** ClipKaro
 - **Kind:** feature
 - **Size:** one window
@@ -35,3 +35,10 @@ CK-002 searches every webcam clip for faces (about 5 seconds a clip) and can zoo
 Nothing else.
 
 ## Result
+19 Dec 2026. ClipKaro commit `2cdc79b` on `develop`, released in v3.2 (`4f3b76b`).
+
+- On his GTA 6 stream the check looked at 15 moments in 2.5 seconds and said the webcam needs 1.46x, so the clips
+  zoom, as before. The answer is kept in the project, so it runs once per video.
+- A well-framed stream was tested only with made-up faces (no such stream is on the laptop now); his testing guide
+  asks him to check one.
+- Tests: 243 pass (`run.py test --full`), 5 new.
