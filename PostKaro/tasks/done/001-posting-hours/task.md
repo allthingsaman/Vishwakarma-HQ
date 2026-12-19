@@ -60,3 +60,14 @@ Different from the spec: the line under the choices says "one every day" (not "1
 posting days, and the Resume and Retry window says the nights are skipped.
 
 What to watch: his first real spread with the setting on.
+
+### Follow-up: 0.19.1 (19 Dec 2026, his words in the same PostKaro window)
+- He decided that **Catch up stays as it is**: "ketchup should not wait for morning. They can be go at any hours."
+- He asked for a warning on times he picks himself: "you would show a warning that this time is out of your posting
+  hours ... but that clip will go on their time chosen by the user."
+- Done as **PostKaro 0.19.1**, commit `c670bbd` on PostKaro's `develop` branch (pushed).
+- A time typed by hand outside the posting hours keeps its time. The page says "Outside your posting hours
+  (09:00 to 21:00), but it goes at this time" under the clip's time box, and in Pick a new time for a missed post.
+- The Schedule window names those clips once and marks their times in the list.
+- All 133 tests pass. The warning's rule matches the posting-hours arithmetic on 2,472 cases.
+- It was checked in a headless browser on a copy, on a laptop screen and a phone screen.

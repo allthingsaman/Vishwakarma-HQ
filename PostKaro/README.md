@@ -19,7 +19,7 @@ EditKaro make the videos; PostKaro gives every clip its title and caption for ea
 
 | ID | Task | Kind | Status |
 |---|---|---|---|
-| PK-001 | [Posting hours: no uploads at night](tasks/done/001-posting-hours/task.md) | feature | done (0.19.0, 19 Dec 2026) |
+| PK-001 | [Posting hours: no uploads at night](tasks/done/001-posting-hours/task.md) | feature | done (0.19.0, 19 Dec 2026; warning for hand-picked night times in 0.19.1) |
 
 Work before December 2026 is recorded in PostKaro's release pages on GitHub.
 
