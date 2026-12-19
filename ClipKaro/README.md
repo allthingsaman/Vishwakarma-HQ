@@ -20,6 +20,7 @@ captions that appear word by word, in Hindi, Hinglish and English.
 | ID | Task | Kind | Status |
 |---|---|---|---|
 | CK-001 | [Webcam zoom (no empty room in the webcam)](tasks/done/001-webcam-zoom/task.md) | feature | done (19 Dec 2026) |
+| CK-002 | [Webcam zoom v2 (tighter, follows the people inside a clip)](tasks/pending/002-webcam-zoom-follows/task.md) | feature | building (approved 19 Dec 2026) |
 
 Work before December 2026 is recorded in ClipKaro's own docs (`docs/roadmap-v3.md` and the release pages).
 
