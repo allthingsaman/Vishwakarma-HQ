@@ -1,6 +1,6 @@
 # CK-002: Webcam zoom v2 (tighter, follows the people inside a clip)
 
-- **Status:** building
+- **Status:** done (19 Dec 2026)
 - **Project:** ClipKaro
 - **Kind:** feature
 - **Size:** one window
@@ -39,3 +39,15 @@ box for the whole clip left empty room again later in the clip.
 - Round webcams.
 
 ## Result
+19 Dec 2026. ClipKaro commit `8ccbc57` on `develop`, in v3.1.1 (the push waits for his SSH key to be unlocked).
+
+- On his GTA 6 stream all 47 clips now zoom, with 81 framings in all (zooms from about 1.1x to 1.9x). Clip 43 zooms
+  1.30x, then 1.46x after the left player moves at about 9 seconds. Tests: 237 pass, 11 for the zoom.
+- The zoom costs about 5 seconds a clip (clip 26: 43 s to cut without it, 48 s with it).
+- Different from the spec, all found on his clips:
+  - Room below the faces is 0.2 face heights, not 0.6: with more, the wide webcam shape blocked the zoom.
+  - A framing's box leaves out its most extreme tenth of moments, so one moment of leaning out doesn't loosen it.
+  - A turned head gets half a face height more room at each side.
+  - When a moment has fewer faces than the clip usually has, the missing person is kept however long ago he was
+    seen (clip 26: a player ducked for more than 3 seconds).
+  - Framings hold 4 seconds, not 3 (clip 4 switched too often).

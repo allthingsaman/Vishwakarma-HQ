@@ -51,3 +51,8 @@ the trim/concat filter is built for two framings; the settings switches still wo
 - A face that is never seen in the whole clip still can't be kept.
 
 ## Changes while building
+- Room below the faces 0.2 face heights (0.6 blocked the zoom: the webcam is wide); above 0.3.
+- A framing's box leaves out the most extreme tenth of its moments (one moment of leaning out loosened a whole framing).
+- A remembered (turned) head gets half a face height more room at each side; with fewer faces than the clip's usual
+  count, the nearest sighting counts however long ago.
+- Hold time 4 s instead of 3 s.
