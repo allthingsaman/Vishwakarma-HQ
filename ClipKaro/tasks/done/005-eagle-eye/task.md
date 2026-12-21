@@ -63,7 +63,7 @@ His cost check before building: about 5 to 7 percent more Claude usage (a video 
 - Live clipping (the graphics card belongs to OBS during a stream).
 
 ## Result
-21 Dec 2026. ClipKaro commit `e0f8e70` on `develop`, as v3.4 (not released yet; main and the tag are his).
+21 Dec 2026. ClipKaro commit `e0f8e70` on `develop`, released as v3.4 the same day (`700214a`, pushed to `develop`; local `main` and the tags `v3.3` and `v3.4` made, his push).
 
 - `run.py eagle` scans the picture by code, with no Claude usage: his stream's 2 h 14 min of real video took 5½ to 6
   minutes, with 0.3 GB of memory at most, and it runs while the readers read.
@@ -82,4 +82,4 @@ His cost check before building: about 5 to 7 percent more Claude usage (a video 
 - Cost: the 52 moments took 0.16 M new tokens ($1.28) next to 3.36 M for the whole run: about 5 to 7 percent with the
   strips. Waiting: about 1 to 2 minutes more, plus the helpers' look.
 - `python run.py test`: 269 tests pass (9 new). His checks are in ClipKaro's `docs/test-list.md`, section 3.
-- The new clips it found on his stream were not added to his 36-clip project; that waits for his word.
+- At his word, the new clips went into his stream project as clips 37 to 43 (the dock and the injection were already his clips 34 and 11), edited with his brand and voice cleaning.
