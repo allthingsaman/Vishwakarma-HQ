@@ -1,6 +1,6 @@
 # CK-004: Voice cleaning and noise removal (two optional sound cleaners)
 
-- **Status:** approved (21 Dec 2026)
+- **Status:** done (21 Dec 2026)
 - **Project:** ClipKaro
 - **Kind:** feature
 - **Size:** one window
@@ -50,4 +50,21 @@ cleaned voice, without the original underneath.
 - The language check that heard his laptop-microphone stream as English (it was Hinglish): a separate fix.
 
 ## Result
-<Filled when done.>
+21 Dec 2026. ClipKaro commit `f560e0f` on `develop` (v3.3, not released yet).
+
+- `edit --voice-cleaning` (Sidon) and `edit --noise-removal` (DPDFNet) work as asked. Both are off by default.
+  The clip's own sound stays 12 dB under the cleaned voice. The choice is saved with the video, so the Studio's
+  re-edits keep it. `live start --voice-cleaning` passes it to every piece of a stream.
+- Neither model downloads at install. Each one downloads the first time it is asked for, is checked (size and
+  sha256), and is kept in `~/.cache/clipkaro/models`. The installation guide says where it is and how to remove it.
+  The copies already on the laptop from the tests were moved there, so nothing was downloaded again.
+- Sidon's piece length comes from the free memory before each clip: 20, 16, 12, 9 or 6 seconds, always leaving 1 GB
+  free. When even 6 seconds doesn't fit, that clip gets noise removal, and `edit` says so. The free memory is read on
+  Linux, Windows and Mac.
+- Checked on example D of his stream:
+  - Noise removal gives exactly EditKaro's sound, sample for sample.
+  - Voice cleaning gives the same speech, at the same moments, as the Sidon file he liked: the loudness curves match
+    at 0.975. The waveform differs a little, because the pieces are now 20 s.
+  - For 75 seconds of sound: noise removal took 36 s and 0.4 GB, voice cleaning about 70 s and 2.6 GB.
+- Also fixed: `fetch --retranscribe` now makes the voices and the raised-voice hints again for the new transcript.
+- Tests: 260 pass (`run.py test --full`), 17 new.
