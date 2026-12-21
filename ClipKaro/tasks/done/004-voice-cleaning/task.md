@@ -50,7 +50,8 @@ cleaned voice, without the original underneath.
 - The language check that heard his laptop-microphone stream as English (it was Hinglish): a separate fix.
 
 ## Result
-21 Dec 2026. ClipKaro commit `f560e0f` on `develop` (v3.3, not released yet).
+21 Dec 2026. ClipKaro commit `f560e0f` on `develop`, released as v3.3 in `bac450e` the same day (main and the tag
+are his).
 
 - `edit --voice-cleaning` (Sidon) and `edit --noise-removal` (DPDFNet) work as asked. Both are off by default.
   The clip's own sound stays 12 dB under the cleaned voice. The choice is saved with the video, so the Studio's
@@ -68,3 +69,8 @@ cleaned voice, without the original underneath.
   - For 75 seconds of sound: noise removal took 36 s and 0.4 GB, voice cleaning about 70 s and 2.6 GB.
 - Also fixed: `fetch --retranscribe` now makes the voices and the raised-voice hints again for the new transcript.
 - Tests: 260 pass (`run.py test --full`), 17 new.
+- The first real use, the same day: 16 clips of his laptop-mic stream (standard mode with deep clips, his gaming
+  brand), made with voice cleaning. Every clip was cleaned in 20 s pieces (7 GB was free), in 10 to 36 s per clip,
+  5.5 minutes in all for 6.5 minutes of clips: about the clip's own length, faster than the "about a minute per
+  clip" first written, so the docs now say that. Memory peaked at 2.7 GB, the whole edit took 10.5 minutes, and the
+  quality check found nothing to fix.
