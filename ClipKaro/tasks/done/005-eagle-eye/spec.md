@@ -1,7 +1,7 @@
 # Spec CK-005: Eagle Eye (ClipKaro watches the video, not only hears it)
 
 - **Written:** 21 December 2026
-- **Research last checked:** 21 December 2026
+- **Research last checked:** 21 December 2026 (Step 0 done again the same day, after his yes)
 - **Code:** ClipKaro, built on `develop`
 
 Read [task.md](task.md) first: it says what is wanted. This spec says how.
@@ -117,4 +117,36 @@ What this feature would add (an estimate from those numbers, to be measured on t
 - One heavy job at a time: the scan never runs next to the transcription or a render.
 
 ## Changes while building
-<Empty until building.>
+- **Step 0 (21 December 2026):** nothing newer changes the plan. Picture-only highlight finders are known to mistake
+  movement for meaning, which backs "the code points, the helpers decide". The smallest local video models found
+  (SmolVLM2-2.2B) list a 6 GB graphics card as the minimum; this laptop's card has 4 GB, and the disk has 14 GB
+  free, so the local-model trial was skipped (the plan never depended on it). It can come back as its own task.
+- **The code can't rank the scenes alone.** Tuned on the stream above: it has 114 loud moments and 92 silent
+  webcam jumps, and in every single-signal ranking the dock scene and the injection came 30th or lower. So the
+  helpers look at many more moments, cheaply: about one per 2.5 minutes of real video (52 on this stream), each
+  as a ROW of 7 frames (one every 3 s), 3 rows to a sheet, instead of one 21-frame close-up per spot. Two lists,
+  each ranked within the video: loud and busy while the streamer talks little, and the webcam moving while he
+  is quiet (a quarter of the moments). Moments near a reader's spot are left out.
+- **The scan reads with the processor and the graphics card at once** (18x and 12x realtime on this laptop): the
+  stream's 2 h 14 min of real video in 5 min 49 s, about 0.8 GB of memory at most at first; measuring a minute
+  at a time brought it to 0.32 GB (second run: 5 min 26 s). It starts in the background right after `parts`, so it finishes before the readers do.
+- **Settings:** `"eagle_eye"` (`auto` / `on` / `off`) instead of `"watch_spots"`; "eagle eye" in the message turns it
+  on (`parts --eagle-eye yes`), also on a podcast or in quick mode, which then gets frame sheets and close-ups.
+- **The module** is `clipper/eagleeye.py` (`run.py eagle`); the moments go out from `run.py zoom` as
+  `frames/eagle-batch-NN.txt`, answered by the same eventfinder helpers.
+- **Webcam rows, second try.** On the first test the helper said "no" to the injection moment: its frames were 3 s
+  apart and missed the 1 to 2 s gesture, the webcam copy was small and squashed, and the moment sat on the second
+  burst of movement. Webcam rows now take a frame every 1.5 s, draw the webcam big in its own shape (a round webcam
+  stays round), and start at the movement's first burst. On the retest the helper said "clip" (58:15 to 58:35), with
+  3 of 13 webcam moments clips in all.
+- **Measured helper cost:** the 52 moments of the stream, in 2 packets: 0.16 M new tokens, $1.28, about 5 percent of
+  that run's 3.36 M. The webcam-only retest (13 moments on 9 sheets): 0.064 M, $0.50.
+- **The critic's strips** (8 frames, at most 12 a round, for ideas whose streamer talks under 35 percent of the time;
+  about 600 tokens each) were tested with one real critic on 11 ideas: it read all 5 strips and judged what was seen
+  ("silent lean-back on webcam at WASTED" put a wordless clip 3rd of 11). Its webcam copy was small too, so strips
+  now draw it at a middle size (the game still shows). The critic still scores a bare 20 s webcam moment low when it
+  has no context; that is fair, and in a real run Eagle Eye's moments become clips through `run.py events`, as the
+  readers' events do, without a critic pass.
+- **The ambulance chase** (59:01, 59:27) was already found by the readers' close-ups on the first run, as "clip",
+  and was dropped at picking for having no words. The picking rules now keep such event clips (skill step 2a-1,
+  picking-moments.md).

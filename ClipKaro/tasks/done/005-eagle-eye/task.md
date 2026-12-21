@@ -1,6 +1,6 @@
 # CK-005: Eagle Eye (ClipKaro watches the video, not only hears it)
 
-- **Status:** building
+- **Status:** done
 - **Project:** ClipKaro
 - **Kind:** feature (proposed by Claude, from the owner's question)
 - **Size:** big (in phases, one window each)
@@ -63,4 +63,23 @@ His cost check before building: about 5 to 7 percent more Claude usage (a video 
 - Live clipping (the graphics card belongs to OBS during a stream).
 
 ## Result
-<Filled when done.>
+21 Dec 2026. ClipKaro commit `e0f8e70` on `develop`, as v3.4 (not released yet; main and the tag are his).
+
+- `run.py eagle` scans the picture by code, with no Claude usage: his stream's 2 h 14 min of real video took 5½ to 6
+  minutes, with 0.3 GB of memory at most, and it runs while the readers read.
+- It picks about one moment per 2.5 minutes (52 on his stream). The same eventfinder helpers look at each as a row of
+  7 frames, and their clips become events like the readers'.
+- On his stream the helpers made 8 clips the words had missed. Among them: the dock blast and the boat escape, the
+  standoff and shootout, the burning house, the WASTED moment where he throws himself back in the chair, and his
+  laugh at the smoking car in the garage.
+- The injection moment (58:23): the first try said "no". Webcam rows now take a frame every 1.5 s with the webcam
+  drawn big, and the helper said "clip". A fresh reviewer agreed with all 13 webcam calls.
+- The ambulance chase had been found on the first run already and was dropped at picking for having no words. The
+  picking rules now keep such clips.
+- The critic gets a strip of 8 frames for an idea with few words; one real critic read all 5 strips in its packet.
+- When it runs is as he set it: on by itself for gameplay and streams in standard and advanced mode, by name in quick
+  mode and on every other video, never in live clipping. "no eagle eye" or `"eagle_eye": "off"` turns it off.
+- Cost: the 52 moments took 0.16 M new tokens ($1.28) next to 3.36 M for the whole run: about 5 to 7 percent with the
+  strips. Waiting: about 1 to 2 minutes more, plus the helpers' look.
+- `python run.py test`: 269 tests pass (9 new). His checks are in ClipKaro's `docs/test-list.md`, section 3.
+- The new clips it found on his stream were not added to his 36-clip project; that waits for his word.
