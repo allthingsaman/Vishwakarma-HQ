@@ -1,11 +1,11 @@
 # CK-006: Eagle Eye finds long fights too
 
-- **Status:** waiting for yes
+- **Status:** building
 - **Project:** ClipKaro
 - **Kind:** fix (proposed by Claude, from the owner's question)
 - **Size:** one window
 - **Asked:** 22 December 2026, in a chat about whether Eagle Eye can see gameplay better
-- **Approved:** not yet. He said "yes, write up CK-006" on 22 December 2026: that is a yes to this write-up, not to building it.
+- **Approved:** 22 December 2026: "yes, CK-006 is approved, build it"
 - **Spec:** [spec.md](spec.md)
 
 ## What you want
