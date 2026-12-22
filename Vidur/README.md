@@ -18,7 +18,7 @@ advice from real numbers, never flattery.
 
 | ID | Task | Kind | Status |
 |---|---|---|---|
-| | No tasks yet. | | |
+| VD-001 | [Gemini's free calls go to the meme writer first, and the experiments work](tasks/pending/001-gemini-calls-for-the-writer/task.md) | fix | approved (22 Dec 2026), building |
 
 Work before December 2026 is recorded in Vidur's `CHANGELOG.md` and `docs/roadmap.md`.
 
