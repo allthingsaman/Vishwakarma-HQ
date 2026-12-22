@@ -1,11 +1,12 @@
 # VD-002: Vidur watches for new repos and tech that would improve a Vishwakarma project
 
-- **Status:** waiting for yes
+- **Status:** approved (building phase 1, on the laptop)
 - **Project:** Vidur
 - **Kind:** feature
 - **Size:** big (in phases, one window each)
 - **Asked:** 22 December 2026, in a chat in the Vishwakarma folder
-- **Approved:**
+- **Approved:** 22 December 2026, on the plan with GitHub's trending list included and VD-001 first: "yes, approve
+  VD-002"
 - **Spec:** [spec.md](spec.md)
 
 ## What you want

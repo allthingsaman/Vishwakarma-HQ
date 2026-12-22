@@ -19,7 +19,7 @@ advice from real numbers, never flattery.
 | ID | Task | Kind | Status |
 |---|---|---|---|
 | VD-001 | [Gemini's free calls go to the meme writer first, and the experiments work](tasks/pending/001-gemini-calls-for-the-writer/task.md) | fix | approved (22 Dec 2026), building |
-| VD-002 | [Vidur watches for new repos and tech that would improve a Vishwakarma project](tasks/pending/002-repo-and-tech-watcher/task.md) | feature | waiting for yes |
+| VD-002 | [Vidur watches for new repos and tech that would improve a Vishwakarma project](tasks/pending/002-repo-and-tech-watcher/task.md) | feature | approved (22 Dec 2026), building |
 
 Work before December 2026 is recorded in Vidur's `CHANGELOG.md` and `docs/roadmap.md`.
 
