@@ -92,3 +92,13 @@ docstring of `clipper/eagleeye.py`.
 - **Not covered:** a scene the sound model never marked, like the car crash at 1:23:36.
 
 ## Changes while building
+- **Step 0 (22 December 2026):** one more search found no newer sound model that replaces the one we use, so the marks
+  stay as they are.
+- **15 new moments, not 16.** The surest marks go first, so 50:49 is taken before 50:39 and 51:06.
+- **A mark's row is centred 3 s after its start** (9 s before to 9 s after). The usual row ends 6 s after, which cuts a
+  shootout short.
+- **"14 of 16 are action" was too kind.** That was Claude's own look, counting any shooting. The helper, which decides in
+  a real run, called 4 of 15 clips. For comparison, CK-005's 52 moments gave 8 clips.
+- **30 moments per helper stays.** Trying 34 needs its own paid test to save about $0.25 on a long stream.
+- **The other stream** was checked by running `marks()` on its real `cues.json` (no marks, so nothing is added). The
+  picture scan was not run for it.

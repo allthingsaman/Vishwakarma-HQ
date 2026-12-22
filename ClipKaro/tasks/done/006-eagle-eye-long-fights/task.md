@@ -1,6 +1,6 @@
 # CK-006: Eagle Eye finds long fights too
 
-- **Status:** building
+- **Status:** done
 - **Project:** ClipKaro
 - **Kind:** fix (proposed by Claude, from the owner's question)
 - **Size:** one window
@@ -56,3 +56,14 @@ extra waiting: the marks are already made.
 - A local AI model that describes the video: the ones checked so far need more than this laptop's 4 GB graphics card.
 
 ## Result
+22 Dec 2026. ClipKaro commit `908bf22` on `develop`, pushed. It is part of v3.4.1, which is not released yet.
+
+- On his stream Eagle Eye now shows 67 moments instead of 52: all 52 of before, and 15 from gunfire and crashes in the
+  sound. Three are in the hospital shootout and one is in the kayak chase.
+- A fresh helper looked at the 15 and called 4 of them clips: 3 parts of the hospital shootout and 1 garage fight, which
+  had been added by hand before (clip 36). It said no to the kayak chase: too unclear on the frames.
+- So on this stream the one new find is the hospital shootout, the scene this task was about.
+- Cost: about 0.06 M tokens for the 15 moments, about 2 percent of that stream's run.
+- His four-hour stream with friends has no marks, so nothing changes there.
+- `python run.py test`: 274 tests pass with the start-to-end one (3 new).
+- To watch: the crash at 1:23:36 still has no mark, as the task said.
