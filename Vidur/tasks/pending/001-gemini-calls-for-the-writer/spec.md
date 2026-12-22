@@ -116,3 +116,14 @@ the memory note.
 - Deploying needs the owner's yes after the trial, outside the :40 to :46 window, and restarts Hermes (new DB layout).
 
 ## Changes while building
+
+- **One commit, not one per step** (`7b226d1` on `vidur-1.22.0`): the steps share the same few files (`ai.py`,
+  `keys.py`), and each step alone would leave the tests half done.
+- **A switch for the reserve**: `limits.gemini.keep_for_writer` (default true). False turns the "kept for the meme
+  writer" check off without touching the chain, so the way back is one setting he can change from the chat.
+- **A cut-off JSON answer goes to the next model at once**: asking the same model again would be cut the same way, so
+  it is not retried. A cut-off plain answer that has text is still used, as before.
+- **The tests sit in one new file**, `tests/test_calls.py` (20 tests: the counter, the judge's chain and the reserve,
+  the settings, `writer_need`), plus one in `tests/test_experiments.py` (the designer says it was cut off). The suite:
+  1071 tests pass (1051 before).
+- **`calls` is a safe read command in the chat** (`vidur_command`), like `status`.

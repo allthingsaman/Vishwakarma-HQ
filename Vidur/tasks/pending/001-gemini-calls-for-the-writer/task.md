@@ -40,8 +40,9 @@ The health check of 22 December found, on the server's own records:
 - Vidur's tests pass (`python -m unittest`), with new tests for each change.
 
 ## The way back
-The old judge chain is one setting: `ai.meme_judge.spare: meme_writer`. The rest only adds a counter and gives the
-designer more room to answer; the previous commit undoes it.
+Two settings bring the old judge back, with no deploy: `limits.gemini.keep_for_writer: false` (the judge borrows the
+writer's model again, as before) or `ai.meme_judge.spare: meme_writer` (the old chain itself). The rest only adds a
+counter and gives the designer more room to answer; the commit before 1.22.0 undoes all of it.
 
 ## Not in this task
 - The health card's wording ("may have failed") and a per-model line: next, once the counter has two days of data.
