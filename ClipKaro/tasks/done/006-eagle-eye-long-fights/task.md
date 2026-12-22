@@ -56,7 +56,8 @@ extra waiting: the marks are already made.
 - A local AI model that describes the video: the ones checked so far need more than this laptop's 4 GB graphics card.
 
 ## Result
-22 Dec 2026. ClipKaro commit `908bf22` on `develop`, pushed. It is part of v3.4.1, which is not released yet.
+22 Dec 2026. ClipKaro commit `908bf22` on `develop`, pushed. It is part of v3.4.1, released on
+`develop` the same day (`6b371e4`).
 
 - On his stream Eagle Eye now shows 67 moments instead of 52: all 52 of before, and 15 from gunfire and crashes in the
   sound. Three are in the hospital shootout and one is in the kayak chase.

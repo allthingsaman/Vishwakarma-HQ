@@ -12,7 +12,7 @@ captions that appear word by word, in Hindi, Hinglish and English.
 
 ## Ideas waiting to become tasks
 
-- **3.4.1:** the fixes from the owner's test of every part of 3.0 to 3.4 (ClipKaro's `docs/test-list.md`).
+- **3.4.2:** the fixes from the owner's test of every part of 3.0 to 3.4.1 (ClipKaro's `docs/test-list.md`).
 - **Cheaper models for the helpers,** where a blind test shows no drop in quality (on hold, the owner's call).
 
 ## Tasks
