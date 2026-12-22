@@ -123,7 +123,16 @@ the memory note.
   writer" check off without touching the chain, so the way back is one setting he can change from the chat.
 - **A cut-off JSON answer goes to the next model at once**: asking the same model again would be cut the same way, so
   it is not retried. A cut-off plain answer that has text is still used, as before.
-- **The tests sit in one new file**, `tests/test_calls.py` (20 tests: the counter, the judge's chain and the reserve,
+- **The tests sit in one new file**, `tests/test_calls.py` (19 tests: the counter, the judge's chain and the reserve,
   the settings, `writer_need`), plus one in `tests/test_experiments.py` (the designer says it was cut off). The suite:
   1071 tests pass (1051 before).
 - **`calls` is a safe read command in the chat** (`vidur_command`), like `status`.
+- **Docs** (`74f91b2`): CHANGELOG, `docs/building.md` 3.30, the example settings; an experiment's own calls in
+  `writer_need` got their own number (`TEST_CALLS`, 2) instead of borrowing `experiments.TRIES`, which means something
+  else (the same value, so the result is the same).
+- **Dry run on a copy of the server's data** (22 Dec, 11:15 copy, made-up key values, no internet): at 11:15 Hydrogen
+  rests on all 6 keys (0 left, the writer needs about 6), so the judge goes to NVIDIA; at 13:35 120 are left and the
+  writer needs about 51, so the judge may borrow Hydrogen; with 84 Hydrogen calls counted by 18:00, 36 are left
+  against 51 needed, so they are kept for the writer.
+- **The trial with real models waits** for the owner's OK to let the lab run read the laptop's key file (the laptop's
+  permission check stopped it on 22 Dec).
