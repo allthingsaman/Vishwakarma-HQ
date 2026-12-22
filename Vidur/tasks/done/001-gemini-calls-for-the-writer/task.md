@@ -1,6 +1,6 @@
 # VD-001: Gemini's free calls go to the meme writer first, and the experiments work
 
-- **Status:** approved (building, tested on the laptop first)
+- **Status:** done (deployed 22 December 2026)
 - **Project:** Vidur
 - **Kind:** fix (proposed by Claude, from the owner's health check)
 - **Size:** one window
@@ -51,3 +51,19 @@ counter and gives the designer more room to answer; the commit before 1.22.0 und
 - More Gemini keys: decided after two days of the counter.
 
 ## Result
+
+## Result
+- **Done 22 December 2026.** Built, tried on the laptop with the server's models (15:20 to 16:15 IST), deployed to the
+  server at 18:03 to 18:14 IST, and pushed to the project's `develop` branch (his words: "yes, deploy it and push to
+  develop"). Vidur 1.22.0, database layout 40, 1074 tests.
+- **Commits** in the Vidur repo: `7b226d1` (the counter, the judge's chain, the room), `74f91b2` and `37f200c` (docs),
+  `eea0694` and `c5a166b` (fixes from the trial), `5e8cd82` (version), `89431ce` (deploy note); `develop` = `89431ce`.
+- **Different from the spec** (the trial's findings, see spec.md "Changes while building"): busy replies count against
+  Google's free day, so a busy Gemini model now gets two tries, not three; the experiments also needed the designer to
+  know the page's checks and the writer to use only the page's own pictures; NVIDIA's big model, the judge's last line,
+  got its own room (12,000 tokens), a new setting.
+- **Done-when items:** all met but one in part. The experiment was made end to end for Gaming Things; ALL THINGS's
+  designer got only "busy" replies from Google that afternoon and was not tried again after the fixes (the trial key's
+  calls were used up). The server's experiments at 19:00 and 19:30 on 22 December are the live check.
+- **Watch:** `python -m vidur calls` for two days: the busy share, how often the writer's model is cut off while
+  thinking, and the pair judging's share. Then the exact number of Gemini keys, and whether to judge 36 pairs a call.
