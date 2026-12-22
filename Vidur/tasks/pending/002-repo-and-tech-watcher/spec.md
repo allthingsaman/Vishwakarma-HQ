@@ -1,0 +1,105 @@
+# Spec VD-002: Vidur watches for new repos and tech that would improve a Vishwakarma project
+
+- **Written:** 22 December 2026
+- **Research last checked:** 22 December 2026
+- **Code:** Vidur's repo (Advisor-Vidur), a new branch from the VD-001 branch once that is deployed
+
+Read [task.md](task.md) first: it says what is wanted. This spec says how.
+It is a plan, not a contract: if you find a better way while building, take it and write it under "Changes while
+building", with why. A change to *what* the task does (not *how*) needs the owner's yes first.
+
+## Step 0: research again (always, before any code)
+1. Search online for anything newer: free strong models, their limits, GitHub's and Meta's APIs, small text readers (OCR).
+2. Check that the facts below still hold, and the code as it is today.
+3. Better way found? Take it, and write it under "Changes while building" with the source.
+4. Put today's date in "Research last checked".
+
+## What we know
+
+### Research (all tested on 22 December 2026)
+- **The Instagram page can be read** through Meta's official API with Vidur's own login (Business Discovery, as
+  `radar._discovery` does): caption, time, link, views and the Reel's cover picture (`thumbnail_url`). The Reel's video
+  file is not given. About 5 posts a day; captions never hold a link, and about 1 in 6 names no repo.
+- **The cover holds the link.** The page's Reels start on the repo's page in a browser, so the address bar shows
+  `github.com/owner/name`. A plain text reader (rapidocr, ClipKaro's `subtitles.py` uses it) read 4 of 4 exactly, in
+  about 2 seconds each, with no AI call. The page's YouTube channel puts the repo's name in each title: a second way.
+- **GitHub's trending list** loads without a login. Its API gives README, file list, code, commits and people: 60 calls
+  an hour without a key.
+- **The judge:** 14 real repos against facts about the six projects, the answers fixed first, one run:
+
+  | Model | Right | Wrong suggestions |
+  |---|---|---|
+  | Nemotron 3 Ultra (NVIDIA, free) | 12 of 14 | 0 |
+  | gpt-oss-120b (Groq, free) | 8 of 14 | 4 |
+  | Nemotron 3.5 Super (NVIDIA, free) | 8 of 14, 5 with no answer | 0 |
+  | four other big models on NVIDIA's free service | no answer within 50 seconds | - |
+
+  Gemini was not tested: its free calls are used up by the memes every day.
+- **NVIDIA's limit:** 14 calls at once were partly refused (429); 8 seconds apart, none. No daily limit is published;
+  Vidur makes about 270 calls a day there with no error. The second NVIDIA key is unused. The free service is for trying
+  things out and can be busy: on 22 December every picture call was refused for a while (503). So nothing here may
+  depend on one service.
+
+### The code today
+- `vidur/scout/watches.py`: the watch engine (`OWN`, `make`, `timed`); a watch with nothing new sends nothing.
+- `vidur/scout/news.py`: tech news at 10 AM from Hacker News and Google News, with a "why it matters" line from the
+  headline only. It never compares a story with a project.
+- `vidur/publish/radar.py` `_discovery`, `watched`: reads other Instagram pages, with rests after refusals.
+- `vidur/ai.py` `ask_json`, `ai.meme_spare` (Nemotron 3 Ultra); `vidur/keys.py`; `vidur/collect/github.py`.
+- `vidur/buttons.py`: cards with buttons in his chat.
+
+### The evidence
+`Vidur/private/reports/repo-watcher-test-2026-12-22/` (local only: the repos' names, the answer key, every raw answer).
+
+## The plan
+
+**Phase 1: the project cards and the judge, on the laptop. Nothing is deployed.**
+1. One card per project in `private/cards/projects/`: what it has, which tool does each job and why that one was chosen,
+   what was tried and rejected, what it still needs, what it can't use (no Mac, 4 GB graphics card, a server with no
+   graphics card, zero rupees, three languages). Written from each project's README, CHANGELOG and docs, checked by the owner.
+   Tulika's card holds nothing from its private plan that shouldn't reach an outside AI service.
+2. `vidur/scout/repos.py`, the judge in four steps, cheapest first:
+   - **Code gate, no AI:** seen before, no licence, archived, a paid service or a Mac needed.
+   - **First look:** README and card facts → already have / doesn't fit / worth a look. Must name what the project uses today.
+   - **Deep read, only for "worth a look":** the file list, the main code files, commits, people, age. Is there real code, or
+     text around a paid product? Does the code do what the README claims? Read as text through the API: never cloned,
+     installed or run.
+   - **The doubter:** a second call told to prove the find is useless or already built. Only what survives is sent.
+3. Role `ai.scout_judge`: Nemotron 3 Ultra; calls at least 8 seconds apart; second NVIDIA key first. When it is down the
+   repo waits for the next run. No weaker model steps in, because a weak judge suggests what we already have.
+4. The test: about 40 repos (30 posts and a day's trending list), answers fixed first, plus traps: things a project already has.
+   Refine the cards and prompts until the pass mark in task.md holds. A fresh reviewer reads every answer.
+
+**Phase 2: the watcher on the server.**
+5. Finding the repo: caption name → cover's address bar by OCR (else the AI that sees pictures) → the YouTube title. Then GitHub
+   must confirm that the repo exists and fits the caption. Unsure: marked "not found", never guessed.
+6. `repos` joins `watches.OWN`: collected through the day, judged at night away from the 1 AM job, a card in the morning only when
+   there is a find. DB table `repo_finds` (repo, source, day, verdict, project, why, his answer).
+7. The card and its buttons. "Make it a task" keeps it on a list that the next Claude window reads: Claude checks the find once
+   more, then writes the task in Vishwakarma-HQ. "Not useful" becomes a lesson for the judge.
+8. The Sunday review gets one line: how many were looked at, sent, and why the rest were not.
+9. Chat path: `/repos`, `/repos new`, "check this repo <link>", on/off through `/watches`.
+10. The health card warns when the page can't be read for 2 days, or a project's version is newer than its card.
+
+**Phase 3: tech news,** when the owner has given his sources. The 10 AM list stays; its stories also go through the judge, and
+only a real fit for a project is marked. New sources are added in the settings.
+
+## Tests
+- Unit tests with made-up data: `tests/test_repos.py` (caption and address reading, the gate, each verdict, the doubter, a busy
+  service, a README that tries to give orders), `tests/test_scout.py`, `tests/test_buttons.py`, `tests/test_db.py`.
+- The real check: step 4, then three days on the server that only write to a log, read by Claude before the first card is sent.
+
+## Docs to update
+`docs/building.md`, `docs/capabilities.md`, `CHANGELOG.md`, `settings/vidur.example.yaml`, `CLAUDE.md`, `manual-tests.md`,
+`../HANDOVER.md` and the memory note.
+
+## Cost and risk
+- Zero rupees. About 10 to 20 NVIDIA calls and under 100 GitHub calls a day (estimate), no Gemini. The server has 10 GB of memory
+  free and a load of 0.3; OCR needs a small extra library there, to be measured first.
+- The free judge missed 2 of 14 useful repos in the first test. Missing one is cheaper than sending junk; the test in step 4
+  shows if better cards fix it.
+- READMEs are strangers' text and may carry hidden orders. The judge has no tools, and its answer is only ever shown.
+- Meta may stop giving the page or the cover: then GitHub's trending list still works.
+
+## Changes while building
+<Empty until building. Each change: what, why, the source.>
