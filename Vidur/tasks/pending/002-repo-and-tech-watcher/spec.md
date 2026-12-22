@@ -102,4 +102,21 @@ only a real fit for a project is marked. New sources are added in the settings.
 - Meta may stop giving the page or the cover: then GitHub's trending list still works.
 
 ## Changes while building
-<Empty until building. Each change: what, why, the source.>
+**Phase 1, 22 December 2026** (Vidur's branch `vidur-1.23.0`, on top of 1.22.0; nothing deployed):
+- **The main NVIDIA key first, the next one only when it rests**, not "second key first": the owner's rule of 9 December
+  2026. The judge makes 10 to 40 calls a day, so the main key has room, and no special code is needed.
+- **Finding the repo, on 58 real Reels:** the address was read right on 58 of 58 (0.5 s each on two processor threads), and
+  GitHub confirmed 56; the other two repos no longer exist there. One search call of GitHub confirms several repos at once
+  and repairs look-alike letters (l and I, 0 and O). Two Reels showed a translated page and two a model's page on a model
+  site: both are handled. So the page's YouTube titles aren't needed.
+- **Code picks the telling lines** (memory, languages, systems, money, licence) out of the whole README, because what
+  decides is often far down. The pages of models a README names are read too: they hold the weights' own licence.
+- **The judge must copy the card line a repo touches, and code checks that the line exists** in that project's card.
+- **A close call is asked three times and the middle answer counts:** the same repo got 6 of 10 in one run and 4 in the next.
+- **A list of links is never a message**, only a line in the Sunday list, as are other near misses (5 of 10). A fresh
+  reviewer called such lists homework, not an improvement.
+- **Finds for a project on hold are marked** (`on_hold`), so the owner can choose: now, or when the project goes on.
+- For phase 2: finds that meet the same need go out as one message.
+- **The test so far:** on 60 repos the judge had never seen, 0 of 47 were wrongly sent and 2 of 4 useful ones were found, so
+  the goal (3 of 4) is not met yet. The changes above came after that. A third set of 96 unseen repos, its answers
+  already fixed, checks them; it was stopped on 22 December, when the owner put the task on hold until the next day.
