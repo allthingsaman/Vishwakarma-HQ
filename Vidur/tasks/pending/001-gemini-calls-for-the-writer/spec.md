@@ -134,5 +134,18 @@ the memory note.
   rests on all 6 keys (0 left, the writer needs about 6), so the judge goes to NVIDIA; at 13:35 120 are left and the
   writer needs about 51, so the judge may borrow Hydrogen; with 84 Hydrogen calls counted by 18:00, 36 are left
   against 51 needed, so they are kept for the writer.
-- **The trial with real models waits** for the owner's OK to let the lab run read the laptop's key file (the laptop's
-  permission check stopped it on 22 Dec).
+- **The trial with real models ran** on 22 Dec, 15:20 to 16:15 IST, after the owner's go-ahead ("You can go ahead and
+  start the trial"): Gemini key 1, then the server's last key (6) when key 1's day was used up; nothing posted. Google
+  was very busy: 77 Gemini calls, 18 answered, 55 busy.
+- **Found by the trial, fixed in the same version** (`eea0694`, `c5a166b`):
+  - Busy replies count against the free day (a key's 21st call was refused after 17 busy replies). Step 6's second
+    half is done: a busy Gemini model is left for its backup after two tries, not three.
+  - The designer's room was the cause of "no answer" (2,500: cut off thinking; 8,000: answered). Two more reasons no
+    experiment was made: the designer didn't know the page's checks (a style of made-up counts, 12 of 12 turned
+    down), and the writer copied pictures the page doesn't have (12 of 12). Both fixed in the prompts; the first
+    experiment was then made end to end.
+  - NVIDIA's big model, the judge's last line, reasons before it answers and was cut off with 4,000 and 6,000 tokens.
+    A model's own room is now a setting; it gets 12,000. With room it always answered, and on one shortlist its ranking
+    was closer to a blind human-style ranking than the usual judge's.
+- **Left for the counter's numbers after the deploy**: how often the meme writer's model is cut off while thinking, and
+  step 6's first half (fewer pair-judging calls); then the exact number of Gemini keys.
