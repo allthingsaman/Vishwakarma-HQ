@@ -117,6 +117,23 @@ only a real fit for a project is marked. New sources are added in the settings.
   reviewer called such lists homework, not an improvement.
 - **Finds for a project on hold are marked** (`on_hold`), so the owner can choose: now, or when the project goes on.
 - For phase 2: finds that meet the same need go out as one message.
-- **The test so far:** on 60 repos the judge had never seen, 0 of 47 were wrongly sent and 2 of 4 useful ones were found, so
-  the goal (3 of 4) is not met yet. The changes above came after that. A third set of 96 unseen repos, its answers
-  already fixed, checks them; it was stopped on 22 December, when the owner put the task on hold until the next day.
+
+**The tests, 22 and 23 December 2026** (answers fixed before each run; the server's own model; three fresh reviewers labelled
+207 repos without seeing the judge's answers: 5 "send", 20 "maybe", 182 "no"):
+
+| Repos the judge had never seen | Wrongly sent | Useful found |
+|---|---|---|
+| 60 | 0 of 47 | 2 of 4 |
+| 96 | 1 of 75 | 1 of 4 |
+| 62, what GitHub's search gives first for each open need (nobody picked them) | 2 of 45 | 2 of 3 |
+
+So the goal "3 of every 4 useful ones found" was not met in any single run. Each run led to general fixes:
+- **A model's page is judged on its weights**, not on code it doesn't have; the first reader's open questions and every line
+  about Hindi reach the code reader; a licence GitHub can't name is read, not taken for "none".
+- **Every step reads the facts of the owner's machines.** Without them the judge made up a graphics chip.
+- **The gain must be a line that really stands in the repo's text**; code checks it. A find he already knows, or whose first
+  step can't be done on his machines, is stopped by code.
+- **Two tiers instead of one line** (waits for the owner's yes): a message only from 7 of 10; a 6, a list of links and every
+  find for a project on hold go into one short Sunday list. The size moves by about one between runs, so one line either
+  sends weak finds or loses good ones. With the two tiers: 2 messages, none of them a reviewer's "no"; 15 finds for the
+  Sunday lists, 4 of them a "no". Of the 5 "send" repos 1 comes as a message, 3 on a Sunday, 1 is turned down.

@@ -1,6 +1,6 @@
 # VD-002: Vidur watches for new repos and tech that would improve a Vishwakarma project
 
-- **Status:** approved (phase 1 built on the laptop; its last test is on hold since 22 December 2026, his word)
+- **Status:** approved (phase 1 built and tested on the laptop, 23 December 2026; phase 2 waits for his yes on the two tiers)
 - **Project:** Vidur
 - **Kind:** feature
 - **Size:** big (in phases, one window each)
