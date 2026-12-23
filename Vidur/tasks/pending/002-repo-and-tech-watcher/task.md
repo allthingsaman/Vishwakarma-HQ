@@ -1,12 +1,15 @@
 # VD-002: Vidur watches for new repos and tech that would improve a Vishwakarma project
 
-- **Status:** approved (phase 1 built and tested on the laptop, 23 December 2026; phase 2 waits for his yes on the two tiers)
+- **Status:** building (phase 2, the watcher, is live on the server since 23 December 2026 and only writes a log until
+  three nights of it have been read; phase 3, tech news, waits for his sources)
 - **Project:** Vidur
 - **Kind:** feature
 - **Size:** big (in phases, one window each)
 - **Asked:** 22 December 2026, in a chat in the Vishwakarma folder
 - **Approved:** 22 December 2026, on the plan with GitHub's trending list included and VD-001 first: "yes, approve
   VD-002"
+- **Phase 2 approved:** 23 December 2026: "yes, build phase 2 with the Sunday list" (a message only from 7 of 10; a 6,
+  lists of links and finds for a project on hold in a short Sunday list; three days of only writing a log first)
 - **Spec:** [spec.md](spec.md)
 
 ## What you want
@@ -52,3 +55,8 @@ One setting, `scout.repos.on: false`, or `/watches off repos` in the chat, turns
 - More Gemini keys, and VD-001's trial and deploy (they come first).
 
 ## Result
+- **Phase 2, 23 December 2026:** live in Vidur 1.23.0 (deployed 16:47 to 16:50 IST, database layout 41, 1152 tests; code on the
+  project's `develop`). It collects through the day and judges from 3 to 6 AM. Nothing is sent yet.
+- **Not met yet:** "at least 3 of every 4 useful ones found": 5 of 11 on repos the judge had never seen (3 of 167 wrongly
+  sent). The higher bar and the Sunday list came out of that.
+- **Next:** read the log of the nights of 24, 25 and 26 December, then switch the messages on.

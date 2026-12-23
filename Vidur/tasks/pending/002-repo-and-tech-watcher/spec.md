@@ -1,7 +1,7 @@
 # Spec VD-002: Vidur watches for new repos and tech that would improve a Vishwakarma project
 
 - **Written:** 22 December 2026
-- **Research last checked:** 22 December 2026
+- **Research last checked:** 23 December 2026 (phase 2: Meta's fields, the text reader on the server, GitHub's limits)
 - **Code:** Vidur's repo (Advisor-Vidur), a new branch from the VD-001 branch once that is deployed
 
 Read [task.md](task.md) first: it says what is wanted. This spec says how.
@@ -133,7 +133,22 @@ So the goal "3 of every 4 useful ones found" was not met in any single run. Each
 - **Every step reads the facts of the owner's machines.** Without them the judge made up a graphics chip.
 - **The gain must be a line that really stands in the repo's text**; code checks it. A find he already knows, or whose first
   step can't be done on his machines, is stopped by code.
-- **Two tiers instead of one line** (waits for the owner's yes): a message only from 7 of 10; a 6, a list of links and every
+- **Two tiers instead of one line** (his yes, 23 December 2026): a message only from 7 of 10; a 6, a list of links and every
   find for a project on hold go into one short Sunday list. The size moves by about one between runs, so one line either
   sends weak finds or loses good ones. With the two tiers: 2 messages, none of them a reviewer's "no"; 15 finds for the
   Sunday lists, 4 of them a "no". Of the 5 "send" repos 1 comes as a message, 3 on a Sunday, 1 is turned down.
+
+**Phase 2, 23 December 2026** (Vidur 1.23.0; the plan's steps 5 to 10 are in Vidur's `docs/building.md`, section 3.31):
+- **The text reader on the server, measured first:** 1.5 seconds a cover on one core, 365 MB of memory while it runs, 272 MB
+  of disk in a Python folder of its own. 23 of 23 repos on the newest covers were found, one after GitHub repaired a letter.
+- **No picture AI as a backup for the text reader.** The free one answered "busy" on every call for two days, and the
+  text reader didn't need it. When no address is found the post counts as "not found".
+- **A new kind of post:** a daily "top 10" of pictures names its repos only in the caption. Those names are taken from
+  GitHub's own list, or looked up when one repo of exactly that name stands far above the rest (10 of 10 right).
+- **One job of its own** (3 to 6 AM, after the 1 AM learning) collects and judges; the morning's card goes out with the other
+  daily lists. Six new repos took the judge five minutes.
+- **One message per need, at most three a morning.** A need that had a message in the last 30 days goes to the Sunday list.
+- **"Not useful" reaches only the last reader**, for that project. Until there is one, the prompt is word for word the
+  tested one.
+- **A fresh reviewer read the code** before the deploy and found seven weak spots (an outage that could empty the waiting
+  list, a failed call taken for "gone", numbered points taken for a list of repos, and others). All are fixed, with tests.
