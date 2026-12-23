@@ -167,3 +167,18 @@ install notes for other makes of card.
   - reading card memory costs a moment each time: ask per piece, not per picture.
 
 ## Changes while building
+### Phase 1 (23 December 2026)
+Step 0: nothing newer replaces the plan. For phase 3, the README of CTranslate2 now offers builds for AMD cards (ROCm)
+([source](https://github.com/OpenNMT/CTranslate2)): check them there. On Linux, AMD's free card memory can be read from
+`/sys/class/drm/card*/device/mem_info_vram_*` ([source](https://docs.kernel.org/gpu/amdgpu/driver-misc.html)).
+- **Card memory, measured** (`card.NEED_MB`): the Hinglish model 3.4 GB, not the 2.3 GB the docs said. The extra 1 GB
+  is Whisper's five guesses at a hard stretch; the lighter way makes one guess.
+- **On the processor while the card is busy, the Hinglish model stays** (about 4x the length of the sound, against 1.5x
+  for the model used without a card). Reason: half the mistakes, one alphabet in the whole transcript, and the work goes
+  back to the card within a minute of it being free. A broken or too small card gets the faster model, as before.
+- **A lighter way that fits now is taken at once;** the wait is only for when nothing fits.
+- **Careful listening does not always finish on the processor:** only when at most 15 minutes of sound are left. More is
+  left out and can be heard later (`run.py hear` goes on where it stopped), because clipping works without it.
+- **The wait is one limit for a whole job,** not for each stretch, and there is none during live clipping.
+- `run.py relisten` and the wide copy (`landscape`) use the manager too. `"device": "cpu"` also covers Eagle Eye.
+- One commit, not one per step: the steps share one file and one set of tests.

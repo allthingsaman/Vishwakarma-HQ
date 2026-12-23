@@ -1,6 +1,6 @@
 # CK-008: Use the graphics card wherever it saves time, and never crash when it is busy
 
-- **Status:** approved
+- **Status:** building (phase 1 of 4 done, 23 December 2026)
 - **Project:** ClipKaro
 - **Kind:** feature
 - **Size:** big (in four phases, one window each)
@@ -63,3 +63,12 @@ Already on the card: writing down the words, careful listening, the edit's final
 - PostKaro's and DesignKaro's rare encodes: small fixes later, with no task.
 
 ## Result
+**Phase 1, the card manager: done 23 December 2026** (ClipKaro `5c82b47` on `develop`, not released yet).
+- Tested with the real models and a small program that takes the card's memory: at the start (it waited, then used the
+  card), in the middle (only the stretch being heard was done again), and with no waiting allowed (it began on the
+  processor and went back to the card by itself). An edit whose card encoder was killed halfway came out whole.
+- With a free card the words are exactly the same as before.
+- Found on the way: Hinglish needed 3.4 GB of card memory at its hardest moments, so any 4 GB card with less free
+  could fail. It now has a lighter way that needs 2.4 GB.
+- To watch: when the card stays busy for longer than the wait, Hinglish on the processor takes about 4 times the length
+  of the sound until the card is free again.
