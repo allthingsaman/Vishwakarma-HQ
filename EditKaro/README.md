@@ -41,7 +41,7 @@ EditKaro's.
 | EK-013 | [A README you can see](tasks/done/013-visual-readme/task.md) | docs | done (17 Dec); README work needs no task from now on |
 | EK-014 | [EditKaro's material on another drive](tasks/done/014-links-to-another-drive/task.md) | bug fix | done (17 Dec, 2.1.1) |
 | EK-015 | [A thumbnail, titles and a description that earn the click](tasks/pending/015-title-thumbnail-description/task.md) | feature | waiting for yes (five phases) |
-| EK-016 | [The graphics card everywhere, and a faster full edit](tasks/pending/016-graphics-card-everywhere/task.md) | feature (speed) | approved (23 Dec 2026; four phases) |
+| EK-016 | [The graphics card everywhere, and a faster full edit](tasks/pending/016-graphics-card-everywhere/task.md) | feature (speed) | building (phase 1 of 4 done, 23 Dec 2026) |
 | EK-017 | [A B-roll search that is faster and keeps going when YouTube refuses](tasks/pending/017-broll-search-fast-and-steady/task.md) | feature (speed) | approved (23 Dec 2026; two phases) |
 | EK-018 | [The library gives its best: better quality first, and the right person](tasks/pending/018-library-best-quality-right-person/task.md) | feature | approved (23 Dec 2026) |
 | EK-019 | [What a film review taught: EditKaro's defaults](tasks/pending/019-lessons-from-a-film-review/task.md) | default | approved (23 Dec 2026; two phases) |
@@ -57,7 +57,7 @@ EditKaro noted for itself during that edit.
 ## Build order (EK-016 to EK-021)
 
 One fresh window per line, opened in the EditKaro folder, on `develop`:
-1. EK-016 phase 1 (the stopwatch: it proves every later gain)
+1. EK-016 phase 1 (the stopwatch: it proves every later gain): done, 23 Dec 2026
 2. EK-020 phase 1 (fixes; no card needed)
 3. EK-018 (the library)
 4. EK-019 phase 1, then phase 2 (the defaults)

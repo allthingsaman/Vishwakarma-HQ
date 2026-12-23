@@ -1,6 +1,6 @@
 # EK-016: The graphics card everywhere, and a faster full edit
 
-- **Status:** approved
+- **Status:** building (phase 1 of 4 done)
 - **Project:** EditKaro
 - **Kind:** feature (speed)
 - **Size:** big (in phases, one window each)
@@ -41,3 +41,15 @@ One setting per group, all on by default: `"vision_gpu"` (there already), `"mode
 The B-roll search's waits for the internet (EK-017). A better card or a paid cloud computer. Resolve's own export speed.
 
 ## Result
+- **Phase 1, the stopwatch (23 Dec 2026, EditKaro commits d572564, 7a71e5f, 6bcbc90, 8b5de3a and the docs after it, on `develop`):**
+  - `python run.py timing <project>` lists every step of an edit with its minutes, how often it ran, and card or processor;
+    under it the time steps side by side saved, the time a page waited, the time between the steps, and breaks. EditKaro
+    measures by itself from now on; edits made before have no times.
+  - `python run.py gpu` lists all 14 models and 11 video jobs with "card" or "processor" and why: 9 of 25 are on the card
+    today. It starts the models that should be there, so the list is what really happens.
+  - `editkaro/card.py` is the one place a step asks for the card; phases 2 to 4 build on it. **Nothing moved to the card yet and
+    nothing is faster yet:** that is phases 2 to 4.
+  - Checked on Windows, on a copy of one minute of a real recording: the old and the new code gave the same gestures,
+    blur stills and picture fingerprints, to the bit. The Linux path is tested with made-up sessions only.
+  - Different from the spec: spec.md, "Changes while building". All tests pass, with 14 new ones.
+  - Open: [ ] the owner's next edit measured from start to end (`timing`): the numbers phases 2 to 4 are compared with.

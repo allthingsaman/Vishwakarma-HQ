@@ -1,7 +1,7 @@
 # Spec EK-016: The graphics card everywhere, and a faster full edit
 
 - **Written:** 23 Dec 2026
-- **Research last checked:** 23 Dec 2026
+- **Research last checked:** 23 Dec 2026 (again before phase 1)
 - **Code:** EditKaro's repo, built on the `develop` branch
 
 Read [task.md](task.md) first: it says what is wanted. This spec says how.
@@ -79,3 +79,24 @@ Four windows. No new downloads expected. Risk: a model gives slightly different 
 processor then); two jobs filling the card's memory (the planner); heat on a laptop during long runs.
 
 ## Changes while building
+**Phase 1 (23 Dec 2026)**
+- **run.py writes the line, not `common.py`.** Only run.py knows how long a command really took and whether it failed or was
+  stopped; the command tells it the project and what ran on the card through a small temporary file (`common.clock`).
+- **Lines without a project are not kept** (`style`, `library`), and `timing`, `gpu` and `test` are not measured. Only the names
+  of a command's options are kept, never what was typed. A command killed from outside leaves no line.
+- **`gpu` keeps its speech test** after the list; `gpu tiny` is the test alone (install.py uses it).
+- **"Is the card free"** = at most half its memory in use. The steps already on the card don't ask it (as before); the ones
+  phase 2 moves will (`card.session`, `if_free`).
+- **The settings `"models_gpu"`, `"video_gpu"` and `"steps_together"` come with their own phases:** today they would do nothing.
+
+**Facts for phase 2 (they correct "The code today")**
+- The hand and expression models already run through ONNX Runtime (`vision._session`), not OpenCV. Only the two face
+  models (finding a face, whose face it is) go through OpenCV.
+- The search by meaning and the text half of the picture model are 8-bit files, and DirectML has no 8-bit support
+  (EditKaro's `docs/research.md`): on the card they need a full or half-precision file (a download), or they stay on the processor.
+- `teaser.py` already writes on the card (it uses `render.video_encoder`): only its reading is left for phase 3.
+- NVIDIA's own part for RTX 30-series cards and newer is on PyPI by itself now (`onnxruntime-ep-nv-tensorrt-rtx` 0.5.1); NVIDIA
+  says over 50 % faster than DirectML ([NVIDIA](https://developer.nvidia.com/blog/deploy-ai-models-faster-with-windows-ml-on-rtx-pcs),
+  [what it needs](https://nvidia.github.io/TensorRT-RTX-EP-ABI/prerequisites.html)). Not measured here: it is a new download, so
+  ask the owner first. Not through Windows ML's Python package: a user reports a crash there with exactly this part
+  ([report](https://github.com/microsoft/WindowsML/issues/22)). DirectML's package is unchanged (1.24.4).
