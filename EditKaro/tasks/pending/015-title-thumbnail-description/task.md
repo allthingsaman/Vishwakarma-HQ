@@ -4,102 +4,112 @@
 - **Project:** EditKaro
 - **Kind:** feature (for every creator; the owner's kinds of channel, gaming, tech and movies / entertainment /
   anime, come first)
-- **Size:** big (five phases, one window each)
-- **Asked:** 2026-12-23, your message with two designers' Instagram pages
+- **Size:** big (five phases, one window each; phase 2 may need two)
+- **Asked:** 2026-12-23, your message with two designers' Instagram pages; rewritten the same night after your first
+  real number, your wider wish, and a night of tests on your computer
 - **Approved:**
 - **Spec:** [spec.md](spec.md)
-- **Fits into:** the posting step (`post`, 0.13.0), the style card (how a niche is measured), the reader (what the
-  video is about), the storyboard page (how you answer), brands (your colours and fonts)
+- **Fits into:** the posting step (`post`, 0.13.0), the reader (what the video is about), the gestures step (your
+  expressions, already measured), the B-roll library (film pictures), the critic (a fresh look before you see it),
+  brands (your colours and fonts)
 
 ## What you want
 "I made EditKaro to edit my video, then ClipKaro to clip my video, but still there is something missing. A good title,
 description and thumbnail matter a lot."
-- **When EditKaro finishes an edit, you have a thumbnail, a title and a description** with a high chance of working on
-  YouTube.
-- **You don't know what kind of thumbnail works right now.** EditKaro should find that out itself, and keep finding it
-  out, because it changes.
-- **The look you admire:** the thumbnails two designers make (the pages you sent), above all those of the Hindi
-  movie-explainer channel you like. (Their names stay on this computer: `private/sources.md` in this folder.)
-- **Your picture comes from you;** backgrounds, characters and art can come from the internet, with the keys EditKaro
-  already has.
-- **No money at first.** Claude can't make pictures, and Gemini's free key for programs can't either. For the next
-  three months you have a Pro plan on one account: the picture is made there.
-- **General too.** Later you may open-source it: it must work for any creator and any niche, not only yours.
+- **An extension of EditKaro that thinks for itself.** It finds out what works on YouTube right now, has the ideas,
+  finds the pictures (the B-roll library first, then the internet), and makes the thumbnail. **It asks you only when
+  it cannot find what an idea needs.** Mostly the thumbnail; the titles and the description too.
+- **The look you admire:** the thumbnails two designers make, above all those of the Hindi movie-explainer channel
+  you like, and a big gaming channel's for your streams. (Names stay on this computer: `private/sources.md`.)
+- **The best tools there are, on your own computer.** "Your intelligence, my thumbnail is dependent on your
+  intelligence": Claude studies how professional designers work, and EditKaro carries that knowledge.
+- **Nothing that ends in three months.** Your Google plan ends; Claude stays. So the picture is not made in Google's
+  page.
+- **Your picture comes from you** (a face bank you record once); film and game pictures from the library and the
+  internet, with the keys EditKaro has.
+- **No money.** **General too:** later you may open-source it, so it must work for any creator and niche.
 
 ## Your answers (23 Dec 2026)
-- **The plan:** Google's (Gemini). The picture is made in its page.
-- **The face bank:** yes, you record the clip of expressions; the guide: [face-bank-guide.md](face-bank-guide.md).
-- **Your face:** only when the idea needs it, not in every thumbnail.
-- **Gaming and tech:** you like the thumbnails of one creator's two channels (a tech one and a gaming one), and the
-  gaming thumbnails of the second designer. They are the first reference channels of those niches (names local).
-  Tech joins gaming and movies as a kind of video the playbook and the study cover.
-- **The designers' Instagram posts matter** (they may show how they work), and new ones should keep coming in.
-  Tested the same day: Instagram's own interface gives their posts, pictures included, through the Instagram login
-  PostKaro already has. They do show how they work: one posts his sketch above each thumbnail, the other builds the
-  scene with empty faces first. Both are now in the plan (the spec, "What the designers' own posts show").
+- **Where the picture is made:** on your computer. Tested that night: two free picture models run on your 4 GB
+  graphics card as it is (a full-size scene in 17 seconds to 1 minute).
+- **Your face in thumbnails:** in every gaming and live-stream thumbnail; in movie reviews when it fits, and you
+  lean toward "in all of them too".
+- **Real actors and real people:** only real stills and photos, never drawn by the model. Masks, suits, creatures
+  and game characters may be drawn.
+- **What you see:** the three finished thumbnails, not the ideas first. EditKaro asks before that only when
+  something is missing.
+- **Words on the thumbnail:** whatever fits the video (English or Hinglish), always in Roman letters.
+- **The designers' new posts:** fetched from this computer (the Instagram login PostKaro holds), whenever a thumbnail
+  is to be made and the last look is over a week old. Your assistant on the server may announce new posts later.
+- **The face bank:** you record the clip ([face-bank-guide.md](face-bank-guide.md)). Until then: frames from your
+  recordings (EditKaro already knows your strongest expressions in each) and your 8 earlier photos.
+- **Film pictures:** the film database's pictures are fine to use (your decision).
+- **The pose pack** (99 grey figures in poses): a help for ideas and poses; there is no other part.
+- **Gaming and tech:** the thumbnails of one creator's two channels (tech and gaming), the second designer's gaming
+  thumbnails, and the big gaming channel you named. Tech joins gaming and movies as a kind of video.
 
 ## Why
-- **Today EditKaro writes one title and a few lines** (`post`, final/post-texts.json), from Claude's general sense. No
-  rules, nothing measured, no choice.
-- **For the thumbnail it only saves photos of you and a prompt.** On 15 Dec I put a thumbnail together myself (your
-  cut-out photo, a glow, a sticker edge); you said you didn't like it or its style.
-- **The thumbnails you admire are not a photo with a title on it.** I looked at 24 of that channel's most-watched
-  ones: each is one idea you understand in a second (the host crying behind a film poster; a villain's metal hand on
-  an actor's throat), a very big face with a strong feeling, one strong colour, and 0 to 3 words. Only 7 of the 24
-  show the host at all. That takes an idea first, then a picture made for it. One of the two designers says so of
-  his own work: a sketch, then AI, then finishing by hand (about a tenth of the work), and keeping a face the same is
-  the hard part.
-- **YouTube changed this year:** it now tests up to 3 thumbnails and 3 titles on your own viewers and keeps the one
-  that got the most watch time. So the honest job is 3 strong, different pairs; YouTube picks the winner.
-- **Nobody can promise "viral".** Every study of titles and thumbnails says so itself. What EditKaro can do: follow
-  what is measured, look like the best of your niche, check itself before you see it, and learn from which one won.
+- **The first real number.** The thumbnail of a film review, put together on 23 Dec from nine separate pieces with
+  seven groups of words, got **2.6 % of 235 viewers to click** in its first hours. Too few to be sure, but it breaks
+  everything measured: many small things, small faces, words that repeat the title.
+- **The thumbnails you admire are not a collage.** 80 posts of the two designers and 48 thumbnails of the two
+  channels, looked at one by one: each is ONE scene where two things touch (a villain's hand on a scared man's neck;
+  a host holding burning popcorn in a burning cinema), one or two very big faces, one prop that tells the story, one
+  background colour, 0 to 3 words that give the feeling and never repeat the title.
+- **They all work the same way, and it can be done here.** The designer sketches the idea; a picture model draws the
+  scene with an empty or stand-in face; the real face goes in last; the finish is by hand. Tested on your computer:
+  the scene, your real head set into it, and the blending all work (the spec, "Tested on his computer").
+- **YouTube tests thumbnails itself now:** up to 3 thumbnails and 3 titles on your own viewers; the one with the
+  most watch time stays. So the honest job is 3 strong, different pairs.
+- **Nobody can promise "viral".** What EditKaro can do: follow what is measured, look like the best of your niche,
+  check itself before you see it, and learn from which one won.
 
 ## Done when
-Built in five phases, one fresh window each, in this order.
+Built in five phases, one fresh window each, in this order (the thumbnail first, as you asked).
 
-1. **The rules, the titles and the description.**
-   - A thumbnail-and-title playbook (`data/packaging-playbook.md`: for everyone, then gaming, tech, and movies /
-     entertainment / anime), each rule with where it comes from.
-   - `post` gives **3 titles** (short, the film or game first, each a different angle) and a description built by the
-     rules (the first two lines, chapters, credits, at most 3 hashtags).
-   - `python run.py post <project> --check` says what breaks a rule.
-2. **What works right now, measured.** `python run.py thumbnail --study <niche>` looks at the last 50 videos of each
-   channel of a niche (yours, or ones EditKaro finds), finds the ones watched far more than that channel's usual,
-   and writes a **thumbnail card**: which layouts, how many words, which colours, how big the face, which title
-   shapes. It asks to look again when the card is over a month old.
-3. **Your photos.** EditKaro picks your best faces from the recording (sharp, eyes open, a strong expression), and
-   keeps a **face bank** across videos. A two-minute clip of expressions you record once fills it (shock, laugh,
-   crying, pointing, thinking).
-4. **Three ideas, then three thumbnails.**
-   - A page shows 3 ideas, each a thumbnail sketch with its title, and why. You answer on the page ("B, but with the
-     villain bigger").
-   - For each idea EditKaro writes the prompt and puts your photos and the film or game pictures in one folder; you
-     make the picture in the Gemini app with your Pro plan (paste, attach, download: about a minute each) and drop it
-     back.
-   - EditKaro draws the words itself (sharp, your brand's font, Hindi letters right), and checks: is the face still
-     you, can it be read at phone size, is the corner where YouTube puts the time free, does it say something the
-     title doesn't, does it show what the video really has, and does it stand out among today's thumbnails of your
-     niche (a page that looks like YouTube's home, light and dark).
-   - On the test video (a copy of `fresh-test`): `final/thumbnail/` holds A, B and C (at least 1280 x 720) with
-     their titles, ready for YouTube's "Test & compare".
-5. **Learning.** `python run.py thumbnail <project> --won B` keeps which pair won, with what it looked like. After a
-   few videos EditKaro shows what wins on your channel, as hints (rules only with your yes).
+1. **Your faces.** `python run.py thumbnail --faces "<your clip>"` fills a **face bank** (each expression, looking
+   straight, left and right, cut out cleanly), kept on D and used by every video. Without a clip, EditKaro takes the
+   strongest expressions from the recording itself. On your clip: at least 12 named expressions you agree are you at
+   your most expressive.
+2. **The picture maker.** From one idea written as a scene, `python run.py thumbnail <project> --make` produces a
+   finished thumbnail on your computer, with nothing done by hand:
+   - the scene drawn by the picture model, in three layers (something near the camera, the faces, a simple background
+     in one colour);
+   - your real head from the face bank set in, lit like the scene, blended; real actors from real stills;
+   - the finish a professional gives it (the edge light, sharpness, one colour grade over everything), from the
+     craft handbook;
+   - the words drawn by code (0 to 3, Roman letters, your brand's font);
+   - checks by code: it is still your face, readable at phone size, the corner where YouTube puts the time is free,
+     the words differ from the title.
+   On the film review: three thumbnails (at least 1280 x 720) that you would upload.
+3. **Thinking for itself.** `python run.py thumbnail <project>` does everything: looks at what works now (the
+   designers' new posts, the most-watched thumbnails of your niche's channels, kept as a **thumbnail card**), writes
+   three different ideas from what the video is about, finds the pictures, makes the three thumbnails, and lets a
+   fresh critic compare them at phone size with today's thumbnails of your niche (two rounds of fixes at most). You
+   get one page with A, B and C. It stops to ask only when an idea's picture cannot be found.
+4. **The titles and the description.** A playbook of rules (each with where it comes from); `post` gives **3 titles**
+   (short, the film or game first, each a different angle, each paired with a thumbnail) and a description built by
+   the rules; `python run.py post <project> --check` says what breaks a rule.
+5. **Learning.** `python run.py thumbnail <project> --won B` keeps which pair won YouTube's test, with what it looked
+   like. After a few videos EditKaro shows what wins on your channel, as hints (rules only with your yes).
 6. Every phase: EditKaro's own tests pass (`python run.py test --full`), with new tests for what changed, on
    made-up Ramayan examples.
 
 ## The way back
 - `"thumbnail": false`: no thumbnail work; photos and a prompt as today.
+- `"thumbnail_ideas": "ask"`: the three ideas are shown for your yes before any picture is made.
 - `"titles": 1`: one title, as today.
 - `"thumbnail_study": false`: the playbook alone, nothing measured.
+- The picture models are files in one folder on D (13 GB): deleting the folder removes them.
 
 ## Not in this task
-- **Paying per picture** (about ₹3-5 each through Gemini's paid key, fully automatic). Built so it can be added the
-  day you, or another creator, want it.
-- **A picture model on your own computer:** your graphics card (4 GB) is too small for the ones that keep a face.
 - **A score that predicts clicks:** none can be trusted. YouTube's own test decides.
 - **Uploading the thumbnail and starting the test for you:** YouTube's test can only be started in YouTube Studio.
-- **Watching the designers' pages by itself:** needs a small addition to PostKaro (it holds the Instagram login): a
-  shared task, written when you say so. Until then their posts are fetched on your word.
-- **Covers for Shorts and the Instagram teaser:** ClipKaro's side; a later task (a CK or SH number).
+- **Drawing real people's faces with the model.** Only your own face is ever blended by a model, on your computer,
+  from your own photos.
+- **A picture maker on the internet as the main road.** One free one works with your key and is kept as a spare for
+  backgrounds without people; it refuses film stills.
+- **Your assistant on the server watching the designers:** a task of its own (a VD number) when you want it.
+- **Covers for Shorts and the Instagram teaser:** ClipKaro's side; a later task.
 
 ## Result

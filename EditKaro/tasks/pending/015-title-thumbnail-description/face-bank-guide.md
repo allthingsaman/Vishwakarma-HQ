@@ -4,7 +4,7 @@ One clip of your expressions, recorded once. EditKaro cuts the best photo of eac
 thumbnails, video after video. Thumbnails are seen very small, on a phone: a face from a normal recording is usually
 too calm. These are posed, on purpose.
 
-(Phase 3 of [EK-015](task.md) moves this page into EditKaro's `docs/`.)
+(Phase 1 of [EK-015](task.md) moves this page into EditKaro's `docs/`.)
 
 ## Before you press record
 - **Camera:** the one you record your videos with, 4K, sideways (landscape), the lens at the height of your eyes.
@@ -15,6 +15,9 @@ too calm. These are posed, on purpose.
   Your hands must stay inside the picture when you raise them or point.
 - **Clothes:** a plain t-shirt or shirt with no words and no logo. If you wear glasses in your videos, wear them, and
   tilt them a little down if the lights shine in them.
+- **The clip-on mic:** take it off your collar (a mic on the chest ends up in every photo). The camera's own sound
+  is enough to hear the names you say.
+- **Hair and glasses:** as in your videos, so the photos match you there.
 - **Focus:** on your face. Stand still on one spot.
 
 ## How to do each one
@@ -45,9 +48,10 @@ too calm. These are posed, on purpose.
 A calm face, mouth closed: straight at the camera, then turned half left, half right, a little up, a little down.
 Two seconds each.
 
-## If you have two more minutes
-- Numbers 1, 3, 5 and 10 again with your body turned a little to the left, then a little to the right. In a
-  thumbnail you often look at the thing beside you.
+## Two more minutes that help a lot
+- Numbers 1, 2, 3, 5, 6 and 9 again with your **head** turned a little to the left, then a little to the right (say
+  "shock left", "shock right"). In a thumbnail you often look at the thing beside you, and your photo must look the
+  same way as the body it is set on: a test on 23 Dec failed exactly there.
 - For gaming: numbers 1, 3 and 9 again with your headphones on.
 
 ## When it is recorded

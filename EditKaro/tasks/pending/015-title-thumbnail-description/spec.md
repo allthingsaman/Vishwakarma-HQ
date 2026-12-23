@@ -1,6 +1,6 @@
 # Spec EK-015: A thumbnail, titles and a description that earn the click
 
-- **Written:** 2026-12-23
+- **Written:** 2026-12-23 (rewritten the same night: the picture is made on his computer, the thumbnail comes first)
 - **Research last checked:** 2026-12-23
 - **Code:** EditKaro's repo, built on the `develop` branch
 
@@ -8,8 +8,8 @@ Read [task.md](task.md) first: it says what is wanted. This spec says how.
 It is a plan, not a contract: if you find a better way while building, take it and write it under "Changes while
 building", with why. A change to *what* the task does (not *how*) needs the owner's yes first.
 
-Five phases, one fresh window each, opened inside the EditKaro folder ("Build EK-015, phase N"). This repo is public:
-other creators', designers' and tool makers' names are not in this spec. Channels are channel-1 to channel-6 and
+Five phases (phase 2 may need two windows), one fresh window each, opened inside the EditKaro folder ("Build EK-015, phase N"). This repo is public:
+other creators', designers' and tool makers' names are not in this spec. Channels are channel-1 to channel-7 and
 studies are study A to D; their names and links are in `private/sources.md` in this folder (on the owner's computer
 only), and the reference channels' links go to EditKaro's `styles/<niche>/sources.json` (local only), as for the
 style card.
@@ -62,9 +62,31 @@ designers' posts" below):
   drawing of the scene into a realistic one. His hosts stand in the middle between the game's characters, hands
   toward the camera, as through a wide lens.
 
-What this gives the plan: the ideas page draws the same kind of sketch (step 11); the prompt names the three layers,
-the edge light and the simple background (step 12); and the picture can be made in two steps, the scene with an
-empty face and then his face on it, which is the designers' own answer to "the face changes" (step 13).
+**The bigger look (the same night, with his yes): the newest 40 posts of each designer and channel-7.**
+- **Designer 1, 40 of 40 posts are a sketch above the finished thumbnail.** Beside every part of the sketch he
+  writes who makes it: "AI" (the scene, bodies, clothes, hands, the background), "face RT" (the real face, retouched
+  by hand), "title", "motion blur hand". What repeats:
+  - one scene where two things touch each other (a hand around a neck, a tiny figure held in a giant palm, a puppet
+    on strings, a face under a boot), never separate pictures side by side;
+  - one or two people; for a topic with many people, a row of five heads, the middle one biggest, one gesture for all;
+  - a prop that tells the story (popcorn on fire in a burning cinema, a torn wedding card, a toy car in a giant hand);
+  - 0 to 3 words in a box, top right or bottom, giving the feeling ("It's over...", "No mercy"), never the title;
+  - one background colour, the opposite of the subject's colour;
+  - his most liked posts (over 10,000 likes each): one face, one prop, 2-3 words.
+  - a masked or suited character fills a third to half of the picture; a mask is not a real person's face.
+- **Designer 2 shows the picture model's output beside the finished thumbnail:** the whole scene with a blank head
+  (smooth skin, a thin cross; hair and beard already right), then the real face set in. Faces fill 50-70 % of the
+  height; a coloured light on the edge of the face; one badge or logo as the only extra.
+- **Channel-7** (a big Hindi gaming and live-stream channel; the 24 most-watched of its newest 60): his face on the
+  right, as tall as the picture, always a strong expression; ONE other thing on the left (a person in a white rounded
+  frame, or the game's scene); 2-4 words bottom left, white plus one colour; one emoji; the game's logo. About a
+  third are an invented scene with his real face in it: the designers' recipe.
+- **His own first number:** a film-review thumbnail put together from nine separate pieces with seven groups of
+  words got 2.6 % of 235 impressions in its first hours. Too few to judge, and exactly what the above says not to do.
+
+What this gives the plan: every idea is written as one scene in three layers (step 11); the picture is made in
+two steps, the scene with a stand-in face and then the real face on it (step 6), which is the designers' own answer
+to "the face changes".
 
 **The tech and gaming channels he named** (channel-5 and channel-6, one creator; 12 most-watched thumbnails each,
 looked at directly): the host is in every one.
@@ -152,33 +174,66 @@ fixed list in phase 2 starts from these:
   study below reads public pages with yt-dlp, as the B-roll search does, and keeps the card, not the numbers. A risk
   to name when this is open-sourced.
 
-**4. Making the picture.**
-- **Gemini's free key for programs makes no pictures at all** ("Not available" on every picture model,
-  [rate limits](https://aistudio.google.com/docs/rate-limits.md.txt)). Paid: about $0.03-0.05 a picture at 2K with
-  the newest model ([pricing](https://aistudio.google.com/docs/pricing)).
-- **A Google AI Pro plan** gives pictures in the Gemini app and in AI Studio's web page, not through a key
-  ([Google AI plans](https://ai.google.dev/gemini-api/docs/google-ai-plans)). How many a day is not stated plainly
-  (reports: about 100 a day, or a 5-hour allowance); far more than the 3-9 a video needs.
-- The newest Gemini picture model takes up to 4 pictures of a person and 10 of things, makes 16:9 at 1K / 2K / 4K,
-  and is at or near the top for joining several pictures and for English words
-  ([docs](https://aistudio.google.com/docs/image-generation),
-  [board](https://arena.ai/leaderboard/image-edit/multi-image-edit)). Keeping a face the same is every model's weakest
-  point ([test](https://img.ly/ai-benchmarks/findings/consistency/)): the face must be checked. Hindi letters come
-  out wrong often enough at small sizes that code should draw them.
-- **On this computer:** nothing fits. The card has 4 GB; the smallest openly licensed model that keeps a face needs
-  about 13 GB.
-- **Words:** the headless Chrome that the moving graphics already use shapes Hindi exactly as a browser does. Free
-  fonts with Hindi and Latin (OFL): Anek Devanagari, Poppins, Mukta, Teko, Khand, Baloo 2, Rozha One
-  ([list](https://api.fontsource.org/v1/fonts?subsets=devanagari)).
+**4. Making the picture (tested on his computer on 23 Dec 2026, with his yes).**
+- **His computer:** an NVIDIA RTX 3050 Laptop card with 4 GB, 15 GB of memory. The first version of this spec said
+  no picture model fits. Wrong since late 2025: small models in compressed files, run by a program that keeps most
+  of the model in ordinary memory, do fit.
+- **The program:** stable-diffusion.cpp (MIT; release `master-1288` of 22 Dec 2026, the Windows CUDA 12 build with
+  its runtime files; [the project](https://github.com/leejet/stable-diffusion.cpp),
+  [memory guide](https://github.com/leejet/stable-diffusion.cpp/blob/master/docs/guides/performance.md)). One
+  command-line program, nothing to install into EditKaro's Python.
+- **Two models, both Apache 2.0:**
+
+  | | Z-Image-Turbo | FLUX.2 klein 4B |
+  |---|---|---|
+  | Files | `z_image_turbo-Q3_K.gguf` 3.1 GB, `Qwen3-4B-Instruct-2507-Q4_K_M.gguf` 2.5 GB, `ae.safetensors` 0.3 GB | `flux-2-klein-4b-Q4_0.gguf` 2.5 GB, `Qwen3-4B-Q4_K_M.gguf` 2.5 GB, `flux2-vae.safetensors` 0.3 GB |
+  | Does | a scene from words; goes over a given picture lightly (`-i`, `--strength`) | a scene from words; changes or continues given pictures (`-r`, one or two) |
+  | Steps | 8 | 4 |
+  | Measured | 1024 x 576 in 39 s; 1280 x 720 in 59 s; a light pass (strength 0.25) in about 25 s | 1024 x 576 in 17 s; 1280 x 720 with references in about 60 s |
+  | Guide | [z_image.md](https://github.com/leejet/stable-diffusion.cpp/blob/master/docs/models/z_image.md) | [flux2.md](https://github.com/leejet/stable-diffusion.cpp/blob/master/docs/models/flux2.md) |
+
+  The flags that worked: `--cfg-scale 1.0 --steps 8` (klein: `4`, with references `--sampling-method euler`)
+  `--offload-to-cpu --vae-tiling`. Nothing else was stopped; the card had 171 MB in use. Everything: 13 GB in the
+  EditKaro material folder (`tools/picture-model/`, on D for him).
+- **A blank head works:** "a completely blank, smooth, featureless head with a thin cross" comes out exactly so,
+  with hair, body, clothes, prop and light right.
+- **His face, the hard part, in the order that worked:**
+  1. klein, given a close photo of him, draws a man of his type in the scene (glasses, beard, hair, the expression,
+     the scene's light), but not him: he judged it "40 % like me". It is a stand-in, never the result.
+  2. His whole head (hair, glasses, ears), cut out cleanly from his own 4K frame, is set over the stand-in: the five
+     face points of both (the face finder EditKaro has) give the place, size and turn; 5 % bigger so the stand-in is
+     covered; faded out at the jaw so the drawn neck stays; his colours pulled three quarters of the way to the
+     stand-in's, and the stand-in's large light and shadow shapes carried onto his face.
+  3. Z-Image-Turbo goes over the whole picture at strength 0.25: edges and light melt together, and he stays
+     himself. At 0.4 the expression gets stronger but the face starts to change.
+  4. His true face (eyes, nose, mouth) from step 2 is set back softly on top (85 %).
+  - What failed first: only the inner face pasted with a soft edge (he called it ugly: a cut-out stuck on); a stand-in
+    with a turned head against a photo looking straight (two pairs of glasses); a prop in front of the neck gets
+    covered by his cut-out. So: the scene is asked for the head direction of the chosen photo, the face bank holds
+    three directions, and props stay clear of the head or are masked.
+- **The cut-out:** the BiRefNet general model (MIT, 1 GB, ONNX) with EditKaro's own onnxruntime. On the 4 GB card it
+  runs out of memory (DirectML): the processor, 20-50 s a picture. The model for blurring his background (made for a
+  person on video) loses half of a cloak on a still: not for this.
+- **Sharpening:** Real-ESRGAN's small Windows program (BSD), four times bigger in seconds on the card.
+- **His expressions are already measured:** `read/face-hands.json` holds happiness, surprise and sadness five times a
+  second for every recording; the strongest frames, 8 s apart, came out by code in seconds. They are talking faces,
+  milder than a posed one: the face bank is still wanted.
+- **Picture makers on the internet, tried with his keys:** one gives a free daily allowance that draws a 1024 x 576
+  background without people in 2-6 s, but answers "flagged" when a film still is the reference: a spare for
+  backgrounds only (`"thumbnail_spare": true`). Another's picture service ended on 6 Dec 2026. Gemini's free key for
+  programs makes no pictures, and its page refuses real public figures; his plan there ends in three months.
+- **Words:** the headless Chrome that the moving graphics already use. Roman letters only (his answer); the brand's
+  font, else a heavy free one (OFL): Anek Latin, Poppins, Teko, Khand, Baloo 2
+  ([list](https://api.fontsource.org/v1/fonts)).
 - **Is it still him:** OpenCV's face-match model (SFace, in the OpenCV model zoo EditKaro already downloads from;
   check its licence and threshold when building).
 - **No score predicts clicks:** no open model or data exists; the paid tools don't publish how theirs work.
-- **Others' open thumbnail makers** (three small Claude Code skills, 1-10 stars): a prompt and headshots to a picture
-  model, 4 pictures. None picks frames from the video, measures a niche, draws the words itself, checks the result or
-  handles Hindi. Nothing to copy.
-- **Film and game pictures:** TMDB (already used; free for non-commercial use, its terms forbid "derivatives": a
-  warning, he decides, rule 9), the B-roll library's own stills, the game's official art found by the researcher's
-  web search. IGDB and RAWG are free for non-commercial use, each with a key: only if the web search proves too weak.
+- **Film and game pictures:** the B-roll library's own stills first, then the film database EditKaro already uses
+  (its terms speak of non-commercial use and no "derivatives": told to him, his decision is to use them), then the
+  researcher's web search for a game's official art.
+- **The craft of finishing** (how professionals make a face belong to a scene, the edge light, the grade, the
+  letters): studied from designers' own tutorials and articles the same night; phase 2 puts it into
+  `docs/knowledge/thumbnail-craft.md` and follows it.
 
 ### The code today
 - `editkaro/post.py:92` `texts()`: reads Claude's `final/post-texts.json` (`youtube.title`, one title), checks
@@ -192,110 +247,130 @@ fixed list in phase 2 starts from these:
 - `editkaro/brand.py`, `colours.py`: his fonts and colours. `graphics.py`: pages turned into pictures by a headless
   Chrome (`assets/graphics/*.html`). `boardserver.py`, `firstboard.py`: a page with answer boxes and one Submit.
 - `editkaro/youtube.py`: the one way to run yt-dlp. `library.py`: `library.db`, where learning across videos lives.
+- `editkaro/card.py`: the one place a step asks for the graphics card (EK-016); `timing`: the stopwatch.
 - No thumbnail code. After `final`, Claude saves frames to `final/thumbnail-photos/` by hand.
 
 ### The evidence
 - `output/fresh-test/final/thumbnail-photos/`: the 8 photos picked by hand on 15 Dec (the picker should find these
   or better). `output/fresh-test/read/reader.json`: what the ideas are made from.
-- The contact sheets of 23 Dec are not kept; phase 2 makes them again.
+- On the owner's computer only, from the night of tests: the two designers' 80 posts and channel-7's sheets, the
+  test pictures (the scene with a blank head, the stand-in, his head set in, the blended result) and three small
+  test scripts (the fetch of the posts, the head setting, the face picking). The builder reads the research file
+  named in `private/sources.md` first.
 
 ## The plan
+The thumbnail first (his words: "mostly it is for thumbnail"), the titles after.
 
-### Phase 1: the rules, the titles, the description
-1. `docs/knowledge/packaging.md`: the research above, in simple words, with the links.
-2. `data/packaging-playbook.md`, numbered rules, "Universal" then "Gaming" then "Movies, entertainment, anime", each
-   with its source. The starting set:
-   - **The pair:** the title and the thumbnail are one message in two halves; the thumbnail never repeats the title.
-   - **Thumbnail:** one idea, readable in a second at phone size; one main face or thing, at most three things in
-     all; a face shows a feeling that fits the video; one strong colour; 0-3 words (none is fine), big, in the
-     brand's font; nothing important in the bottom right corner (the time sits there); it shows what the video has.
-   - **Title:** 30-50 characters when it can; the film or game first; one angle; Latin letters for Hinglish; at most
-     one or two words in capitals (gaming may use all capitals: its section); a number only as a promise; no emoji
-     unless the niche card shows it winning; true.
-   - **Three pairs differ in the idea,** not in a colour: e.g. the claim, the question, the feeling.
-   - **Description:** two lines that say what the video is, with the film's or game's name and the one or two words
-     people search; then chapters; links; credits; up to 3 hashtags; nothing copied from the last video.
-3. `post-texts.json` gets `youtube.titles` (a list of 3; `title` alone still works) and `youtube.hashtags`.
-   `post.py` checks: length (warn over 60, refuse over 100), the same first word in all three (warn: the film's name
-   may be), capitals, hashtags (over 3 warn, over 60 refuse), the first two lines name the subject. Warn, never
-   block (rule 9), except YouTube's hard limits. The kit for PostKaro carries title A; B and C are listed for the
-   test. Setting `"titles": 3`.
-4. The `edit-video` skill (step 8) and `full-edit`: write the texts by the playbook.
+### Phase 1: his faces
+1. `editkaro/cutout.py`: the cut-out model as a part of EditKaro (asks `card.py`; the processor when the card
+   cannot; one picture at a time; the model in `vision.py`'s list of models, 1 GB, asked before the download).
+2. `editkaro/thumbphotos.py`, `python run.py thumbnail <project> --photos`: candidates from `read/face-hands.json`
+   (the strongest of each expression, 8 s apart) and the gesture marks (a laugh, a hand on the face, pointing);
+   scored by sharpness, eyes open, face size, how strong the expression is; each gets its head direction (from the
+   five face points: straight, left, right) and a cut-out; the best 8-12 as full frames from the raw recording
+   (never an edit copy) in `final/thumbnail/photos/`, with `photos.json`.
+3. **The face bank:** `python run.py thumbnail --faces "<a clip of expressions>"` picks the same way and keeps the
+   photos in the EditKaro material folder (`faces/`, on D for him) with `faces.json` (name, direction, how strong,
+   the file, its cut-out), reused by every video. He says each expression's name before making it
+   ([face-bank-guide.md](face-bank-guide.md), which moves to `docs/face-bank.md`): the transcript's word times name
+   the photos; one without a spoken name is named by the expression model, marked unsure. The cut-outs run in the
+   background with progress (about 40 s each on his processor).
 
-### Phase 2: what works right now (the thumbnail card)
-5. `editkaro/thumbstudy.py`, `python run.py thumbnail --study <niche> [--add <channel link>]`:
+### Phase 2: the picture maker (may need two windows)
+4. `editkaro/picturemodel.py`: finds the program and the models in the material folder (`tools/picture-model/`);
+   `python run.py thumbnail --setup` lists what is missing with sizes and downloads it after a yes (13 GB; resumes a
+   broken download; his network resets often). Three calls: `scene(words, size, seed)`, `change(pictures, words)`,
+   `go_over(picture, strength)`. One at a time (rule 6), through `card.py`, timed by the stopwatch. No card, or a
+   card under 4 GB: it says so and offers the spare on the internet for backgrounds, or his own picture dropped
+   into `A/in/`.
+5. **An idea is a file:** `final/thumbnail/A/idea.json`: the scene in three layers (what is near the camera, who is
+   in the middle and what they do to each other, the one-colour background), the people (`owner` with the expression
+   and direction wanted; `still` with a file; `drawn` for a mask, a suit, a creature, a game character), the prop,
+   the words (0-3), the colour, where the empty space is.
+6. `editkaro/thumbnail.py`, `python run.py thumbnail <project> --make [A]`, the order that worked in the tests:
+   - the scene by the model, with a stand-in where he will be (klein with his chosen photo as the reference, the
+     head direction of that photo asked for in words; no prop across the head or neck);
+   - his cut-out head set over the stand-in (place, size and turn from the five face points; 5 % bigger; faded at
+     the jaw; colours and large light shapes pulled to the stand-in's);
+   - real people other than him: only their real stills, cut out and set in the same way; nothing of them is drawn;
+   - a light pass over the whole picture (strength 0.25), then the true faces set back softly;
+   - the finish from the craft handbook (the edge light, clarity, one grade over everything, a dark edge), in code;
+   - four times bigger and sharp, cut to 2560 x 1440;
+   - the words by the headless Chrome (`assets/thumbnail/words.html`: the brand's font and colours, a box or a bar,
+     a slight tilt), then JPEGs at 2560 x 1440 and 1280 x 720.
+   Every step keeps its picture in `A/steps/`, so a bad result shows where it went wrong.
+7. **The checks,** `thumbnail <project> --check`, facts from code: the size; his face matches his photo (the
+   face-match model; fails: made again with another seed, at most 3 times); the biggest face's share of the height;
+   the words' count and their height at 320 x 180; the bottom right corner free; the words differ from the title; a
+   seam check around each set-in head (a hard edge in the picture where the cut-out ended).
+8. `docs/knowledge/thumbnail-craft.md`: the craft handbook in simple words, with its sources.
+
+### Phase 3: thinking for itself
+9. **What works now.** `editkaro/thumbstudy.py`, `python run.py thumbnail --study <niche> [--add <channel link>]`:
    - channels: the niche's `sources.json`; none: Claude proposes 5 by a web search and he confirms (as `style --add`);
-   - per channel the last 50 long videos (yt-dlp's flat list: id, views, length, title; 80 videos came in about 20 s
-     on 23 Dec, but some views were missing: fill those one by one, or find out why);
-   - **outlier** = views / the channel's median views; skip videos under 7 days old; "winners" = the top 8 by that
-     number, "ordinary" = 8 around the median;
-   - thumbnails from YouTube's picture address, two sheets per channel (winners, ordinary), kept under
-     `styles/<niche>/thumbnails/` (local only).
-6. A new helper `editkaro-thumbnail-analyst` (Read, Write), one per channel, all at once: looks at both sheets and
-   the titles and writes `labels.json`: per thumbnail the layout (from a fixed list), words, colours, face size,
-   whose face; and what the winners have that the ordinary ones lack.
-7. Code joins them into `styles/<niche>/thumbnails.json` and `thumbnails.md` (simple words: the 5-6 layouts that
-   win, with how often; words; colours; title shapes and lengths). The card says how many videos it stands on. Over
-   30 days old: one line offering to look again. Setting `"thumbnail_study": true`.
+   - per channel the last 50 long videos (yt-dlp's flat list: id, views, length, title; fill missing views one by one);
+   - **outlier** = views / the channel's median views; skip videos under 7 days old; "winners" = the top 8,
+     "ordinary" = 8 around the median; two sheets per channel under `styles/<niche>/thumbnails/` (local only);
+   - **the designers' posts:** a small script run with PostKaro's own Python (it holds the Instagram login; EditKaro
+     starts it as a separate program, as `post` does, and shares no code) saves new posts with their words and likes
+     to `styles/<niche>/thumbnails/liked/<designer>/`. Before the ideas, when the last look is over 7 days old.
+     PostKaro missing or not connected: skipped with one line.
+10. A new helper `editkaro-thumbnail-analyst` (Read, Write), one per channel or designer, all at once: per thumbnail
+    the layout (from the fixed list), words, colours, face size, whose face; what the winners have that the ordinary
+    ones lack; from a designer's sketch, what he notes. Code joins them into `styles/<niche>/thumbnails.json` and
+    `thumbnails.md` (the 5-6 layouts that win, with how often; words; colours; title shapes). Over 30 days old: looked
+    at again. Setting `"thumbnail_study": true`.
+11. **Three ideas.** `thumbnail <project> --ideas` writes `ideas-input.txt` (what the video is from reader.json, the
+    hook, the people and films, the card's winning layouts, the playbook rules, the faces on hand, the stills the
+    library has). Claude writes three `idea.json` files that differ in the idea itself (say: led by him, by the
+    character, by one word), each one scene where two things touch, with its title.
+12. **Finding the pictures.** For every `still`: the B-roll library's moments first (the sharpest frame of the
+    person, facing the way the scene needs), then the film database, then the researcher's web search. Not found:
+    EditKaro stops and asks once, naming what is missing ("send a picture", "take the other idea", "without it").
+13. **Among today's thumbnails.** A page like YouTube's home (light and dark, phone width) with A, B and C among 12
+    of the card's recent thumbnails. A new blind helper `editkaro-thumbnail-critic` (Read, Write) gets that picture
+    only: which three it would click first, what each of ours says in a second, what is hard to read, what looks
+    stuck on. A thumbnail it cannot read or never picks is made again (at most 2 rounds). His page shows A, B, C,
+    the checks and the critic's words, with a box under each and one Submit (`boardserver.py`).
+14. `python run.py thumbnail <project>` runs 9-13 in order. A new skill `thumbnail`, a step in `full-edit` after the
+    final storyboard and in `edit-video` step 8. `"thumbnail_ideas": "ask"` shows the three ideas as sketches (an
+    outline per figure, a cross for where a face looks, the words' box, short notes) for his yes first. It warns,
+    never blocks: blood that may age-restrict the video, a child, a poster used whole, his face missing in a gaming
+    thumbnail.
 
-### Phase 3: his photos
-8. `editkaro/thumbphotos.py`, `python run.py thumbnail <project> --photos`: candidates from the gesture marks
-   (laugh, big smile, a hand on the face, pointing) and every 2 s elsewhere; scored by sharpness, eyes open, face
-   size, facing the camera, how strong the expression is; the best 8, each a different expression, as full frames
-   and close crops from the raw recording (never from an edit copy) in `final/thumbnail/photos/`.
-9. **The face bank:** `python run.py thumbnail --faces "<a clip of expressions>"` picks the same way and keeps the
-   photos with their expression names in the EditKaro material folder (`faces/`, on D for him), reused by every
-   video. He says each expression's name before making it ([face-bank-guide.md](face-bank-guide.md), which moves to
-   `docs/face-bank.md`): the transcript's word times name the photos; an expression without a spoken name is named
-   by the expression model, marked unsure.
-
-### Phase 4: three ideas, three thumbnails
-10. **Ideas.** `python run.py thumbnail <project> --ideas` writes `final/thumbnail/ideas-input.txt` (what the video
-    is from reader.json, the hook, the people and films, the niche card's winning layouts, the playbook rules, the
-    photos on hand). Claude writes `ideas.json`: 3 pairs, each `{title, idea in one line, layout, feeling, things
-    shown, words (0-3), colour, which photo of him, what to find, why}`.
-11. **The page.** `thumbnail <project> --ideas --open`: the three ideas as rough sketches, the way the designers
-    draw theirs (an outline per figure in its own colour, a cross for where a face looks, the words' bar, short
-    notes: the prop, the light, the feeling, what is near the camera; drawn by the headless Chrome), a box to answer
-    under each, one Submit (`boardserver.py`).
-12. **The folder for the picture.** For each idea kept: `final/thumbnail/A/attach/` (his photo first, then the film
-    or game pictures, at most 6) and `prompt.txt` (which picture is which; keep the man's face exactly as in
-    picture 1; the scene in three layers: what is near the camera, the face, a soft simple background; the light on
-    the edges, the one colour; 16:9; where the empty space for words is; no letters in the picture). Film and game pictures: the B-roll library's stills, TMDB, the researcher's web search.
-13. **Making it, with his plan.** `thumbnail <project> --make A` opens the folder and the page where his plan makes
-    pictures, with the prompt on the clipboard; he attaches, sends, downloads into `A/in/`. Which page (AI Studio's
-    web page lets him choose 16:9 and 2K; the Gemini app is simpler) is decided with him in this phase, on his
-    account. Try both ways on the first real thumbnail and keep the one that holds his face better: one prompt
-    with his photo, or two steps (the scene with an empty, smooth face in his pose and clothes; then "put this man's
-    face on it" with his face-bank photos). Setting `"thumbnail_maker": "app"`; the code keeps one small function per maker so a paid key
-    (`"api"`) can be added later without touching the rest.
-14. **The words.** `assets/thumbnail/words.html` + the headless Chrome: the brand's font and colours, the niche
-    card's style of words (bars, a tilt, an outline), over the picture; 2560 x 1440 JPEG and a 1280 x 720 one.
-    `"thumbnail_words": "code"` ("model" lets the picture model write them: English only).
-15. **The checks**, `thumbnail <project> --check`, facts from code: the size; his face matches his photo (the
-    face-match model; fails -> "make it again", with the prompt changed); the face's share of the height; the words'
-    count and their height at 320 x 180; the bottom right corner empty; the words differ from the title.
-16. **Among today's thumbnails.** A page like YouTube's home (light and dark, phone width) with A, B and C among 12
-    of the niche card's recent thumbnails. A new blind helper `editkaro-thumbnail-critic` (Read, Write) gets that
-    picture only: which three it would click first, what each of ours says in a second, what is hard to read. A
-    thumbnail it can't read or never picks gets one more round (at most 2). His page shows A, B, C, the checks, and
-    the critic's words.
-17. A new skill `thumbnail` (and a step in `full-edit` after the final storyboard, in `edit-video` step 8): the
-    order above, when to ask him, what to say when the face check fails. It warns, never blocks: a real person's
-    face changed (tears, blood), blood that may age-restrict the video, a child, a poster used whole.
+### Phase 4: the rules, the titles, the description
+15. `docs/knowledge/packaging.md`: the research above, in simple words, with the links.
+16. `data/packaging-playbook.md`, numbered rules, "Universal" then "Gaming and live streams", "Tech", "Movies,
+    entertainment, anime", each with its source. The starting set:
+    - **The pair:** the title and the thumbnail are one message in two halves; the thumbnail never repeats the title.
+    - **Thumbnail:** one scene where two things touch, readable in a second at phone size; one or two faces, the
+      biggest at least half the height; a prop that tells the story; one background colour; 0-3 words in Roman
+      letters that give the feeling; nothing important in the bottom right corner; it shows what the video has.
+      Gaming and live streams: his face in every one. Movies: his face when the idea carries it (the default: yes).
+    - **Title:** 30-50 characters when it can; the film or game first; one angle; Latin letters for Hinglish; at most
+      one or two words in capitals (gaming may use all capitals); a number only as a promise; true.
+    - **Three pairs differ in the idea,** not in a colour.
+    - **Description:** two lines that say what the video is, with the film's or game's name and the one or two words
+      people search; then chapters; links; credits; up to 3 hashtags; nothing copied from the last video.
+17. `post-texts.json` gets `youtube.titles` (a list of 3, each naming its thumbnail; `title` alone still works) and
+    `youtube.hashtags`. `post.py` checks: length (warn over 60, refuse over 100), capitals, hashtags (over 3 warn,
+    over 60 refuse), the first two lines name the subject. Warn, never block (rule 9), except YouTube's hard limits.
+    Setting `"titles": 3`. The `edit-video` skill (step 8) and `full-edit` write the texts by the playbook.
 
 ### Phase 5: learning
 18. `thumbnail <project> --won B [--title C]`: kept in `library.db` (a new table: project, niche, the three ideas'
-    layouts, words, colours, which won). `learn --progress` shows it. From 3 videos on, `--ideas` gets "on your
-    channel, X won 3 of 4" as hints, never rules (as the clip history does). Rules only with his yes.
+    layouts, words, colours, which won, the click rate he reads out). `learn --progress` shows it. From 3 videos on,
+    the ideas get "on your channel, X won 3 of 4" as hints, never rules. Rules only with his yes.
 
 ## Tests
 - Unit tests (made-up Ramayan examples): the outlier number and the 7-day skip; the title and hashtag checks; the
   ideas file's shape; the words' height at phone size; the corner check on drawn pictures; the photo picker's
   "different expressions" rule on made-up scores; the won table.
-- Real checks, on a copy of `fresh-test`, never the original: phase 1, three titles and a description that pass;
-  phase 2, a card for one niche from 3 channels (about 150 thumbnails, about 20 MB, deleted after unless he keeps
-  it); phase 3, the 8 photos beside the 8 picked by hand; phase 4, A, B and C made with him.
+- Real checks, on a copy of a finished project, never the original: phase 1, the photos beside the 8 picked by
+  hand, and his face bank from his clip; phase 2, three thumbnails from three written ideas, every step's picture
+  looked at; phase 3, a card for one niche from 3 channels and the two designers, then A, B and C with nothing done
+  by hand; phase 4, three titles and a description that pass.
+- The picture model is never run by the unit tests (they use a small drawn picture in its place).
 - Count the false alarms of each check and report them; don't tune the numbers to one video.
 
 ## Docs to update
@@ -304,18 +379,25 @@ fixed list in phase 2 starts from these:
 `CHANGELOG.md`, CLAUDE.md (the status line and "use the `thumbnail` skill").
 
 ## Cost and risk
-- **Windows:** five, about one session each; phase 4 is the largest and may need two.
+- **Windows:** five to six, about one session each; phase 2 is the largest.
 - **Claude usage per video:** the ideas (small), one critic look (one picture), at most two rounds. **Per niche, once
-  a month:** one analyst per channel (two sheets each).
-- **Money:** none. **His time:** about a minute per picture in his plan's page, 3 pictures.
-- **Heavy jobs:** none (the photo picker reads frames like `gestures` does).
+  a month:** one analyst per channel (two sheets each); the designers' new posts weekly (a few pictures).
+- **Money:** none. **His time:** recording the face bank once (3-5 minutes); then looking at A, B and C.
+- **His computer:** about 10-15 minutes of the graphics card for three thumbnails (a scene, a light pass, and up to
+  3 tries each), the cut-outs on the processor (40 s each). 13 GB on D for the picture models, 1 GB for the cut-out
+  model; D had 30 GB free on 23 Dec 2026: say so before the download on another creator's computer too.
 - **Risks:**
-  - His plan ends in about three months; then the paid key (about ₹10-15 a video) or another free way.
-  - The picture model may refuse to change a real actor's face, or may change his. The face check catches the second;
-    the first needs ideas built on characters, posters and things instead.
-  - A picture made in the app may carry a small mark in a corner, or come under 1280 wide: check on his account.
-  - TMDB's terms and YouTube's rules for programs (above): warnings he decides on.
+  - A set-in head can still look stuck on when the light in his photo is very different from the scene's (a face lit
+    flat from the front, in a scene lit from one side). The face bank's soft front light is the easiest to relight;
+    the seam check and the critic catch the rest; a scene is then asked for with softer light.
+  - Real stills of actors rarely look the way a scene needs. Then the idea is built on characters in masks or suits,
+    on posters and things, or on him alone: the ideas step knows which stills exist before it writes.
+  - The picture models and the program change from week to week (step 0). A creator with no NVIDIA card gets a slow
+    road or the spare: say what to expect at `--setup`.
+  - The film database's terms and YouTube's rules for programs (above): told to him, he decides.
   - Copying one channel's look too closely: the card mixes several channels, and his brand's colours and font.
+  - A thumbnail that shows what the video doesn't have can be removed by YouTube: the ideas come from the reader's
+    account of the video, and the check "does it show what the video has" stays with the critic.
   - It cannot promise views. The docs say so.
 
 ## The designers' posts
@@ -327,14 +409,18 @@ fixed list in phase 2 starts from these:
 - **The login is PostKaro's,** not EditKaro's (the two don't share code). For this task the pictures only have to be
   in `styles/<niche>/thumbnails/liked/<designer>/` with a small list (date, likes, words): the analyst of phase 2
   reads them beside the channels' thumbnails, the designers' sketches first.
-- **Watching for new posts** needs a small door in PostKaro ("the newest posts of this account"), asked by EditKaro
-  the way `post` already asks it for a link: a shared task, written when the owner says so. Until then Claude fills
-  the folder by hand with the test script's way, on his word.
+- **Watching for new posts** (his answer: from this computer): step 9 runs the test script's way with PostKaro's
+  own Python whenever a thumbnail is to be made and the last look is over a week old. The script must run in UTF-8
+  mode (an emoji in a post's words stopped the first run). His assistant on the server announcing new posts is a
+  task of its own, when he asks.
 - **Also possible:** Claude's Chrome extension looking at the pages in his own browser (for a reel that the
   interface leaves out). Not done: a downloader signed in with his Instagram login (against Instagram's rules).
 
 ## Still unknown
-- How well the newest picture model keeps his face, in one step and in two.
-- What his Google plan's page gives (size, a mark in a corner, how many a day): checked with him in phase 4.
+- How good the set-in head looks with a posed face from the face bank (tested so far with a talking frame).
+- Whether a face-swap model for his own face (openly licensed ones exist) beats the head setting: try both in
+  phase 2 on three scenes, keep the better, write why.
+- How real stills of actors take the same setting (a film's light is rarely the scene's).
+- Whether the larger file of each model (less compressed) is worth its time on his card.
 
 ## Changes while building

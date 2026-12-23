@@ -40,7 +40,7 @@ EditKaro's.
 | EK-012 | [B-roll beyond YouTube: GIFs from anywhere, other video sites](tasks/done/012-beyond-youtube/task.md) | default | done (17 Dec) |
 | EK-013 | [A README you can see](tasks/done/013-visual-readme/task.md) | docs | done (17 Dec); README work needs no task from now on |
 | EK-014 | [EditKaro's material on another drive](tasks/done/014-links-to-another-drive/task.md) | bug fix | done (17 Dec, 2.1.1) |
-| EK-015 | [A thumbnail, titles and a description that earn the click](tasks/pending/015-title-thumbnail-description/task.md) | feature | waiting for yes (five phases) |
+| EK-015 | [A thumbnail, titles and a description that earn the click](tasks/pending/015-title-thumbnail-description/task.md) | feature | waiting for yes (five phases; rewritten 23 Dec night: the picture is made on his computer) |
 | EK-016 | [The graphics card everywhere, and a faster full edit](tasks/pending/016-graphics-card-everywhere/task.md) | feature (speed) | building (phase 1 of 4 done, 23 Dec 2026) |
 | EK-017 | [A B-roll search that is faster and keeps going when YouTube refuses](tasks/pending/017-broll-search-fast-and-steady/task.md) | feature (speed) | approved (23 Dec 2026; two phases) |
 | EK-018 | [The library gives its best: better quality first, and the right person](tasks/pending/018-library-best-quality-right-person/task.md) | feature | approved (23 Dec 2026) |
