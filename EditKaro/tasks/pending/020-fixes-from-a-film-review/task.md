@@ -1,6 +1,6 @@
 # EK-020: Fixes from a film review edit
 
-- **Status:** approved
+- **Status:** building (phase 1 of 2 done, 23 Dec 2026)
 - **Project:** EditKaro
 - **Kind:** bug fix
 - **Size:** big (two phases, one window each)
@@ -28,3 +28,17 @@ The previous commit of each fix (one commit a fix).
 Speed (EK-016, EK-017), the library (EK-018), new defaults (EK-019).
 
 ## Result
+- **Phase 1, the edit's own files (23 Dec 2026, EditKaro commits 207172b to 9a73dcb and the docs after them, on
+  `develop`, one commit a fix):** all 13 fixes are built, each with a test that failed before and passes now.
+  - Checked on a copy of the last edit: its storyboard (205 beats; its graphics and its clips with
+    bars compared, old and new) and `export`:
+    the same length; 12 clips that started or ended on a flash of another shot are mended, 4 shots used twice are
+    named, nothing else changed. The edit itself was not touched.
+  - Nothing changes how an edit looks unless asked: a rating's `"size"` and three words left and right of the head
+    (`"split"`) are new choices, not defaults.
+  - Not possible as written: the pictures of a post on X with only pictures. X answers "not allowed" for its data;
+    EditKaro now gives the post's words and says what to do (the picture's own address works as a link).
+  - Two made-up projects' rows were in the owner's findings (32 rows): taken out, with a copy of the library kept first.
+  - Different from the spec: spec.md, "Changes while building". EditKaro's full tests pass.
+  - Open: [ ] the owner's next edit: `docs/test.md` in EditKaro, "EK-020, phase 1".
+- **Phase 2 (Resolve and the helpers, 14-16):** not built yet.

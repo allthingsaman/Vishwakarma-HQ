@@ -69,3 +69,25 @@ Two windows. Risk: the Resolve fixes depend on what its scripting accepts; when 
 message is the fix.
 
 ## Changes while building
+**Phase 1 (23 Dec 2026)**
+- **1:** the size of a clip's black bars is measured once and remembered (`resolve/fit/boxes.json`), so the storyboard, the
+  critic and `export` agree and none measures twice.
+- **2:** effects got the code in their names too, and the preview's and the storyboard's own "did anything change"
+  checks see it: a changed graphic asks for a new yes. Old files are not deleted at a build (an older timeline in
+  Resolve plays them); they go with `cleanup`. Projects built before keep their names while nothing changes.
+- **4:** both: `polish --check` prints a NOTE for three words behind the head, and `"split": true` puts them left and right
+  of it. The head's width is the share the other graphics already keep free (0.14 of the picture's width on each side),
+  not measured again. With no room on one side, or in a vertical video, the words stay as before and the build says so.
+- **6:** a module of its own, `clipedges.py`, with a setting (`"clip_edges"`). EditKaro's own shot finder was too slow for
+  it (2 minutes for 150 clips) and wrong on 60 fps uploads that repeat frames, so it reads small pictures of the edges
+  only (about 40 s the first time, 1 s after). A clip is moved inside its shot; when the shot is too short, it is made
+  shorter, only next to the face; else it is named. A cut between two very similar pictures can be missed.
+- **9:** the cause was word numbers that moved when the captions' spelling was changed; times are used now. The spoken
+  instructions had the same fault and are mended too.
+- **10, a post on X with only pictures:** not fetched. X's page data answers 403 without a login; its public embed
+  gives the words only. A login or a paid key was not added for this.
+- **11:** in `move.py` only; `cut.py` was right.
+- **13:** the rows came from tests started without the test command's switches. The switches now sit in the tests
+  themselves; `learn <name> --forget` takes a made-up video out, never one that is still in `output/`.
+- **Seen on the way, not in this task:** two test classes (`test_search_memory`, then `test_editkaro`'s
+  `BrollSourceNames`) fail when run in that order by hand; the test command runs them in an order that passes.
