@@ -33,8 +33,10 @@ description and thumbnail matter a lot."
 - **Gaming and tech:** you like the thumbnails of one creator's two channels (a tech one and a gaming one), and the
   gaming thumbnails of the second designer. They are the first reference channels of those niches (names local).
   Tech joins gaming and movies as a kind of video the playbook and the study cover.
-- **The designers' Instagram posts matter** (they may show how they work): you offered a key or another way. See
-  the spec, "Still unknown".
+- **The designers' Instagram posts matter** (they may show how they work), and new ones should keep coming in.
+  Tested the same day: Instagram's own interface gives their posts, pictures included, through the Instagram login
+  PostKaro already has. They do show how they work: one posts his sketch above each thumbnail, the other builds the
+  scene with empty faces first. Both are now in the plan (the spec, "What the designers' own posts show").
 
 ## Why
 - **Today EditKaro writes one title and a few lines** (`post`, final/post-texts.json), from Claude's general sense. No
@@ -96,6 +98,8 @@ Built in five phases, one fresh window each, in this order.
 - **A picture model on your own computer:** your graphics card (4 GB) is too small for the ones that keep a face.
 - **A score that predicts clicks:** none can be trusted. YouTube's own test decides.
 - **Uploading the thumbnail and starting the test for you:** YouTube's test can only be started in YouTube Studio.
+- **Watching the designers' pages by itself:** needs a small addition to PostKaro (it holds the Instagram login): a
+  shared task, written when you say so. Until then their posts are fetched on your word.
 - **Covers for Shorts and the Instagram teaser:** ClipKaro's side; a later task (a CK or SH number).
 
 ## Result

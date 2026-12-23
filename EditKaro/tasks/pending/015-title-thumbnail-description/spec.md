@@ -47,6 +47,25 @@ designer" and describes his way as a sketch, then AI, then finishing by hand ("a
 consistency his weak point; the other mostly remakes gaming thumbnails with AI. So the road here (an idea, a sketch,
 a picture model, words and checks by code) is the road they take.
 
+**What the designers' own posts show** (their 6 and 8 newest posts, pictures included, read on 23 Dec through
+Instagram's own interface for programs with the Instagram login the owner's PostKaro already holds; see "The
+designers' posts" below):
+- **Designer 1 posts his sketch above the finished thumbnail.** The sketch is a few outlines in one colour per
+  figure, a cross on each face for where it looks, and short notes: the prop ("gold crown, throne"), the light
+  ("golden glow", "glow on the subject's edges", "eye glow"), movement ("motion blur" on a hand), the feeling
+  ("expression: scared"), the background ("boring stadium": simple on purpose), and what he fixes by hand afterwards.
+- **Three layers of depth, nearly every time:** something very near the camera (an open hand reaching out, a fist, a
+  weapon), then the face, then a soft simple background.
+- **His words sit in a rounded bar** (yellow with black letters, or black with bright green), at a slight tilt.
+- **Designer 2 builds the scene first with empty faces:** every figure has a smooth blank head with a cross, in its
+  clothes, pose, light and props; only then the real faces go on, with their expressions. He also turns a comic-style
+  drawing of the scene into a realistic one. His hosts stand in the middle between the game's characters, hands
+  toward the camera, as through a wide lens.
+
+What this gives the plan: the ideas page draws the same kind of sketch (step 11); the prompt names the three layers,
+the edge light and the simple background (step 12); and the picture can be made in two steps, the scene with an
+empty face and then his face on it, which is the designers' own answer to "the face changes" (step 13).
+
 **The tech and gaming channels he named** (channel-5 and channel-6, one creator; 12 most-watched thumbnails each,
 looked at directly): the host is in every one.
 - Tech: he holds the product toward the camera with both hands, so it is as big as his face; a posed face (shock,
@@ -235,16 +254,20 @@ fixed list in phase 2 starts from these:
     is from reader.json, the hook, the people and films, the niche card's winning layouts, the playbook rules, the
     photos on hand). Claude writes `ideas.json`: 3 pairs, each `{title, idea in one line, layout, feeling, things
     shown, words (0-3), colour, which photo of him, what to find, why}`.
-11. **The page.** `thumbnail <project> --ideas --open`: the three ideas as rough sketches (boxes for the face, the
-    character, the words; drawn by the headless Chrome), a box to answer under each, one Submit (`boardserver.py`).
+11. **The page.** `thumbnail <project> --ideas --open`: the three ideas as rough sketches, the way the designers
+    draw theirs (an outline per figure in its own colour, a cross for where a face looks, the words' bar, short
+    notes: the prop, the light, the feeling, what is near the camera; drawn by the headless Chrome), a box to answer
+    under each, one Submit (`boardserver.py`).
 12. **The folder for the picture.** For each idea kept: `final/thumbnail/A/attach/` (his photo first, then the film
     or game pictures, at most 6) and `prompt.txt` (which picture is which; keep the man's face exactly as in
-    picture 1; the scene, the light, the one colour; 16:9; where the empty space for words is; no letters in the
-    picture). Film and game pictures: the B-roll library's stills, TMDB, the researcher's web search.
+    picture 1; the scene in three layers: what is near the camera, the face, a soft simple background; the light on
+    the edges, the one colour; 16:9; where the empty space for words is; no letters in the picture). Film and game pictures: the B-roll library's stills, TMDB, the researcher's web search.
 13. **Making it, with his plan.** `thumbnail <project> --make A` opens the folder and the page where his plan makes
     pictures, with the prompt on the clipboard; he attaches, sends, downloads into `A/in/`. Which page (AI Studio's
     web page lets him choose 16:9 and 2K; the Gemini app is simpler) is decided with him in this phase, on his
-    account. Setting `"thumbnail_maker": "app"`; the code keeps one small function per maker so a paid key
+    account. Try both ways on the first real thumbnail and keep the one that holds his face better: one prompt
+    with his photo, or two steps (the scene with an empty, smooth face in his pose and clothes; then "put this man's
+    face on it" with his face-bank photos). Setting `"thumbnail_maker": "app"`; the code keeps one small function per maker so a paid key
     (`"api"`) can be added later without touching the rest.
 14. **The words.** `assets/thumbnail/words.html` + the headless Chrome: the brand's font and colours, the niche
     card's style of words (bars, a tilt, an outline), over the picture; 2560 x 1440 JPEG and a 1280 x 720 one.
@@ -295,20 +318,23 @@ fixed list in phase 2 starts from these:
   - Copying one channel's look too closely: the card mixes several channels, and his brand's colours and font.
   - It cannot promise views. The docs say so.
 
+## The designers' posts
+- **Tested on 23 Dec 2026:** Instagram's own interface for programs ("Business Discovery",
+  [docs](https://developers.facebook.com/docs/instagram-platform/instagram-api-with-facebook-login/business-discovery))
+  gives another professional account's posts to a connected professional account: the pictures (2160 x 2700), every
+  picture of a post with several, the words, the date and the likes. Both designers' accounts answered. A reel whose
+  owner turned downloads off comes without its video (the changelog of June 2026); none was among the newest posts.
+- **The login is PostKaro's,** not EditKaro's (the two don't share code). For this task the pictures only have to be
+  in `styles/<niche>/thumbnails/liked/<designer>/` with a small list (date, likes, words): the analyst of phase 2
+  reads them beside the channels' thumbnails, the designers' sketches first.
+- **Watching for new posts** needs a small door in PostKaro ("the newest posts of this account"), asked by EditKaro
+  the way `post` already asks it for a link: a shared task, written when the owner says so. Until then Claude fills
+  the folder by hand with the test script's way, on his word.
+- **Also possible:** Claude's Chrome extension looking at the pages in his own browser (for a reel that the
+  interface leaves out). Not done: a downloader signed in with his Instagram login (against Instagram's rules).
+
 ## Still unknown
-- The two designers' own posts (Instagram gives a program only the words). Three ways, his choice:
-  1. he saves the posts he likes as screenshots (and sends the links of any "how I made it" reels) into
-     `styles/<niche>/thumbnails/liked/`; the analyst reads them. Sure, and about ten minutes of his time;
-  2. Instagram's own interface for programs ("Business Discovery": an Instagram professional account joined to a
-     Meta app may read another professional account's posts;
-     [docs](https://developers.facebook.com/docs/instagram-platform/instagram-api-with-facebook-login/business-discovery)).
-     Free. Since June 2026 a post's picture or video is left out when its owner turned downloads off or a copyright
-     check stops it, and it is not confirmed that the picture's address comes back at all: try it on one account
-     before building anything on it;
-  3. Claude's Chrome extension looking at the pages in his own browser, signed in as him.
-  Not done: a downloader signed in with his Instagram login (against Instagram's rules; his account could be
-  limited).
+- How well the newest picture model keeps his face, in one step and in two.
 - What his Google plan's page gives (size, a mark in a corner, how many a day): checked with him in phase 4.
-- How well the newest picture model keeps his face from frames of a recording.
 
 ## Changes while building
