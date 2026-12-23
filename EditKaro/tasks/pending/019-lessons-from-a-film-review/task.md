@@ -1,11 +1,11 @@
 # EK-019: What a film review taught: EditKaro's defaults
 
-- **Status:** waiting for yes
+- **Status:** approved
 - **Project:** EditKaro
 - **Kind:** default (from his review of an edit)
 - **Size:** big (two phases, one window each)
 - **Asked:** 23 Dec 2026, in the session after his full edit of a film review
-- **Approved:**
+- **Approved:** 23 Dec 2026: "I am approving this, your task and all"
 - **Spec:** [spec.md](spec.md)
 
 ## What you want
@@ -18,7 +18,9 @@ Your review of the edit in Resolve, as defaults for everyone (each one is yours 
 3. **B-roll to the end.** "You used less b-roll as we are going to the end of the video." The last part of a video
    gets pictures like the first.
 4. **A hook looks like a teaser.** Black and white with "COMING UP" until the TV beep, by default when a video opens
-   with lines from later.
+   with lines from later and is longer than 10 minutes. His yes (23 Dec): "For me, take it as default. If another
+   user just use it, they can just remove it if they don't want it ... If the video is like longer than 10 minutes,
+   then we will use that."
 5. **The face in the middle** (built during the edit): written into the skills and docs.
 6. **One thought, one line.** "Sometimes the similar word doesn't repeat, I completely change the whole sentence." A
    thought said again in other words: the last one stays. But the same words in two different contexts both stay
@@ -38,7 +40,7 @@ corner pictures, thin B-roll near the end, a blurry GIF, a repeated thought left
   share as a number, without "bring the face back".
 - A made-up plan with a corner picture and no ask for it: `broll --check` turns it full screen and says so.
 - A made-up transcript with a thought said twice in other words: `takes` offers the pair, the last one kept.
-- A cold open gets the teaser look without being asked; `"teaser_look": "none"` leaves it plain.
+- A cold open of a video longer than 10 minutes gets the teaser look without being asked (a shorter one stays plain); `"teaser_look": "none"` leaves it plain.
 - EditKaro's own tests pass (`python run.py test --full`), with a new test for what changed.
 
 ## The way back

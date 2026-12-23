@@ -1,11 +1,11 @@
 # EK-017: A B-roll search that is faster and keeps going when YouTube refuses
 
-- **Status:** waiting for yes
+- **Status:** approved
 - **Project:** EditKaro
 - **Kind:** feature (speed)
 - **Size:** big (two phases, one window each)
 - **Asked:** 23 Dec 2026, in the session after his full edit of a film review
-- **Approved:**
+- **Approved:** 23 Dec 2026: "I am approving this, your task and all"
 - **Spec:** [spec.md](spec.md)
 
 ## What you want

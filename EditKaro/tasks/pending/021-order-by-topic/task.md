@@ -1,11 +1,11 @@
-# EK-021: Arrange a video by topic, with a trailer-style opening (only when asked)
+# EK-021: Story order: arrange a video by topic, with a trailer-style opening (only when asked)
 
-- **Status:** waiting for yes
+- **Status:** approved
 - **Project:** EditKaro
 - **Kind:** feature (optional, off unless asked)
 - **Size:** one window
 - **Asked:** 23 Dec 2026, in the session after his full edit of a film review
-- **Approved:**
+- **Approved:** 23 Dec 2026: "I am approving this, your task and all"
 - **Spec:** [spec.md](spec.md)
 
 ## What you want
@@ -16,7 +16,7 @@ rearrange ... we will keep this as an optional feature."
   in several parts become one story, the strongest topic can come first.
 - With it, a short trailer-style opening from several lines of the video, then your TV beep.
 - You see the new order as a short list and say yes before anything is cut.
-- It needs a name. Three to choose from: **"Story order"**, **"Kram"**, **"Topic order"** (or yours).
+- Its name: **Story order** (his choice, 23 Dec 2026: "you could use story order").
 
 ## Why
 The last video was recorded in four parts with later thoughts about earlier topics. It was arranged by hand: one

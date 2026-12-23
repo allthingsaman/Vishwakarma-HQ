@@ -1,11 +1,11 @@
 # EK-016: The graphics card everywhere, and a faster full edit
 
-- **Status:** waiting for yes
+- **Status:** approved
 - **Project:** EditKaro
 - **Kind:** feature (speed)
 - **Size:** big (in phases, one window each)
 - **Asked:** 23 Dec 2026, in the session after his full edit of a film review
-- **Approved:**
+- **Approved:** 23 Dec 2026: "I am approving this, your task and all"
 - **Spec:** [spec.md](spec.md)
 
 ## What you want

@@ -1,11 +1,11 @@
 # EK-018: The library gives its best: better quality first, and the right person
 
-- **Status:** waiting for yes
+- **Status:** approved
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** one window
 - **Asked:** 23 Dec 2026, in the session after his full edit of a film review
-- **Approved:**
+- **Approved:** 23 Dec 2026: "I am approving this, your task and all"
 - **Spec:** [spec.md](spec.md)
 
 ## What you want

@@ -31,6 +31,10 @@ Tools change from week to week, and this spec may be older than the newest ones.
   for single pictures and very short pieces users report no gain
   ([forum](https://forums.developer.nvidia.com/t/should-i-use-gpu-for-generating-thumbnails-by-ffmpeg/79386)). So:
   measure each job with `-benchmark`, move only what is faster.
+- **Linux:** DirectML exists only on Windows. On Linux the card path is ONNX Runtime's CUDA part (the NVIDIA
+  libraries `run.py` already finds for transcription); `card.py` picks DirectML on Windows, CUDA on Linux, the
+  processor elsewhere. The stopwatch (phase 1) and the planner are the same on both. A phase built on one system
+  must keep the other's path tested with a faked session, and the Result says on which system it was measured.
 - Unknown: how many models fit on a 6 GB card at once; whether the voice cleaner's layers all run on DirectML.
 
 ### The code today

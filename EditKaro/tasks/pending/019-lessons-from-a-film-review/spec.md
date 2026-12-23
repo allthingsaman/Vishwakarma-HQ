@@ -37,7 +37,7 @@ Local only: the film review edited on 22-23 Dec 2026 (EditKaro's `output/`, that
    no longer marks a stretch of clips as a fault by itself, only a clip that does not fit its words. (b) `broll --check`:
    corner -> full unless the item says `"asked": true` or the setting is on. (c) The planner's input gets the B-roll
    count per quarter of the video; a last quarter with under half the average gets a NOTE. (d) `cut`: an opening from
-   later lines gets `"look": {"style": "bw", "label": "COMING UP"}` by default; the label follows the screen-text
+   later lines of a video longer than `"teaser_min_s"` (600) gets `"look": {"style": "bw", "label": "COMING UP"}` by default; the label follows the screen-text
    language. (e) `need.look` on a place when the line names a look; the judge must see it. (f) A GIF under 480 px
    high is never placed full screen while a video candidate exists.
 2. **Phase 2, the words.** (a) `takes --by-meaning`: after the word groups, neighbouring sentences (within 90 s) closer
