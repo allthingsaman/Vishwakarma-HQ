@@ -35,7 +35,7 @@ Tools change from week to week, and this spec may be older than the newest ones.
   libraries `run.py` already finds for transcription); `card.py` picks DirectML on Windows, CUDA on Linux, the
   processor elsewhere. The stopwatch (phase 1) and the planner are the same on both. A phase built on one system
   must keep the other's path tested with a faked session, and the Result says on which system it was measured.
-- Unknown: how many models fit on a 6 GB card at once; whether the voice cleaner's layers all run on DirectML.
+- Unknown: how many models fit on a 4 GB card at once (a 1 GB cut-out model already ran out of memory there); whether the voice cleaner's layers all run on DirectML.
 
 ### The code today
 - On the card already: transcription (`transcribe.py:712`), the picture and text models of the search
