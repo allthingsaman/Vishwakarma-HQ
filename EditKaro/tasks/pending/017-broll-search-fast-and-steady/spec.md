@@ -1,0 +1,61 @@
+# Spec EK-017: A B-roll search that is faster and keeps going when YouTube refuses
+
+- **Written:** 23 Dec 2026
+- **Research last checked:** 23 Dec 2026
+- **Code:** EditKaro's repo, built on the `develop` branch
+
+Read [task.md](task.md) first: it says what is wanted. This spec says how.
+It is a plan, not a contract: if you find a better way while building, take it and write it under "Changes while
+building", with why. A change to *what* the task does (not *how*) needs the owner's yes first.
+
+## Step 0: research again (always, before any code)
+Tools change from week to week, and this spec may be older than the newest ones.
+1. Search online for anything newer, better or simpler than what this spec picked since "Research last checked".
+2. Check that the facts below still hold: versions, limits, and the code as it is today.
+3. Better way found? Take it, and write it under "Changes while building" with the source.
+4. Put today's date in "Research last checked".
+
+## What we know
+### Research
+- YouTube's own API gives search and details, never video files, so there is no official download route.
+- The download tool's FAQ (read on a mirror, so check the original in Step 0): a guest gets about 300 videos an hour,
+  an account about 2,000; it advises 5 to 10 seconds between downloads
+  ([mirror of the FAQ](https://mintlify.com/yt-dlp/yt-dlp/advanced/workarounds)). Its site notes say YouTube asks more
+  and more for a proof token and that a login file risks the account, so: no login unless a video needs one.
+- The tool writes the login file back: a good export was left with 2 of 10 login entries after YouTube cancelled it.
+
+### The code today
+- `downloads.py`: 3 at a time, then waits of 1, 2, 5 minutes after a refusal: bursts and long stops.
+- `youtube.py` `run()` and `tip()`: the login file is used for every call and tried again after it died.
+- `broll.py`: up to 3 videos a place even after a clear match; the estimate counts pictures only.
+- No step that fetches one known scene by its link and shows its sheet.
+
+### The evidence
+Local only: the film review edited on 22-23 Dec 2026 (EditKaro's `output/`, that project's `later.md`, `decisions.md` and `studio/corrections.jsonl`).
+
+## The plan
+1. **Phase 1, steady and honest.** (a) A pace: one download every `download_pace_s` (default 6) across all workers.
+   (b) A refused video goes to a "later" line; other places and sites go on; the line is tried again at the end and
+   after a new login file. (c) The login file: checked by entry names before the search, given to the tool as a copy,
+   used only when a video asks for it; when it dies, one warning with the export steps and "paste the path here".
+   (d) A refusal never marks a link gone. (e) The estimate: places x measured seconds a video and a picture (from
+   `timing.jsonl` of EK-016 when there, else the numbers in task.md), printed at the start and every 10 places.
+2. **Phase 2, fewer downloads.** (a) `stop_at_clear_match`: a place whose first video has a moment above the clear-match
+   bar takes no second and third. (b) `scene_links`: for an exact scene, a title-only search; the best title is fetched
+   alone and shown whole to the judge. (c) Downloads go on while the card looks at pictures (two lines of work, not one
+   after the other). (d) `broll --place --draft`: the 360p copies stand in so polish and the critic can start; the
+   storyboard marks them and `export` refuses until the sharp pieces are there.
+
+## Tests
+- Unit tests: `tests/test_downloads.py` and a new `tests/test_refused.py`, the network faked, made-up titles.
+- The check on real files: one real search of about 20 places, the log read for bursts and the warning.
+
+## Docs to update
+`docs/phase-3-broll.md`, `docs/usage.md` (settings), `docs/user-guide.md` ("YouTube asks you to sign in"), the broll
+skill, `CHANGELOG.md`.
+
+## Cost and risk
+Two windows. Real searches are long: one at a time, in the background. Risk: a slower pace makes a healthy search a
+little longer (measured against the refusals it avoids); YouTube's limits change without notice.
+
+## Changes while building

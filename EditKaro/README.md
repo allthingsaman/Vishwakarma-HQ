@@ -41,11 +41,18 @@ EditKaro's.
 | EK-013 | [A README you can see](tasks/done/013-visual-readme/task.md) | docs | done (17 Dec); README work needs no task from now on |
 | EK-014 | [EditKaro's material on another drive](tasks/done/014-links-to-another-drive/task.md) | bug fix | done (17 Dec, 2.1.1) |
 | EK-015 | [A thumbnail, titles and a description that earn the click](tasks/pending/015-title-thumbnail-description/task.md) | feature | waiting for yes (five phases) |
+| EK-016 | [The graphics card everywhere, and a faster full edit](tasks/pending/016-graphics-card-everywhere/task.md) | feature (speed) | waiting for yes (four phases) |
+| EK-017 | [A B-roll search that is faster and keeps going when YouTube refuses](tasks/pending/017-broll-search-fast-and-steady/task.md) | feature (speed) | waiting for yes (two phases) |
+| EK-018 | [The library gives its best: better quality first, and the right person](tasks/pending/018-library-best-quality-right-person/task.md) | feature | waiting for yes |
+| EK-019 | [What a film review taught: EditKaro's defaults](tasks/pending/019-lessons-from-a-film-review/task.md) | default | waiting for yes (two phases) |
+| EK-020 | [Fixes from a film review edit](tasks/pending/020-fixes-from-a-film-review/task.md) | bug fix | waiting for yes (two phases) |
+| EK-021 | [Arrange a video by topic, with a trailer-style opening](tasks/pending/021-order-by-topic/task.md) | feature (optional) | waiting for yes |
 
 EK-001 to EK-007 came from the owner's review of a benchmark re-edit (15 Dec 2026). EK-008 and EK-009 were Claude's
 ideas, approved by the owner. EK-010 to EK-012 were the owner's ideas of 16 Dec 2026, built in phases, one window
 each. EK-013 was his idea of 17 Dec 2026, before a release. EK-015 is his idea of 23 Dec 2026, the first task written
-here.
+here. EK-016 to EK-021 came from his full edit of a film review (22-23 Dec 2026): his asks, and what
+EditKaro noted for itself during that edit.
 
 ## Shared tasks
 
