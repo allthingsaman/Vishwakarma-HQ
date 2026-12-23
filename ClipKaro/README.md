@@ -26,6 +26,7 @@ captions that appear word by word, in Hindi, Hinglish and English.
 | CK-005 | [Eagle Eye: ClipKaro watches the video, not only hears it (quiet gameplay moments and webcam reactions)](tasks/done/005-eagle-eye/task.md) | feature | done (21 Dec 2026) |
 | CK-006 | [Eagle Eye finds long fights too (it uses the gunfire and crash marks ClipKaro already makes)](tasks/done/006-eagle-eye-long-fights/task.md) | fix | done (22 Dec 2026) |
 | CK-007 | [Lips and voice stay together, and "more clips" shows every good idea](tasks/done/007-lips-in-step-and-saved-ideas/task.md) | fix | done (23 Dec 2026) |
+| CK-008 | [Use the graphics card wherever it saves time, and never crash when it is busy](tasks/pending/008-use-the-graphics-card/task.md) | feature | approved (23 Dec 2026) |
 
 Work before December 2026 is recorded in ClipKaro's own docs (`docs/roadmap-v3.md` and the release pages).
 
