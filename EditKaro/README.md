@@ -40,10 +40,12 @@ EditKaro's.
 | EK-012 | [B-roll beyond YouTube: GIFs from anywhere, other video sites](tasks/done/012-beyond-youtube/task.md) | default | done (17 Dec) |
 | EK-013 | [A README you can see](tasks/done/013-visual-readme/task.md) | docs | done (17 Dec); README work needs no task from now on |
 | EK-014 | [EditKaro's material on another drive](tasks/done/014-links-to-another-drive/task.md) | bug fix | done (17 Dec, 2.1.1) |
+| EK-015 | [A thumbnail, titles and a description that earn the click](tasks/pending/015-title-thumbnail-description/task.md) | feature | waiting for yes (five phases) |
 
 EK-001 to EK-007 came from the owner's review of a benchmark re-edit (15 Dec 2026). EK-008 and EK-009 were Claude's
 ideas, approved by the owner. EK-010 to EK-012 were the owner's ideas of 16 Dec 2026, built in phases, one window
-each. EK-013 was his idea of 17 Dec 2026, before a release.
+each. EK-013 was his idea of 17 Dec 2026, before a release. EK-015 is his idea of 23 Dec 2026, the first task written
+here.
 
 ## Shared tasks
 
