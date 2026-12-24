@@ -1,17 +1,29 @@
-# EK-015: A thumbnail, titles and a description that earn the click
+# GR-001: A thumbnail, titles and a description that earn the click
 
-- **Status:** waiting for yes
-- **Project:** EditKaro
+- **Status:** building (the first part of phases 2 and 3 is built, 24 Dec 2026)
+- **Project:** Gravity (until 24 Dec 2026 this was EK-015 in EditKaro's list)
 - **Kind:** feature (for every creator; the owner's kinds of channel, gaming, tech and movies / entertainment /
   anime, come first)
 - **Size:** big (five phases, one window each; phase 2 may need two)
 - **Asked:** 2026-12-23, your message with two designers' Instagram pages; rewritten the same night after your first
   real number, your wider wish, and a night of tests on your computer
-- **Approved:**
+- **Approved:** 2026-12-23, late night: "Whatever you need, just go ahead and do that." With it: "treat it as a
+  software, not just this session work. I want you to make a tool which I can reuse ... make a repo for that."
 - **Spec:** [spec.md](spec.md)
 - **Fits into:** the posting step (`post`, 0.13.0), the reader (what the video is about), the gestures step (your
   expressions, already measured), the B-roll library (film pictures), the critic (a fresh look before you see it),
   brands (your colours and fonts)
+
+## Where this lives now (24 Dec 2026)
+- **Its own project, Gravity.** You asked for a tool of its own, like the others, and chose the name on 24 Dec. The
+  code is in the `Gravity` folder next to the other projects; the tasks are here.
+- **EditKaro hands the video over by files.** Gravity reads the folder an edit leaves (the title, the main point,
+  who is in it, your expressions) and changes nothing there. A fuller hand-over between the two is an idea for a
+  task of its own (the list on [Gravity's page](../../../README.md)).
+- **The commands below were planned as EditKaro's** (`python run.py thumbnail ...`). In Gravity they are its own:
+  `video`, `faces`, `stills`, `build`, `check` and more (Gravity's `docs/usage.md`). What each phase must do stays
+  as written.
+- **Two answers changed** (below): your face, and real pictures.
 
 ## What you want
 "I made EditKaro to edit my video, then ClipKaro to clip my video, but still there is something missing. A good title,
@@ -32,10 +44,12 @@ description and thumbnail matter a lot."
 ## Your answers (23 Dec 2026)
 - **Where the picture is made:** on your computer. Tested that night: two free picture models run on your 4 GB
   graphics card as it is (a full-size scene in 17 seconds to 1 minute).
-- **Your face in thumbnails:** in every gaming and live-stream thumbnail; in movie reviews when it fits, and you
-  lean toward "in all of them too".
-- **Real actors and real people:** only real stills and photos, never drawn by the model. Masks, suits, creatures
-  and game characters may be drawn.
+- **Your face in thumbnails** (changed 24 Dec): every thumbnail is made twice, one with your face and one
+  without, and you choose. "Use [my face] only if you think it's good." In gaming and live-stream thumbnails your
+  face matters more.
+- **Real actors, real people and film characters** (made stricter 23 Dec, after you saw a drawn villain): only
+  real stills and photos, never drawn by the model. "Why you are not using real images?" The model draws only
+  what no real picture can give: a place, smoke, a prop, a body with a stand-in head.
 - **What you see:** the three finished thumbnails, not the ideas first. EditKaro asks before that only when
   something is missing.
 - **Words on the thumbnail:** whatever fits the video (English or Hinglish), always in Roman letters.
@@ -111,5 +125,27 @@ Built in five phases, one fresh window each, in this order (the thumbnail first,
   backgrounds without people; it refuses film stills.
 - **Your assistant on the server watching the designers:** a task of its own (a VD number) when you want it.
 - **Covers for Shorts and the Instagram teaser:** ClipKaro's side; a later task.
+
+## Built so far (24 Dec 2026, Gravity 0.1.0)
+- **The builder:** a thumbnail is a small recipe file beside its pictures; `build` makes the picture from it in
+  about 5 seconds, the same every time. Layers: a background with depth, real pictures set by one point with melted
+  edges, a person made to belong (brightness, colour, the scene's light from one side), one finish over all, the
+  words last.
+- **Real pictures:** a film's or show's official posters and stills as numbered sheets (`stills`); a frame of any
+  video (`frame`); cut-outs (`cut`); small pictures made sharp (`sharpen`).
+- **Your face without a face bank:** the frames where EditKaro measured your strongest feelings (`faces`).
+- **Knowing the video:** `video` reads the edit's folder: the exact title, the main point, the mood, the strongest
+  lines, every film and character named.
+- **The checks and the critic:** a sheet at phone size among other channels' thumbnails, in grey and tiny, and
+  measured facts (the face's size, brightness, the corner, the words against the title); a fresh blind critic.
+- **The picture model and your head in a drawn scene** (`scene`, `blend`, `headset`), for what no real picture
+  gives.
+- **The knowledge:** the designer's rules, the craft handbook (186 rules), layouts, YouTube's facts, and the
+  lessons from every verdict of yours, read before every thumbnail.
+- **On the film review:** two thumbnails from real pictures only (with your face, without it); you put both into
+  YouTube's test beside your first one.
+- **Still open:** phase 1 (the face bank from your clip), the thumbnail card and three ideas by itself (the rest
+  of phase 3), phase 4 (titles and the description), phase 5 (learning from the test by itself), the series layout
+  for games and live streams.
 
 ## Result

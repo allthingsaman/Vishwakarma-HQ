@@ -16,7 +16,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-PROJECTS = ['ClipKaro', 'PostKaro', 'EditKaro', 'DesignKaro', 'Vidur', 'TulikaAI', 'shared']
+PROJECTS = ['ClipKaro', 'PostKaro', 'EditKaro', 'DesignKaro', 'Gravity', 'Vidur', 'TulikaAI', 'shared']
 
 # Words a project's folder must never hold (case ignored).
 # EditKaro: a fresh window re-edits its test video as a fair test, so no task may name that video's subject.

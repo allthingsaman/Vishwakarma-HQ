@@ -1,8 +1,9 @@
-# Spec EK-015: A thumbnail, titles and a description that earn the click
+# Spec GR-001: A thumbnail, titles and a description that earn the click
 
 - **Written:** 2026-12-23 (rewritten the same night: the picture is made on his computer, the thumbnail comes first)
 - **Research last checked:** 2026-12-23
-- **Code:** EditKaro's repo, built on the `develop` branch
+- **Code:** Gravity's own repo since 24 Dec 2026 (planned at first as a part of EditKaro: read "Changes while
+  building" at the end before the plan)
 
 Read [task.md](task.md) first: it says what is wanted. This spec says how.
 It is a plan, not a contract: if you find a better way while building, take it and write it under "Changes while
@@ -424,3 +425,25 @@ The thumbnail first (his words: "mostly it is for thumbnail"), the titles after.
 - Whether the larger file of each model (less compressed) is worth its time on his card.
 
 ## Changes while building
+
+**24 Dec 2026: its own project, and real pictures first.**
+- **Where the code is.** The owner asked for a tool of its own ("make a repo for that", 23 Dec) and named it
+  Gravity (24 Dec). So nothing is built inside EditKaro: no `thumbnail` command there, no change to `post`. Gravity
+  stands alone (its own Python environment, settings, tests, docs, skill and critic helper) and reads an edit's
+  folder as files: `project.json`, `read/reader.json`, `read/face-hands.json`, `final/post-texts.json`. A phase is
+  built in a fresh window opened inside the Gravity folder ("Build GR-001, phase N"); tests: `python run.py test`
+  there. Where this spec says "EditKaro's X", read "Gravity's own X, or the file EditKaro leaves".
+- **A recipe instead of one command per thumbnail.** The first four thumbnails were each a one-off script; nothing
+  could be reused. Now a thumbnail is a text file (layers, places as parts of the frame, the words) and `build`
+  makes it. A change is a number or a word, then 5 seconds. The same recipe always gives the same picture.
+- **Real pictures first, the model second.** The owner rejected the model-drawn scene ("it seems like there is a
+  green screen", "the villain is drawn by the model. Why you are not using real images?"). The better way found:
+  an official close-up as the thing, real smoke from another still as the background, his real photo or a real
+  still of a hero as the face, all joined by one light and one finish. The model's scene and the head setting stay
+  for ideas no real picture can give (phase 2's road, working: `scene`, `headset`, `blend`).
+- **Two versions every time** (with his face, without) in place of three ideas led by him, a character and a
+  word; a third, different idea when YouTube's test has room.
+- **What code measures now:** faces and their size, brightness, light against dark, the corner of the video's
+  length, the words' number and size at phone size, words that repeat the title. Not yet: "it is still his face".
+- **The face recipe's numbers** (grow 1.05, the jaw fade, the side cut, colour pull 0.75, the soft pass at 0.25,
+  the true face core at 0.85) are in Gravity's `gravity/headset.py`; the person's fitting in `gravity/compose.py`.

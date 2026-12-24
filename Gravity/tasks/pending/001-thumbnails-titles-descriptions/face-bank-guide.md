@@ -1,10 +1,10 @@
 # Your face bank: how to record it
 
-One clip of your expressions, recorded once. EditKaro cuts the best photo of each expression from it and uses them in
+One clip of your expressions, recorded once. Gravity cuts the best photo of each expression from it and uses them in
 thumbnails, video after video. Thumbnails are seen very small, on a phone: a face from a normal recording is usually
 too calm. These are posed, on purpose.
 
-(Phase 1 of [EK-015](task.md) moves this page into EditKaro's `docs/`.)
+(A copy is in Gravity's `docs/`. Phase 1 of [GR-001](task.md) builds what reads the clip.)
 
 ## Before you press record
 - **Camera:** the one you record your videos with, 4K, sideways (landscape), the lens at the height of your eyes.
@@ -21,7 +21,7 @@ too calm. These are posed, on purpose.
 - **Focus:** on your face. Stand still on one spot.
 
 ## How to do each one
-1. **Say its name** ("shock"). EditKaro hears it and names the photo.
+1. **Say its name** ("shock"). Gravity hears it and names the photo.
 2. **Make the face and hold it still for 3 seconds.** Don't talk while holding.
 3. **Do it bigger than feels normal,** about one and a half times. On a phone a small smile looks like no smile.
 4. Relax for a second, then the next one.
