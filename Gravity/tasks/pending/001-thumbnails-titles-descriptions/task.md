@@ -23,7 +23,7 @@
 - **The commands below were planned as EditKaro's** (`python run.py thumbnail ...`). In Gravity they are its own:
   `video`, `faces`, `stills`, `build`, `check` and more (Gravity's `docs/usage.md`). What each phase must do stays
   as written.
-- **Two answers changed** (below): your face, and real pictures.
+- **Answers changed** (below): three thumbnails for every video, the audience decides, and real pictures.
 
 ## What you want
 "I made EditKaro to edit my video, then ClipKaro to clip my video, but still there is something missing. A good title,
@@ -44,9 +44,13 @@ description and thumbnail matter a lot."
 ## Your answers (23 Dec 2026)
 - **Where the picture is made:** on your computer. Tested that night: two free picture models run on your 4 GB
   graphics card as it is (a full-size scene in 17 seconds to 1 minute).
-- **Your face in thumbnails** (changed 24 Dec): every thumbnail is made twice, one with your face and one
-  without, and you choose. "Use [my face] only if you think it's good." In gaming and live-stream thumbnails your
-  face matters more.
+- **Three thumbnails for every video** (24 Dec, later the same day): the first without your face, the second with
+  your face, the third one that follows a trend in India (a meme, something everyone is using). The three can be
+  completely different ideas. All three go into YouTube's experiment; after a week or two we know what works on
+  your channel.
+- **The audience decides, not taste** (24 Dec): "We cannot depend on what we like. We have to find what the audience
+  likes, what's working on that platform. Maybe something we don't like, but that's what's working." Gravity follows
+  what is working and guides you: your own thumbnails had too many hooks.
 - **Real actors, real people and film characters** (made stricter 23 Dec, after you saw a drawn villain): only
   real stills and photos, never drawn by the model. "Why you are not using real images?" The model draws only
   what no real picture can give: a place, smoke, a prop, a body with a stand-in head.
@@ -126,7 +130,7 @@ Built in five phases, one fresh window each, in this order (the thumbnail first,
 - **Your assistant on the server watching the designers:** a task of its own (a VD number) when you want it.
 - **Covers for Shorts and the Instagram teaser:** ClipKaro's side; a later task.
 
-## Built so far (24 Dec 2026, Gravity 0.1.0)
+## Built so far (24 Dec 2026, Gravity 0.2.0)
 - **The builder:** a thumbnail is a small recipe file beside its pictures; `build` makes the picture from it in
   about 5 seconds, the same every time. Layers: a background with depth, real pictures set by one point with melted
   edges, a person made to belong (brightness, colour, the scene's light from one side), one finish over all, the
@@ -142,6 +146,14 @@ Built in five phases, one fresh window each, in this order (the thumbnail first,
   gives.
 - **The knowledge:** the designer's rules, the craft handbook (186 rules), layouts, YouTube's facts, and the
   lessons from every verdict of yours, read before every thumbnail.
+- **Three thumbnails for every video** (your ask of 24 Dec): without your face, with it, and one that rides a trend
+  in India; three different ideas, all three for YouTube's test.
+- **The trend of the week:** `trends` reads what India talks about right now (memes about the video's own film or
+  game in the news, the gaming videos trending on YouTube, new memes, the top searches), without a login, and the
+  knowledge says when a trend fits a thumbnail and when it does not.
+- **What works in India:** the most watched thumbnails of big Hindi film and gaming channels looked at as pictures,
+  your own channel's beside them, and what the studies do and do not show (nobody has measured India: your own
+  tests will be the first real numbers).
 - **On the film review:** two thumbnails from real pictures only (with your face, without it); you put both into
   YouTube's test beside your first one.
 - **Still open:** phase 1 (the face bank from your clip), the thumbnail card and three ideas by itself (the rest
