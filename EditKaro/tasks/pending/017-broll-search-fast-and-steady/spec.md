@@ -1,7 +1,7 @@
 # Spec EK-017: A B-roll search that is faster and keeps going when YouTube refuses
 
 - **Written:** 23 Dec 2026
-- **Research last checked:** 23 Dec 2026
+- **Research last checked:** 24 Dec 2026
 - **Code:** EditKaro's repo, built on the `develop` branch
 
 Read [task.md](task.md) first: it says what is wanted. This spec says how.
@@ -59,3 +59,35 @@ Two windows. Real searches are long: one at a time, in the background. Risk: a s
 little longer (measured against the refusals it avoids); YouTube's limits change without notice.
 
 ## Changes while building
+**Phase 1 (24 Dec 2026)**
+
+What Step 0 found (the download tool's own pages, not the mirror:
+[its FAQ](https://github.com/yt-dlp/yt-dlp/wiki/FAQ), [its YouTube notes](https://github.com/yt-dlp/yt-dlp/wiki/Extractors)):
+the limits in "Research" still hold (a guest about 300 videos an hour, an account about 2,000, 5 to 10 seconds between
+downloads). A login file lives longer when it is exported from a private window that is then closed; the steps
+EditKaro prints say so.
+
+What came out different from the plan:
+- **The harm was not the "gone" marks.** All 31 links the library called gone were checked again on YouTube's public
+  page: each really is gone, private or closed. What went wrong is that a refused link was noted as "gave nothing" and
+  never tried again. So the fix is the line, and a refusal is no longer written down as an answer, not in the library,
+  not in the search memory, not in the links that were checked.
+- **The pace counts every YouTube video, also one only looked up** (its page, its title), not only downloads: YouTube
+  counts them all the same.
+- **No long stop any more.** After a refusal only YouTube rests (1, 2, then 5 minutes); the search goes on with the
+  library, GIFs and the other video sites. One download at a time after a refusal, instead of three.
+- **The line is tried up to three times** at the end of the search, and at once when a new login file comes. A place that
+  is still refused keeps its line in the project, and the next search starts with it.
+- **The login is chosen per video, not per search:** a video is asked for as a guest first; only one that asks for a login
+  gets it. A file with no login left in it is seen before the search starts.
+- **A new command, `python run.py login "<file>"`:** checks a new login file by its entry names, puts it in its place,
+  and a running search picks it up.
+- **`broll --place` waits for YouTube** instead of standing in a line: one place he asked for has nothing else to do.
+- **The estimate counts what a search really did** (videos and pictures of the last three searches, kept by the stopwatch
+  of EK-016). Places with the creator's own file are left out: they take a moment.
+
+Facts for phase 2:
+- Measured in the real check: a video costs 6.4 seconds to fetch and 18.2 seconds to look through (272 pictures). So fewer
+  videos is the gain; downloads beside the card save at most the 6.4.
+- A subject's pool is the big part: 2 to 20 videos for one subject, fetched before its first place is looked at.
+- The searches by words (no video) are not paced and were never refused.

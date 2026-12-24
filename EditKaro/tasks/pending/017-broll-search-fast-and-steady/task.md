@@ -1,6 +1,6 @@
 # EK-017: A B-roll search that is faster and keeps going when YouTube refuses
 
-- **Status:** approved
+- **Status:** building (phase 1 of 2 done, 24 Dec 2026)
 - **Project:** EditKaro
 - **Kind:** feature (speed)
 - **Size:** big (two phases, one window each)
@@ -39,3 +39,22 @@ the search needs about 1.7 min a place plus a judge.
 The models' speed (EK-016). Better quality before the library (EK-018). Paid download services.
 
 ## Result
+- **Phase 1, steady and honest (24 Dec 2026, EditKaro commits 078ab3a, 67e2c3c, 931d1d4 and the one after them, on `develop`):**
+  - **The pace:** one YouTube video starts every 6 seconds, whatever the number of downloads side by side.
+  - **The line:** a refused video goes to the end; only YouTube rests (1, 2, then 5 minutes). Other places, other sites, GIFs and
+    the library go on. The line is tried again at the end of the search, when a new login file comes, and by the next search.
+  - **The login file:** looked at before the search, given to the download tool as a copy, sent only for a video that asks for it.
+    One warning with the steps when it is dead. `python run.py login "<file>"` puts a new one in its place.
+  - **A refusal is never an answer:** the video is not marked gone and not skipped by the next search.
+  - **The time:** said by `broll <project> --steps` and at the start, corrected every 10 places, and at the end how far off it was.
+  - Checked with 30 made-up places and a pretend YouTube that starts refusing: no two videos closer than the pace, one
+    warning, every refused video tried again at the end, none marked gone.
+  - Checked with a real search: 12 places on the internet, 154 videos in 65 minutes, no login: never two within
+    6 seconds, no refusal, no warning needed. (The search of 22 Dec was refused from its 5th place on.)
+  - How far off the estimate was: it said 20 minutes. A video took 24.6 seconds, 25.1 were expected. The total was off only
+    because this check ran with an empty copy of the library and fetched 122 videos again that the real one has; 32 were
+    really new, 36 expected.
+  - Different from the spec: spec.md, "Changes while building". EditKaro's full tests pass (1211 tests).
+  - Open: [ ] a real search of about 100 places in under 2 hours (the owner's next video; phase 2 makes it shorter still).
+  - Open: [ ] a new login file from the owner: YouTube ended the login in the old one.
+- **Phase 2 (fewer downloads):** not built yet.
