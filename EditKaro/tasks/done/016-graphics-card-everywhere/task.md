@@ -1,6 +1,6 @@
 # EK-016: The graphics card everywhere, and a faster full edit
 
-- **Status:** building (phase 1 of 4 done)
+- **Status:** done (24 Dec 2026)
 - **Project:** EditKaro
 - **Kind:** feature (speed)
 - **Size:** big (in phases, one window each)
@@ -52,4 +52,14 @@ The B-roll search's waits for the internet (EK-017). A better card or a paid clo
   - Checked on Windows, on a copy of one minute of a real recording: the old and the new code gave the same gestures,
     blur stills and picture fingerprints, to the bit. The Linux path is tested with made-up sessions only.
   - Different from the spec: spec.md, "Changes while building". All tests pass, with 14 new ones.
-  - Open: [ ] the owner's next edit measured from start to end (`timing`): the numbers phases 2 to 4 are compared with.
+- **Phases 2 to 4 (24 Dec 2026, EditKaro commits 25ad5c7, 728e686, cd1c6b5, 997fe8b and the docs after them, on `develop`):**
+  - **Measured on Windows, on a copy of the last edit (16 minutes, 4K 60 fps), old and new code on the same files:** the reader, the
+    export, the last checks and the critic took 21 min 42 s before and 13 min 26 s now, 38 % less. The internet part and the time helpers
+    think are not in these numbers.
+  - The results are the same: every picture compared (242 for the reader, 205 for the storyboard, 395 for the critic, 12 black-and-white
+    clips) and the Resolve timeline bit for bit; hands and face the same in all 7,031 pictures compared.
+  - `python run.py gpu` lists every model and video job with "card" or "processor" and why; `gpu --try` measures the small models again.
+  - `python run.py together <project>`: the last checks at the same time, when they fit into the memory.
+  - All tests pass, with new ones for each part (`tests/test_card.py`, `tests/test_together.py`, `tests/test_finalcheck.py`).
+  - On Linux only the tests with made-up sessions ran; nothing was measured there.
+  - Open: [ ] the owner's next edit measured from start to end (`timing`), against the 4 to 5 hours of before (`docs/test.md` in EditKaro).

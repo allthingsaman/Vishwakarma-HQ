@@ -1,7 +1,7 @@
 # Spec EK-016: The graphics card everywhere, and a faster full edit
 
 - **Written:** 23 Dec 2026
-- **Research last checked:** 23 Dec 2026 (again before phase 1)
+- **Research last checked:** 24 Dec 2026 (again before phases 2 to 4)
 - **Code:** EditKaro's repo, built on the `develop` branch
 
 Read [task.md](task.md) first: it says what is wanted. This spec says how.
@@ -100,3 +100,23 @@ processor then); two jobs filling the card's memory (the planner); heat on a lap
   [what it needs](https://nvidia.github.io/TensorRT-RTX-EP-ABI/prerequisites.html)). Not measured here: it is a new download, so
   ask the owner first. Not through Windows ML's Python package: a user reports a crash there with exactly this part
   ([report](https://github.com/microsoft/WindowsML/issues/22)). DirectML's package is unchanged (1.24.4).
+
+**Phases 2 to 4 (24 Dec 2026)**
+- **Each small model decides on the computer it runs on,** not in the code: it answers the same made-up questions on the processor and on
+  the card once, and moves at 1.3 times the speed with the same answers. On the entry-level card here the hand finder, the expression and
+  the sound check moved; the hand's shape and the voice cleaner did not (the card is not faster there).
+- **All models share one turn on the card:** two asked at the same moment crashed Python.
+- **The search by meaning, the text half of the picture model and the style card's voice split stay on the processor:** the first two need
+  other model files (a download), the third runs once a video and only for the style card. The two face models run through OpenCV, whose
+  normal package has no part for the card.
+- **Not everything gains from the card.** Clips over their blurred copy: the blur is the work, so three at a time instead. Pieces below 1080
+  lines and single pictures of small files stay on the processor.
+- **The biggest saving was no card at all:** his own 4K frame was unpacked for every picture of the storyboard and the critic, also under a
+  clip that covers it. Now only when it shows.
+- **A moving graphic's video** is written four times as fast by fixing its quality; drawing several graphics at once gave nothing.
+- **A join heard once is not heard again** until it changes (not in the plan): listening was 4 of the 8 minutes of every rebuild.
+- **"The reader's pictures while hands are measured" was built and taken out again:** both want the card's video reader, and one after the
+  other was faster.
+- **"The researchers while the sketch is drawn" was not built:** nothing is searched before the owner's yes to the storyboard, a rule that is
+  newer than this plan.
+- **The planner lives in its own file** (`together.py`), one command for the last checks; the steps beside `qa --listen` keep off the card.
