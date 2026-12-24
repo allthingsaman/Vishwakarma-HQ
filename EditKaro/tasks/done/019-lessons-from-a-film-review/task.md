@@ -1,6 +1,6 @@
 # EK-019: What a film review taught: EditKaro's defaults
 
-- **Status:** building (phase 1 of 2 done, 24 Dec 2026)
+- **Status:** done (24 Dec 2026, both phases)
 - **Project:** EditKaro
 - **Kind:** default (from his review of an edit)
 - **Size:** big (two phases, one window each)
@@ -71,4 +71,21 @@ own file).
   - Different from the spec: spec.md, "Changes while building". EditKaro's full tests pass, 25 of them new.
   - Open: [ ] the owner's next video: `docs/test.md` in EditKaro, "EK-019, phase 1". No real edit was made with these
     rules yet.
-- **Phase 2 (the words: points 6, 9, 10, 11):** not built yet.
+- **Phase 2, the words (24 Dec 2026, EditKaro commits 0a27cfd to 71a1a19, on `develop`, one commit a piece):** points 6, 9, 10 and
+  11 are built.
+  - **6, one thought, one line:** `takes` also offers a thought said again in other words within 90 s. Code guesses from the
+    meaning, and a helper reads the lines that stay once; `takes <project> --by-meaning` shows both as M groups, the last
+    one kept. Nothing goes by itself: a removal needs a reason, one take always stays, one left undecided stays whole.
+  - **9, times:** the plan, its questions and the skills say "1:41 in your 3:13 video", also after lines were moved and with
+    several recordings.
+  - **10, asked once:** `questions <project>` keeps every question of a video with his answer; the plan's check refuses one he
+    has already seen, also when he passed over it.
+  - **11, "aa":** a word; only one held for half a second, or "aaa", is a filler sound.
+  - **Checked on a copy of the last project** (24 minutes; the edit itself was not touched): of the 15 repeats found by hand
+    there, 6 were offered before, 7 with code's guesses, **12 with the reading; 3 are missed**. The reading offers 23 thoughts:
+    18 of them the final cut says only once too, 5 it still says twice (one marked "not sure" by the helper).
+  - **What the reading costs:** one helper, about 3 and a half minutes and 59,000 tokens for that recording.
+  - EditKaro's full tests pass, 25 of them new.
+  - Different from the spec: spec.md, "Changes while building".
+  - Open: [ ] the owner's next video: `docs/test.md` in EditKaro, "EK-019, phase 2". No real edit was made with these rules
+    yet.

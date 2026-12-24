@@ -1,7 +1,7 @@
 # Spec EK-019: What a film review taught: EditKaro's defaults
 
 - **Written:** 23 Dec 2026
-- **Research last checked:** 24 Dec 2026 (phase 1; the sentence-meaning model is phase 2's)
+- **Research last checked:** 24 Dec 2026 (both phases)
 - **Code:** EditKaro's repo, built on the `develop` branch
 
 Read [task.md](task.md) first: it says what is wanted. This spec says how.
@@ -81,3 +81,23 @@ so he can say so. Meaning pairs can be wrong: they are offers, never cuts.
   when it writes why no video shows the moment (`"no_video"`). His own links, his files, and small pictures he asked
   for are not touched. Edits searched before this keep what they had.
 - **Seen on the way:** one old sound test failed when the computer was very busy; the test is steady now.
+
+**Phase 2 (24 Dec 2026)**
+- **Step 0:** no newer small model for the meaning of Hinglish sentences was found that beats the installed one. One newer
+  model, several times bigger and with no Hinglish result, was not downloaded or tested. EditKaro's `docs/research.md` has
+  the links and the measurements.
+- **(a) A reading was added to the model.** Measured first: closeness in meaning alone put only 5 of the 15 hand-found repeats
+  among its best 60 pairs (two sentences about one subject are close too, and the subtle repeats share no word). So
+  code offers only a few pairs over a high bar, and a helper reads the lines that stay once, like a viewer. It costs Claude
+  usage; `"retakes_by_meaning": false` switches both off.
+- **(a) "The 22 pairs":** 15 of the removals in that project could be used as an answer key (the others were not one
+  thought in two places).
+- **(a)** Plain `takes` offers them too, not only `--by-meaning`, so they are not forgotten. What the reading found is kept
+  with its place in his own file, so moving lines or running `takes` again does not need a second reading of the same lines.
+- **(b)** The word stays also when no length is known: a word lost is worse than a sound kept.
+- **(c)** With one recording the plan names it once ("The times are in your 18:11 video") and its questions in full; with several,
+  every time names its recording; two of one length also give the file's name.
+- **(d)** A question he passed over counts as asked: Claude decides and says what it chose. The question about the language of the
+  words on screen comes once a video.
+- **Seen on the way:** the sound check after the cut looks at the joins of repeated lines, but not at those of a sentence broken
+  off or an idea said again in the same words. Left as it is; a small fix for EK-020.
