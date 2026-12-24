@@ -1,7 +1,7 @@
 # Spec EK-019: What a film review taught: EditKaro's defaults
 
 - **Written:** 23 Dec 2026
-- **Research last checked:** 23 Dec 2026
+- **Research last checked:** 24 Dec 2026 (phase 1; the sentence-meaning model is phase 2's)
 - **Code:** EditKaro's repo, built on the `develop` branch
 
 Read [task.md](task.md) first: it says what is wanted. This spec says how.
@@ -62,3 +62,22 @@ Two windows. Risk: without the face rule an edit can become a clip show: the num
 so he can say so. Meaning pairs can be wrong: they are offers, never cuts.
 
 ## Changes while building
+**Phase 1 (24 Dec 2026)**
+- **Step 0:** editing guides do not agree on a share of B-roll (from 20 to 70 %); what they agree on is that each clip
+  supports the words. So the playbook has no number, only that. Nothing useful was found on black-and-white teasers: that
+  one is the owner's taste. The search for a newer sentence-meaning model was **not** done: only phase 2 needs it.
+- **(a)** The critic got a new kind of fault, `unrelated_clip` (a clip that does not fit the words under it), in place of
+  "his face is gone too long". The numbers are kept for the old rule's switch.
+- **(b)** Boxes that the polish step puts beside the face follow the same rule, not only the planner's corner pictures. A
+  ring or a pile of photos stays: it is not a small picture beside the face. An edit he has already seen keeps its small
+  pictures; without that, a rebuild would have changed them.
+- **(c)** The count is made from the times of the pictures, a ring counted once. A video with only a few pictures gets no
+  NOTE.
+- **(d)** The look is chosen at `cut`; the plan names it before the yes. An opening he has already seen plain stays plain.
+- **(e)** Code reads the look from the plan's words, or from the spoken line when one place is on it. With two places on
+  the line, or two looks in it, code does not guess: the planner writes it. A library clip covers such a place only when its
+  own words name the look.
+- **(f)** Not "never while a video is there": a video on the sheet may show something else. The judge may take the small GIF
+  when it writes why no video shows the moment (`"no_video"`). His own links, his files, and small pictures he asked
+  for are not touched. Edits searched before this keep what they had.
+- **Seen on the way:** one old sound test failed when the computer was very busy; the test is steady now.

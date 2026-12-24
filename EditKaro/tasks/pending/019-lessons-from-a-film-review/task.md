@@ -1,6 +1,6 @@
 # EK-019: What a film review taught: EditKaro's defaults
 
-- **Status:** approved
+- **Status:** building (phase 1 of 2 done, 24 Dec 2026)
 - **Project:** EditKaro
 - **Kind:** default (from his review of an edit)
 - **Size:** big (two phases, one window each)
@@ -52,3 +52,23 @@ Bugs found in the same edit (EK-020). Arranging a video by topic (EK-021). His p
 own file).
 
 ## Result
+- **Phase 1, the picture (24 Dec 2026, EditKaro commits 6e5762d to 326e6e0 and the docs after them, on `develop`, one
+  commit a piece):** points 1-5, 7 and 8 are built.
+  - **1, the face:** the helpers' inputs hold no share any more; `broll --place` and the storyboard show it as a number.
+  - **2, full screen:** `broll --check` turns a small picture nobody asked for full screen and says which.
+  - **3, to the end:** the pictures are counted in each quarter of the video, with a NOTE when the last one is thin; the
+    planner is told where it starts.
+  - **4, the teaser:** a hook in a video over 10 minutes is black and white with "COMING UP" until the TV beep, by itself;
+    the plan says so before the yes.
+  - **5, the face in the middle:** in the skills and the playbook.
+  - **7, the look:** a look in his words ("clean shaven look mein") is part of what the place needs: searched for, and
+    the judge must see it.
+  - **8, small GIFs:** a GIF under 480 lines comes after the videos on the judge's sheet and needs a written reason to go
+    full screen; without one, a purple card and a line that says so.
+  - Checked on a copy of the last edit's plan (the edit itself was not touched): no picture changed its place or size; the
+    two places that were asked clean-shaven are found by themselves; one GIF (406 lines) would have been stopped.
+  - Edits he has already seen keep their small pictures and their plain opening.
+  - Different from the spec: spec.md, "Changes while building". EditKaro's full tests pass, 25 of them new.
+  - Open: [ ] the owner's next video: `docs/test.md` in EditKaro, "EK-019, phase 1". No real edit was made with these
+    rules yet.
+- **Phase 2 (the words: points 6, 9, 10, 11):** not built yet.
