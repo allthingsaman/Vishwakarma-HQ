@@ -1,7 +1,7 @@
 # Spec EK-018: The library gives its best: better quality first, and the right person
 
 - **Written:** 23 Dec 2026
-- **Research last checked:** 23 Dec 2026
+- **Research last checked:** 24 Dec 2026
 - **Code:** EditKaro's repo, built on the `develop` branch
 
 Read [task.md](task.md) first: it says what is wanted. This spec says how.
@@ -56,3 +56,24 @@ helper files, `CHANGELOG.md`.
 One window. No heavy job. Risk: more internet searches for places the library used to cover (wanted: quality first).
 
 ## Changes while building
+(24 Dec 2026)
+- **"Filmed off a screen" has no simple measure.** The geometry can be measured without a model, but about one clean clip in
+  three is called filmed too (https://farid.berkeley.edu/downloads/publications/ih08.pdf,
+  https://link.springer.com/10.1186/s13640-015-0096-z). So: the words of the title, a mark by hand, and the judge, who sees
+  the pictures and may write `"low": "filmed in a cinema hall"` in its notes. A mark by hand always wins.
+- **A watermark makes only an unofficial upload low.** The measure also fires on official uploads (their own logos).
+- **GIFs and pictures are not graded:** they are small by nature and never cover a place.
+- **Official uploads** are still known by the channel list and the site's own mark
+  (https://support.google.com/youtube/answer/3046484): nothing to change.
+- **The wrong covers had three causes, not one:** a shared first name, another role of the same actor, and the right character
+  in the wrong film. All three are fixed: a place is covered only by the full name, or by the character with the film; and
+  by that film when the plan names it.
+- **The library's titles join the search, not only a list for the judge:** the videos they name (at most 6 for one subject)
+  are searched by picture too, without using any Gemini minutes.
+- **"Replaced by" is a table of its own** (`better_copies`: which moment, which better clip, where). The library's old
+  `replaced_by` means that a source is gone, and a low-quality one is not. For an exact scene the low moment is not
+  offered in later videos either; for a mood only that place is closed to it.
+- **The critic's fact is a "could"** and costs no points: a better copy can't always be found, and the fixing would go round
+  in circles.
+- **The tests are in `tests/test_lowquality.py`:** `test_libraryfirst.py` never existed.
+- The stricter name check took 20 s for a plan of 142 places at first; with every answer remembered it takes 9 s.

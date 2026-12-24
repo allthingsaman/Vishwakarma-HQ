@@ -1,6 +1,6 @@
 # EK-018: The library gives its best: better quality first, and the right person
 
-- **Status:** approved
+- **Status:** done
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** one window
@@ -39,3 +39,19 @@ exact scenes for four other places were in the library under their titles and we
 Deleting low-quality files (they stay: only their rank changes). Search speed (EK-017).
 
 ## Result
+- **Built 24 Dec 2026** on `develop` (EditKaro commits dd8b2f2, c74fd25 and the docs after them). All five points of the
+  spec are in. EditKaro's full tests pass, with a new test file, `tests/test_lowquality.py`.
+- **"Done when", checked:**
+  - `library --low` lists the low-quality sources with why. On the real library: 60 videos (watermarks most of all).
+  - The dry run on made-up plans says "better quality searched first" and "not covered: ... is another person".
+  - After a better clip is chosen, `--place` and `library --low` say which low-quality source it replaced.
+- **On a copy of the library as it was before the last edit:** the old rules covered 10 of 142 places, 8 of them wrong. The
+  new ones cover 2, both right.
+- **The library's own titles:** 19 clips of that edit came from videos the library already had and had never looked
+  through. Their titles now bring 16 of them to the judge.
+- **The cinema-hall clips:** they had never entered the library (they were fetched by hand, for that edit only). Their two
+  links are marked all the same, so they count as low the day they come in. One more video of that edit is marked,
+  because its judge wrote that it looks filmed off a screen. A copy of the library was kept first.
+- Different from the spec: spec.md, "Changes while building".
+- Open: [ ] the owner's next edit with B-roll (`docs/test.md` in EditKaro, "EK-018"): only the choice of clips was checked on
+  real files, not a real search.

@@ -43,7 +43,7 @@ EditKaro's.
 | EK-015 | [A thumbnail, titles and a description that earn the click](tasks/pending/015-title-thumbnail-description/task.md) | feature | waiting for yes (five phases; rewritten 23 Dec night: the picture is made on his computer) |
 | EK-016 | [The graphics card everywhere, and a faster full edit](tasks/pending/016-graphics-card-everywhere/task.md) | feature (speed) | building (phase 1 of 4 done, 23 Dec 2026) |
 | EK-017 | [A B-roll search that is faster and keeps going when YouTube refuses](tasks/pending/017-broll-search-fast-and-steady/task.md) | feature (speed) | approved (23 Dec 2026; two phases) |
-| EK-018 | [The library gives its best: better quality first, and the right person](tasks/pending/018-library-best-quality-right-person/task.md) | feature | approved (23 Dec 2026) |
+| EK-018 | [The library gives its best: better quality first, and the right person](tasks/done/018-library-best-quality-right-person/task.md) | feature | done (24 Dec 2026) |
 | EK-019 | [What a film review taught: EditKaro's defaults](tasks/pending/019-lessons-from-a-film-review/task.md) | default | approved (23 Dec 2026; two phases) |
 | EK-020 | [Fixes from a film review edit](tasks/pending/020-fixes-from-a-film-review/task.md) | bug fix | building (phase 1 of 2 done, 23 Dec 2026) |
 | EK-021 | [Story order: arrange a video by topic, with a trailer-style opening](tasks/pending/021-order-by-topic/task.md) | feature (optional) | approved (23 Dec 2026) |
@@ -59,7 +59,7 @@ EditKaro noted for itself during that edit.
 One fresh window per line, opened in the EditKaro folder, on `develop`:
 1. EK-016 phase 1 (the stopwatch: it proves every later gain): done, 23 Dec 2026
 2. EK-020 phase 1 (fixes; no card needed): done, 23 Dec 2026
-3. EK-018 (the library)
+3. EK-018 (the library): done, 24 Dec 2026
 4. EK-019 phase 1, then phase 2 (the defaults)
 5. EK-017 phase 1, then phase 2 (the search)
 6. EK-016 phases 2, 3, 4 (on the computer with the card that edits the videos; measured there)
