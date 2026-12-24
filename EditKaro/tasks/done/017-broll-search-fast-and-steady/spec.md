@@ -91,3 +91,18 @@ Facts for phase 2:
   videos is the gain; downloads beside the card save at most the 6.4.
 - A subject's pool is the big part: 2 to 20 videos for one subject, fetched before its first place is looked at.
 - The searches by words (no video) are not paced and were never refused.
+
+**Phase 2 (24 Dec 2026)**
+
+Step 0: the download tool's advice and limits are the ones phase 1 found the same day; nothing newer.
+- **At least one video of its own for every place,** also when the pool of its person or film looks clear. Without it, more of the
+  judge's real choices were lost in the replay.
+- **A known scene goes to the judge whole only when no moment of it is clear by itself.** The spec wanted it whole every time:
+  that is a long sheet for each of about 37 places, so Claude usage for nothing.
+- **A place searched again by name looks at every video:** the creator wants another clip there, so stopping early would
+  bring the same one back.
+- **Downloads beside the pictures have no setting of their own:** `"downloads_at_once": 1` turns them off. They keep the pace, and
+  the ones not started when a place stops are taken back.
+- **`--place --draft` got a second half, `--sharp`:** it swaps the sharp clips into the newest timeline, so what polish laid
+  on it meanwhile stays. The critic is told never to call a stand-in soft.
+- **The estimate** counts 2.2 videos a place before the first measured search (3 with the switch off).

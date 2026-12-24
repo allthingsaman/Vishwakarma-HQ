@@ -1,6 +1,6 @@
 # EK-017: A B-roll search that is faster and keeps going when YouTube refuses
 
-- **Status:** building (phase 1 of 2 done, 24 Dec 2026)
+- **Status:** done (24 Dec 2026, both phases; two checks wait for the owner's next video)
 - **Project:** EditKaro
 - **Kind:** feature (speed)
 - **Size:** big (two phases, one window each)
@@ -57,4 +57,14 @@ The models' speed (EK-016). Better quality before the library (EK-018). Paid dow
   - Different from the spec: spec.md, "Changes while building". EditKaro's full tests pass (1211 tests).
   - Open: [ ] a real search of about 100 places in under 2 hours (the owner's next video; phase 2 makes it shorter still).
   - Open: [ ] a new login file from the owner: YouTube ended the login in the old one.
-- **Phase 2 (fewer downloads):** not built yet.
+- **Phase 2, fewer downloads (24 Dec 2026, EditKaro commits 7e2e566 and 068e7c8, on `develop`):**
+  - **A place stops at its first clear match:** its videos come one at a time, the best title first.
+  - **A scene known by its title** is fetched alone; the judge gets every shot of it when no moment is clear by itself.
+  - **The next videos are fetched while the graphics card looks at this one.**
+  - **`broll --place --draft`:** the search's small copies stand in, so polish and the critic start at once; `--sharp` puts the
+    sharp clips in their places. `export`, `render` and `resolve` refuse while one small copy is left.
+  - Checked by playing the new rules over the last edit's real search (131 places): about 283 videos instead of 413. Of the
+    13 clips the judge chose from a place's own videos, 9 are still fetched; most of the other 4 are there from another upload.
+  - Different from the spec: spec.md, "Changes while building". EditKaro's full tests pass (1231, and 1234 in one run).
+  - Not checked for real: a search of 20 places was started and YouTube refused its very first video (it wants a login now).
+    So the time saved by the downloads beside the pictures is not measured, and the box above stays open.
