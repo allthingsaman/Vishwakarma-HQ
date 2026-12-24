@@ -45,7 +45,7 @@ EditKaro's.
 | EK-017 | [A B-roll search that is faster and keeps going when YouTube refuses](tasks/done/017-broll-search-fast-and-steady/task.md) | feature (speed) | done (24 Dec 2026, both phases) |
 | EK-018 | [The library gives its best: better quality first, and the right person](tasks/done/018-library-best-quality-right-person/task.md) | feature | done (24 Dec 2026) |
 | EK-019 | [What a film review taught: EditKaro's defaults](tasks/done/019-lessons-from-a-film-review/task.md) | default | done (24 Dec 2026, both phases) |
-| EK-020 | [Fixes from a film review edit](tasks/pending/020-fixes-from-a-film-review/task.md) | bug fix | building (phase 1 of 2 done, 23 Dec 2026) |
+| EK-020 | [Fixes from a film review edit](tasks/done/020-fixes-from-a-film-review/task.md) | bug fix | done (24 Dec 2026, both phases) |
 | EK-021 | [Story order: arrange a video by topic, with a trailer-style opening](tasks/pending/021-order-by-topic/task.md) | feature (optional) | approved (23 Dec 2026) |
 
 EK-001 to EK-007 came from the owner's review of a benchmark re-edit (15 Dec 2026). EK-008 and EK-009 were Claude's
@@ -64,7 +64,7 @@ One fresh window per line, opened in the EditKaro folder, on `develop`:
 5. EK-017 phase 1 (the search keeps going), then phase 2 (fewer downloads): done, 24 Dec 2026
 6. EK-016 phases 2, 3, 4 (on the computer with the card that edits the videos; measured there)
 7. EK-021 (Story order)
-8. EK-020 phase 2 (Resolve: needs the owner's Resolve on the system it is fixed for)
+8. EK-020 phase 2 (Resolve and the helpers): done, 24 Dec 2026, before 6 and 7 (the graphics card was in use)
 
 Checks "on a copy of the last project" need that project and the B-roll library, which live only on the computer that
 made the edit: elsewhere, build with the unit tests and leave that check as an open box in the Result.

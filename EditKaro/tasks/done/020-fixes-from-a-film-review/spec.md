@@ -91,3 +91,16 @@ message is the fix.
   themselves; `learn <name> --forget` takes a made-up video out, never one that is still in `output/`.
 - **Seen on the way, not in this task:** two test classes (`test_search_memory`, then `test_editkaro`'s
   `BrollSourceNames`) fail when run in that order by hand; the test command runs them in an order that passes.
+
+**Phase 2 (24 Dec 2026)**
+- **14:** the cause was not the button's order of steps but capitals in the name (see the Result). The names `resolve` prints are
+  read from Resolve's own project files, only looked at.
+- **15, not possible as written:** "set the rate control to a bitrate and the number". Resolve 21.2.1's scripting notes
+  (27 Nov 2026) have only `VideoQuality`; its own record of a real export shows that the NVIDIA encoder keeps rate control and
+  bitrate in a list of its own, which that setting does not reach. A preset file could carry them, but its format is written down
+  nowhere, and a wrong one could change other settings. So the second half of "Done when" is what was built: said plainly.
+- **15, more:** `final` measures the finished export too, so a file four times too big is never a surprise at the upload.
+- **16:** Claude Code allows a change only when both the link and the place behind it are allowed
+  ([its permission rules](https://code.claude.com/docs/en/permissions)): that is why the helpers stopped after the move.
+  `access --allow` runs only with the owner's yes during an edit; `install.py` does it by itself.
+- **The button's log** was not written since Resolve 21.2.1 on Windows; it now tries every way that version offers.
