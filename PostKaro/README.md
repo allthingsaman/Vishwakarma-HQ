@@ -19,7 +19,8 @@ EditKaro make the videos; PostKaro gives every clip its title and caption for ea
 
 | ID | Task | Kind | Status |
 |---|---|---|---|
-| | No tasks yet. | | |
+| PK-001 | [Posting hours: no uploads at night](tasks/done/001-posting-hours/task.md) | feature | done (0.19.0, 19 Dec 2026; warning for hand-picked night times in 0.19.1) |
+| PK-002 | [A YouTube category for each channel](tasks/done/002-category-per-channel/task.md) | feature | done (0.20.0, 19 Dec 2026) |
 
 Work before December 2026 is recorded in PostKaro's release pages on GitHub.
 

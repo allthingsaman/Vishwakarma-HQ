@@ -91,7 +91,7 @@ Read the skill's `SKILL.md` in full before building. The parts that matter most 
 |---|---|
 | ClipKaro | `docs/media/`: hook-first, two-people, deep-clip, live-clipping, gameplay, gameplay-friends, compilation (GIFs); studio, caption-looks, captions-clear, landscape (PNGs) |
 | EditKaro | `docs/media/`: hero (raw beside the edit), clean-cut, broll, cold-open, graphics, words-behind, blur, gestures, photo-pile (GIFs); storyboard, critic, how-it-works, library, library-tables (PNGs); resolve-broll, resolve-face (JPGs) |
-| PostKaro | none in its repo: take real screenshots of the running app (below) |
+| PostKaro | none in a README of its own; ClipKaro's README shows PostKaro's Studio page (`docs/media/studio.png`); plus screenshots of PostKaro itself (his word, 18 Dec 2026) |
 | Vidur | `docs/images/`: hero (GIF of real posts), chat-day, chat-tap (Telegram, other creators' names already blurred), card-instagram, card-linkedin, post-framed, post-split, tab-setup, how-it-works |
 | DesignKaro | `docs/images/`: conference, route, focus (GIFs); redesign-before/after, flask-before/after, writer, devtool (WebP) |
 | Tulika AI | `TulikaAI/phase0/results/engine-hyperframes.mp4`: the 60-second Hindi map film, 1920×1080, 4.8 MB, no sound |
@@ -101,9 +101,13 @@ Read the skill's `SKILL.md` in full before building. The parts that matter most 
   than a 128-colour GIF). Otherwise convert the GIFs.
 - **Clips for the opening:** ClipKaro's finished clips are `ClipKaro/output/<video>/edited/NN-<name>.mp4`. Which ones
   went live: PostKaro's database `~/.local/share/postkaro/postkaro.db`. Read a copy, never the live file. A post
-  that went live on YouTube carries its link. Prefer clips of the owner talking (his face and voice) over film
-  footage. Show him a sheet of the chosen clips before anything goes online.
-- **PostKaro screenshots:** PostKaro's own memory notes say how to screenshot it and restart it safely:
+  that went live on YouTube carries its link. Each clip starts on a good b-roll picture, never on the owner's face,
+  and none carries another channel's watermark (his word, 18 Dec 2026, in place of "prefer clips of the owner
+  talking"). Show him a sheet of the chosen clips before anything goes online.
+- **Pictures come from the READMEs** (his word, 18 Dec 2026): they already show the real thing; never a random
+  picture. **Each tool shows only its own material** (his word, 18 Dec 2026): PostKaro uses screenshots of PostKaro
+  itself, never ClipKaro's live-clipping demo ("they are completely different things").
+- **PostKaro screenshots, only if needed:** PostKaro's own memory notes say how to screenshot it and restart it safely:
   `~/.claude/projects/-home-amanu-Desktop-Vishwakarma-PostKaro/memory/`. Never restart it while it is posting. Blur
   account e-mails and anything private. Good screens: the Queue, the Schedule window (when and where every post
   goes), a video's clips with the When/Where panel, the Studio.
@@ -137,9 +141,9 @@ look). This task doesn't touch it. The e-mail it shows publicly is the one the C
 - **Look** · a custom look, "Blueprint" (looks.md § Custom): a deep blueprint navy ground, chalk-white type and line
   drawings, one sunshine yellow for the main action and the journey's line, royal blue for secondary marks. Sample
   the exact blue and yellow from the stickers, and the navy from Vidur's roundel, then tune them for AA contrast.
-  Type: one display face that sets Devanagari and Latin together (type.md lists Rozha One, Mukta, Hind, Yatra One,
-  Tiro Devanagari Hindi; a wide-to-condensed family such as Anek Devanagari suits an architect's plan: check in
-  Step 0), and a text face (Mukta or Hind). Self-hosted, display=swap.
+  Type: Roman letters only, for a global audience (his word, 18 Dec 2026, in place of the Hindi headings first
+  planned). One family, Anek (its Latin letters), condensed and heavy for headings, normal width for text.
+  Self-hosted, display=swap.
 - **Dark** · visitors open it on a phone from Instagram or Telegram, often in the evening, and the real videos read
   best on a dark ground.
 - **Motion** · cinematic: the mark draws itself once; the headline's lines reveal; one pinned chapter on Home (the
@@ -167,12 +171,14 @@ the header, as the favicon, on the share image, and on the 404 page.
    GitHub at the right. On phones, a native disclosure menu (`references/interactions.md`).
 2. **The opening:**
    - The mark draws itself (about 1.2 s).
-   - "विश्वकर्मा" (`lang="hi"`) and "Vishwakarma" at related sizes.
+   - "Vishwakarma", and under it one short line that says whose name it is: the architect of the gods in Hindu
+     stories, who rides a swan.
    - The line from this repo's front page: "Six AI tools that run a creator's channel, from the idea to the post. On
-     the creator's own computer, in Hindi, Hinglish and English."
+     the creator's own computer, in English, Hindi and Hinglish."
    - One action, "Follow one video" (to the journey), and a quiet "Contact" link.
    - Beside it, three vertical frames play real posted clips one after another, once, then rest on their posters. A
-     pause/replay button. With motion off: the posters only.
+     pause/replay button. With motion off: the posters only. The clips are chosen for their b-roll: each starts on a
+     good b-roll picture, never on the owner's face, and is encoded at 720×1280 (his word, 18 Dec 2026).
 3. **The week:** VISION's sentence on the chores that are not creating (cutting clips, editing, designing pages,
    posting at the right times, reading numbers, finding the next idea), each paired with the tool that takes it.
 4. **The journey (the signature):** a pinned chapter with five stops. A yellow line traces the loop as you scroll
@@ -180,12 +186,12 @@ the header, as the favicon, on the share image, and on the 404 page.
    - **Vidur:** the idea, from a Telegram screenshot.
    - **EditKaro:** the raw recording beside the edit.
    - **ClipKaro:** a hook-first clip.
-   - **PostKaro:** the Schedule window.
+   - **PostKaro:** its own post page, captured from PostKaro running on the laptop: one clip, live on all three.
    - **Back to Vidur:** a real card or report, "the next idea is better".
 
    Each stop has its mascot and one line. On phones: five stacked steps with the same material and a plain vertical
    line.
-5. **The family:** six cards. Each has its mascot, the name (Latin, plus Devanagari small), the one line from the
+5. **The family:** six cards. Each has its mascot, the name, the one line from the
    front page, the live version, and "Open". Until phase 3, "Open" goes to GitHub; then to the tool's page. Tulika's
    card says "On hold · help build it".
 6. **"It lives in Claude Code":** tabs, one per tool (the native tabs pattern). On one side, what you type, word for
@@ -195,7 +201,8 @@ the header, as the favicon, on the share image, and on the 404 page.
 8. **In numbers:** counted up once, with "from the repos, <date>" under them.
 9. **Tulika AI, the next one:**
    - The Phase 0 film: a poster and a play button; it has no sound.
-   - Its real line: 60 seconds of Hindi map film, drawn by code alone, rendered in 44.5 s on a laptop.
+   - Its real line: 60 seconds of Hindi map film, drawn by code alone, rendered in 44.5 s on a laptop. The film keeps
+     its Hindi place names: the English name sits under each one (his word, 18 Dec 2026).
    - The four ways in, and what it needs, both from its page here.
    - "Help build it", which opens `contact.html?topic=tulika`.
 10. **Built by one creator:**
@@ -219,7 +226,7 @@ the header, as the favicon, on the share image, and on the 404 page.
 
 ### The six tool pages (phase 3)
 - **Each page:**
-  - The opening: the mascot (the shared element from its card on Home), the name in both scripts, one line, the live
+  - The opening: the mascot (the shared element from its card on Home), the name, one line, the live
     version.
   - "Get it": the real install line, with a copy button.
   - "See it work": the best features first, in its README's order, each with its real video or picture and two to
@@ -257,7 +264,7 @@ the header, as the favicon, on the share image, and on the 404 page.
    Make a contact sheet of each video's frames and look at it. Commit.
 4. Draw the mark (`media/mark.svg`, plus the small favicon form). Commit.
 5. Build the header, the footer and the opening. Run `dk shots`, look at the pictures, fix. Commit.
-6. Take the PostKaro screenshots and build the journey chapter: desktop pinned, phones stacked. Run `dk shots` with
+6. Build the journey chapter from the READMEs' pictures: desktop pinned, phones stacked. Run `dk shots` with
    `--stops` through the chapter, so every stop is seen. Commit.
 7. Run `dk check` and `dk shots`, and fix. Write phase 1's line under "Result" in task.md here, then
    `python3 check.py` and commit here.
@@ -299,8 +306,11 @@ the header, as the favicon, on the share image, and on the 404 page.
 2. Before pushing, scan for keys and private paths (the Web3Forms key is public by design):
    `git grep -nE "(sk-|gsk_|nvapi-|AIza|tvly-|ghp_)"`, plus a look for laptop paths and names of other creators or
    tools.
-3. `git push git@github.com-personal:allthingsaman/vishwakarma.git main`. Never `gh`.
-4. He turns on Pages: Settings, Pages, branch `main`, folder `/ (root)`.
+3. `git push git@github.com-personal:allthingsaman/vishwakarma.git develop`. Never `gh`. Claude pushes only to
+   `develop` (his rule from 18 Dec 2026); `main` is his.
+4. He makes `main` from `develop` on github.com (the branch menu, "View all branches", "New branch", source
+   `develop`), then turns on Pages: Settings, Pages, branch `main`, folder `/ (root)`. Later changes reach the site
+   when he merges `develop` into `main`.
 5. `dk shots https://allthingsaman.github.io/vishwakarma/`, also as a returning visitor (`--returning`).
 6. Add the links: this repo's front page (at the top), each project's page here, the top `CLAUDE.md` (the site's
    folder: Vishwakarma's front page, not a seventh project), `HANDOVER.md`, and the memory note `vishwakarma-hq.md`.
@@ -344,3 +354,41 @@ A static site has no unit tests. These are the checks:
   9. **New stickers that don't quite match:** the cards still work with the mark, and he can make them again.
 
 ## Changes while building
+- 18 Dec 2026, his words: Roman letters only for a global audience; the clips start on b-roll, not his face, in high
+  quality; pictures only from the READMEs; build all three phases in one go, taking the recommended option at each
+  choice and listing the choices at the end.
+- The journey uses the "one-at-a-time viewer" recipe of `references/gsap/scroll.md` instead of the pinned chapter:
+  each stop has a big picture or video, and five of them can't stay on one screen.
+- The tool pages show the name in Roman letters only.
+- 18 Dec 2026, his word: each tool shows only its own material. The PostKaro journey stop shows PostKaro's own post
+  page (a screenshot of it running, read-only); its Claude Code tab shows the Studio, with no ClipKaro demo.
+- Web3Forms, checked in its docs on 18 Dec 2026: the redirect to a thanks page works on the free plan only on the
+  same domain (ours is); the spam-trap field `botcheck` still works, though the docs now prefer a captcha; the
+  answer to a fetch carries its message either at the top or under `body`, so the page reads both.
+- After the fresh-eyes review (phase 2): the quiet link in the opening goes to the tools (`#family`) instead of
+  Contact, so the main action is one tap from the first screen; Contact stays in the menu, the footer and "Built by".
+  The seven lines are set as a drawing's numbered notes, one per row.
+
+- Phase 3, 18 Dec 2026: the six tool pages come from one script, `tools/make-tool-pages.py` in the site repo, with
+  the header and footer taken from `contact.html`, so they cannot drift apart.
+- "How it works" is on every tool page, as numbered steps written from each README, not only where a repo has a
+  picture of it. Vidur's own picture of it is left out: it names other tools.
+- EditKaro's before-and-after videos: each poster is a frame where the edit shows (the B-roll shot, the CUT card, the
+  TV bars, the badge, the words behind his head, the pile of photos), not the first frame, which was only his face.
+- Vidur's 7 AM and 9 AM report panels show channel numbers in his README. On the site, everything below the first
+  lines is blurred (the "no channel numbers" rule), and the captions say so. Home's journey uses the same panels.
+- Vidur's LinkedIn picture is cropped to the two screens that show the post and the Post button; the third quotes
+  other people's names.
+- The before-and-after divider is DesignKaro's Draggable recipe plus a keyboard glide: Page Up, Page Down, Home and
+  End glide; arrow steps, drags and "reduce motion" move at once. The recipe alone fails DesignKaro's own motion
+  check (M3: GSAP with no "reduce motion" branch); that is a fix for DesignKaro later.
+- Sections with one short list ("What comes next", Tulika's studio, phases and needs) put the heading on the left
+  and the list on the right on wide screens, after `dk shots` flagged a narrow column alone on a wide screen.
+- On phones, Tulika's phases table stacks each phase (its name and the rented card on one line, what it makes
+  below), so no column runs off the screen.
+- Long install lines wrap after a slash, never inside a word; the copy button copies the exact line. If the
+  clipboard is refused, the line is selected for Ctrl+C.
+- The publish pushes `develop` only (his rule from 18 Dec 2026): he makes `main` and turns on Pages.
+- After the fresh-eyes review (phase 3): ClipKaro's live-clipping poster is second 8, where the posted clip shows
+  (its first frame is a half-empty panel); the previous and next links run in a line, not a loop, because "Before it:
+  Tulika AI" on ClipKaro's page read oddly for a planned tool; blurred pictures carry a "Numbers blurred" tag.

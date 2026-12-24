@@ -1,6 +1,6 @@
 # SH-001: The Vishwakarma website
 
-- **Status:** approved
+- **Status:** building: phases 1, 2 and 3 done; the publish waits for your word
 - **Project:** all six (ClipKaro, PostKaro, EditKaro, DesignKaro, Vidur, Tulika AI). The website shows them; it changes
   none of their code. It is a new repo of its own, designed and built with DesignKaro.
 - **Kind:** feature (a new website)
@@ -42,11 +42,15 @@ In your words (18 Dec 2026):
    `https://allthingsaman.github.io/vishwakarma/`. A custom domain costs money: your call, later.
 8. **Contact:** a form through Web3Forms (free for 250 messages a month), which sends each message to your inbox.
    Also on the page: the e-mail already shown on `allthingsaman.github.io`, your GitHub and your LinkedIn.
-9. **Language:** English, with Hindi headings and names (विश्वकर्मा). A full Hindi version later.
+9. **Language:** English only, in Roman letters, for a global audience: no Devanagari script on the site (your word,
+   18 Dec 2026, in place of "English with Hindi headings"). One exception you allowed: the Tulika map film keeps its
+   Hindi place names, because the English name sits under each one.
 10. **You on the page:** "Built by one creator", with your name and GitHub. A photo of you and two or three lines in
     your own words go there if you give them; without them, the section is text only.
 11. **Real material:** clips already posted on your channels may play in the opening; the code-made Hindi map film
-    from Tulika's Phase 0 may be shown. You see the list of clips before anything goes online.
+    from Tulika's Phase 0 may be shown. You see the list of clips before anything goes online. The clips are chosen
+   for their b-roll: each one starts on a good b-roll picture, not on your face, and plays in high quality (your
+   word, 18 Dec 2026).
 12. **Vidur's picture** stays a painting: the elder among the birds.
 13. **Vishwakarma's own mascot is a hamsa** (the swan or goose he rides in his most common picture), so the family
     stays a family of birds and nobody draws a god as a cartoon. The site's logo is a hamsa drawn in the architect's
@@ -114,4 +118,74 @@ the repo's settings, or make the repo private. The links to it in this repo go w
 - Mascot clips that move: built in phase 3 only if you have made them by then; otherwise a small task later.
 
 ## Result
-<Filled when done: the date, the commits (in the site's repo), what came out different from the spec, what to watch.>
+**Phase 1, done 18 Dec 2026** (site repo `~/Desktop/Vishwakarma/Vishwakarma-Site`, local, not pushed):
+- The base and the Blueprint look (`67adcfa`), the media from the READMEs (`a180fb8`), the hamsa mark and favicon
+  (`2202bc4`), the opening (`5d27b8c`), the journey (`b69a6df`).
+- Different from the spec, on your word: Roman letters only; clips that start on b-roll, in 720×1280; pictures only
+  from the READMEs, and each tool only its own (the PostKaro stop shows PostKaro's own post page, captured from it
+  running; its Studio picture moved to its Claude Code tab).
+- The journey is DesignKaro's one-at-a-time stage (each step replaces the last), not the pinned chapter where steps
+  pile up: five big pictures can't share one screen.
+- Checks: `dk check` 0 FAIL, 1 WARN (the share picture, phase 2); `dk shots` 0 FAIL, 0 WARN; a browser test of the
+  stage (each step's video plays on stage and pauses when it leaves).
+- Your word, 18 Dec: build all three phases one after another, take the recommended option at each choice, and list
+  the choices at the end.
+
+**Phase 2, done 18 Dec 2026** (same repo, local, not pushed):
+- The rest of Home (`5754a1a`): the week and its chores, the family of six with live versions and release counts
+  from GitHub (the build-day numbers stay if GitHub doesn't answer), the Claude Code tabs, the seven lines, Tulika
+  AI with its map film, and "Built by one creator".
+- Contact, thanks and 404 (`b786d92`): the form checks each field and sends through Web3Forms; without JavaScript it
+  posts and lands on the thanks page. **Until your Web3Forms key is in, it sends nothing** and says plainly to use
+  the e-mail beside it. The 404 page works at any address under the site.
+- Share picture (1200×630) and icons, drawn by code from the mark (`tools/make-share.sh`); a title, description,
+  canonical address and share tags on every page.
+- Weight: the first screen is about 0.8 MB before videos; every video is 1.3 MB or less.
+- Checks: `dk check` 0 FAIL, 0 WARN (6 allowed, each with its reason in the code); `dk shots` 0 FAIL. The WARNs that
+  stay: R15 (five text edges on Home, each on purpose), R19 (the local test server sends no cache header; GitHub
+  Pages sends a 10-minute one). A browser test of the form (errors, the topic from the link, the no-key message).
+- The fresh-eyes review said "fix"; the fixes are in (`c26e2cb`), listed under "Changes while building" in the spec.
+- Still to come from you: the Web3Forms key, the LinkedIn link, the hamsa and Tulika stickers, your photo (if you
+  want one in "Built by").
+
+**Phase 3, done 18 Dec 2026** (same repo, branch `develop`, local; GitHub has no `vishwakarma` repo yet):
+- The six tool pages (`a9414a5`): ClipKaro, EditKaro, PostKaro, Vidur, DesignKaro and Tulika AI. Each has its mascot
+  (it travels from its card on Home), its line and live version, "Get it" with the real install lines and a copy
+  button, "See it work" from its README, "How it works", "What comes next", and the previous and next tool.
+  DesignKaro's page has the two before-and-after dividers; Tulika's has its phases and "Help build it".
+- One script makes all six (`tools/make-tool-pages.py`): change a tool's text there, not in its page.
+- Home's cards and every footer now link to the tool pages; `sitemap.xml` and `robots.txt` are in.
+- Different from the spec (each is under "Changes while building" in the spec): Vidur's report panels are blurred
+  below the first lines, because they show channel numbers; EditKaro's posters show the edit, not your face;
+  "How it works" is on every page, written from each README.
+- Checks: `dk check` 0 FAIL, 0 WARN (13 allowed, each with its reason in the code); `dk shots` on all nine pages
+  0 FAIL. The WARNs that stay: R15 on Home (as in phase 2) and R19 (the local server's cache header). Browser tests:
+  the divider (keys, the glide, drag, "reduce motion"), the copy buttons (copied text is exact; if the clipboard is
+  refused the line is selected), every local link and file on all ten pages, and every GitHub link.
+- The fresh-eyes review said "fix". Fixed (`000e71d`): ClipKaro's first film opens on a full picture; the previous and
+  next links run in a line (ClipKaro has no "Before it", Tulika AI no "Next"); PostKaro says to install ClipKaro
+  first; the blurred Vidur panels carry a "Numbers blurred" tag. Checked and left as they are, with the reason: the
+  "tiny text" (measured: 17 to 24 px, captions 14 px, light on navy; the reviewer judged from shrunken sheets); the
+  "empty boxes with JavaScript off" (a real browser with JavaScript off shows every picture; only the check's
+  screenshot missed them); the install line one tap below the first screen (the "Get" button goes to it, with what
+  it needs beside it); and the same page plan for all six (on purpose: one family, one layout).
+**After phase 3, 18 Dec 2026: speed on phones** (`4719fba`, same branch, local). Lighthouse on every page (phone and
+laptop, with files compressed as GitHub Pages serves them): accessibility, best practices and SEO 100 everywhere
+(best practices 96 only while GitHub's version-number answers were rate-limited by the tests themselves). Two fixes:
+- On phones the header grew 76 px until the script folded the links into the Menu button, so the page jumped
+  (layout shift 0.087). A one-line script in each page's head now folds it before the first paint. Without
+  JavaScript the links stay in the page, as before.
+- On phones Home's lead line (the largest thing on the first screen) waited for the motion script. It is there at
+  once now; the headline, the mark and the buttons still play the opening.
+- Speed after: phones 94 to 100 on the tool pages, Contact and Tulika; Home on a phone 99 with real throttling
+  (lead at 1.6 s) and 84 in Google's quick simulation, which counts the video posters that every page loads at the
+  start (about 1 MB on Home). Loading the posters only when near the screen would lift it: offered, not done.
+  Laptops: 99 to 100. No layout shift on any page.
+
+**Then the posters, 18 Dec 2026** (`9d2cba6`, his yes to "fix the video posters"): a video's poster used to download at
+once wherever the video was. Now the players below the first screen get theirs one screen ahead (without script a
+picture shows the same frame), and Home's small mascot marks use 144 and 320 px files instead of 480 px. Lighthouse
+on a phone: Home 91 (the start of the page 997 -> 477 KB), the tool pages 99; laptops 100.
+
+- Still to come from you: the hamsa and Tulika stickers, the Web3Forms key, the LinkedIn link, your photo (optional),
+  your look on the laptop and phone, then the publish (create the repo `vishwakarma`; see the spec's publish steps).
