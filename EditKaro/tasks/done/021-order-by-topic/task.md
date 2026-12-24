@@ -1,6 +1,6 @@
 # EK-021: Story order: arrange a video by topic, with a trailer-style opening (only when asked)
 
-- **Status:** approved
+- **Status:** done (24 Dec 2026; his ear on the joins waits for his next video)
 - **Project:** EditKaro
 - **Kind:** feature (optional, off unless asked)
 - **Size:** one window
@@ -37,3 +37,14 @@ Off by default (`"arrange": false`); `arrange --undo` for one video.
 Rearranging without his yes. Rewriting or generating speech. Sounds between the opening's lines (a later idea).
 
 ## Result
+
+Built on 24 Dec 2026 (EditKaro commits 718fd17 and 2c3375b, on `develop`).
+- `python run.py arrange <project>`: his list in at most 12 lines (which topic plays when, which later thoughts join it with the time
+  in his own recording, the opening's lines), and the lines for Claude to check. `--approve` plays it and makes the cut again; `--undo`
+  gives the recorded order back.
+- Without the ask nothing is ever rearranged (a test). Settings `"arrange": false`.
+- **On a copy of a real 24-minute recording in four parts:** the offered order agrees 95.5 % with the one made by hand (the recorded order:
+  92.2 %); all 3,540 kept words were there after the yes; the undo gave back exactly the same 74 clips. The yes takes 12 seconds,
+  the reading of the topics about 2 and a half minutes and 60,000 tokens.
+- EditKaro's tests pass, 16 of them new (`tests/test_arrange.py`).
+- Open: [ ] the joins by ear and the list on his next video in parts (`docs/test.md` in EditKaro, "Story order").

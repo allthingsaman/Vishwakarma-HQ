@@ -1,7 +1,7 @@
 # Spec EK-021: Arrange a video by topic, with a trailer-style opening (only when asked)
 
 - **Written:** 23 Dec 2026
-- **Research last checked:** 23 Dec 2026
+- **Research last checked:** 24 Dec 2026
 - **Code:** EditKaro's repo, built on the `develop` branch
 
 Read [task.md](task.md) first: it says what is wanted. This spec says how.
@@ -54,3 +54,13 @@ One window. Claude usage: the reader names topics in the pass it already makes. 
 after reordering: `qa --listen` hears every new join, and he sees the order first.
 
 ## Changes while building
+
+- **Step 0 (24 Dec 2026):** editors sort a transcript by subject on paper before they cut (a "paper edit"); the list he says yes to is
+  that paper. Naming topics: a small meaning model is only a baseline, so the reader names them.
+- **The topics are read from the whole video at once,** as text without pictures, when the recording is long or he asks after the reading:
+  a part's reader sees only its 15 minutes and can't know what comes back later. A short video's reader names them in its usual pass.
+- **`arrange --approve` keeps the take decisions** and makes the cut by itself. `move` asks to decide the takes again; here every decision
+  goes along, and the words that stay are compared before and after. Not the same: everything is put back.
+- **The reader also gives a playing order** (`story`), not in the plan: with the order of first mention, the film's ending came in the middle.
+- **Phrases that point at their old place** are in a file he can add to (`data/order_words.txt`).
+- `arrange --force` puts a B-roll or finishing plan made for the other order aside; without it, it stops.
