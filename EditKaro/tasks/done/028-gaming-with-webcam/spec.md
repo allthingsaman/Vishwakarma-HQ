@@ -98,10 +98,30 @@ link without encoding it again.
 
 **Phase 1 (25 Dec 2026), what came out different:**
 - **His face can be read** at webcam size (about 110 pixels high) when the webcam is cut out and enlarged twice: found in every picture, and a real
-  grin (0.88 to 1.00) stands apart from talk with teeth showing (up to 0.91 for half a second). A shock is hardly ever seen by the model: never over
-  0.5 in nine minutes.
+  grin (0.88 to 1.00) stands apart from talk with teeth showing (up to 0.91 for half a second). A shock is hardly ever seen by the model: over 0.55 at eight
+  moments in nine minutes, one or two looks each, and only one of them was a real shock (corrected in phase 2).
 - **What the game's characters say is read from the subtitles.** They are hardly in the transcript, so a cutscene looked like silence.
 - **No pause is shortened by itself in a gaming video.** The stretches where nothing is said and nothing happens are a list (Q1 ...) with a row of
   pictures each; code takes them out, Claude looks, and "keep #3" brings one back.
 - **A game without a webcam is only a "maybe":** an animated film looked like a game to the picture model.
 - **The voice is not cleaned by itself** either: it would take the game's sound away with it.
+
+**Phase 2 (25 Dec 2026), what came out different:**
+- **A reaction is only an offer until it was looked at.** Code measures the strong moments, and a picture of each (five looks, from just before it to
+  just after) is answered with "large" or "no". An answer that is missing stops the check.
+- **A start with the head counts too:** after a fail he turns away first and makes a face 1.5 seconds later. Right after a fail screen, a head that
+  jerks opens the reaction; in a calm moment it is nothing.
+- **The game's words stay readable under his large face.** The plan said "never over a line of the game's story". In a story game a line is on the screen
+  nearly all the time, so most real laughs would have stayed small. Now the letters are cut out of the recording and laid sharp on the blurred game;
+  where his face would cover a line, it still stays small. The subtitles are read 4 times a second around each reaction and each closer picture.
+- **In Resolve his large face is on V5, not V2.** It is round with soft edges, so it needs a see-through picture, and Resolve's scripts can't cut a
+  circle. The blurred game behind it is on V2. Both are clips he can move or delete; with both gone the normal picture is back.
+- **The size:** half the height, and 1.25 times closer inside the webcam (its own coloured ring falls away). Chosen by eye among four; a setting
+  (`gaming_face_size`) for his own eye.
+- **The game closer keeps the webcam as it is,** laid back over the closer picture. The game's camera turns while he talks, so a picture of the start,
+  the middle and the end shows whether the thing he means stays in it. The first try lost a burning car after half a second.
+- **The storyboard also shows the reactions that stayed small, and why.** The critic got four new kinds of mistakes for gaming videos.
+- **Found on the way:** in a saved preview of any video, a text pop-up after the first half minute was never seen. Fixed, with a test.
+
+**After the last check (25 Dec 2026):** the check piece showed two faults, and both were corrected: lines of one or two words were not read as lines, and a
+closer picture was only checked against the look every 2 seconds. What the check found otherwise is in [task.md](task.md), "Result".

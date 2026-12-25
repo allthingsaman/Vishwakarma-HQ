@@ -56,7 +56,7 @@ EditKaro's.
 | EK-025 | [Proof on screen: articles, documents and links as moving B-roll](tasks/done/025-proof-cards-and-articles/task.md) | feature | done (25 Dec 2026, both phases; a real video with facts is the next check) |
 | EK-026 | [A sample project to try, and a guide for the Claude app's Code tab](tasks/pending/026-sample-project/task.md) | feature and docs | building: waits for the owner's yes to the voice, the video and the licences (25 Dec 2026) |
 | EK-027 | ["Make it 10 minutes"](tasks/done/027-make-it-n-minutes/task.md) | feature (optional) | done (25 Dec 2026; the check in DaVinci Resolve waits for the owner) |
-| EK-028 | [Gaming videos: the game and your webcam](tasks/pending/028-gaming-with-webcam/task.md) | feature | building: phase 1 done (25 Dec 2026) |
+| EK-028 | [Gaming videos: the game and your webcam](tasks/done/028-gaming-with-webcam/task.md) | feature | done (25 Dec 2026, both phases; the check in DaVinci Resolve waits for the owner) |
 | EK-029 | [Two recordings at once: tutorials and podcasts](tasks/pending/029-tutorial-and-podcast/task.md) | feature | approved (25 Dec 2026) |
 
 EK-001 to EK-007 came from the owner's review of a benchmark re-edit (15 Dec 2026). EK-008 and EK-009 were Claude's
@@ -75,7 +75,7 @@ One fresh window per line, opened in the EditKaro folder, on `develop`. All eigh
 4. EK-025 phase 1 (facts and boxes on the storyboard), then phase 2 (the moving page): done, 25 Dec 2026
 5. EK-026 (the sample and the Code tab guide: he hears and sees the sample before it is added)
 6. EK-027 ("Make it 10 minutes")
-7. EK-028 phases 1 and 2 (gaming: the pieces of his stream are saved, 25 Dec 2026)
+7. EK-028 phases 1 and 2 (gaming): done, 25 Dec 2026
 8. EK-029 phases 1 to 3 (phases 2 and 3 need real recordings from him)
 
 ## Build order (EK-016 to EK-021)
