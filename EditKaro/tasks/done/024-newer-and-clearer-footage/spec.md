@@ -70,3 +70,28 @@ The check is code: seconds, no Claude usage. Only a new video costs a download a
 scene again (the judge sees both, and may keep the old one); YouTube refusing (EK-017's rules hold).
 
 ## Changes while building
+**Step 0 (25 Dec 2026).** The two ways to ask still hold. New since the spec: YouTube's channel feeds fail for hours at a time
+([Google's forum](https://discuss.ai.google.dev/t/youtube-rss-feed-endpoint-returns-404-errors/113379),
+[Feeder](https://feeder.co/help/rss/youtube-feeds/)). TMDB gives a title's date and its videos in one question. A feed asked with `UULF`
+and the channel's id has the long videos only, no Shorts.
+
+1. **"Official" is asked, not believed.** TMDB calls other channels' copies official too. YouTube's public "who made this" answer gives the
+   channel of a new video, and only `data/official_channels.txt` decides. Older clips in the library that were called official because of
+   YouTube's tick and the word "official" in the title no longer count as step 3 (14 of about 200). Ten more studio channels are on the
+   list now, and 19 have their id.
+2. **The very same shot is found by the pictures.** The spec left it to the judge. The library has a fingerprint of every shot, so
+   `library --clearer` compares them: 0.97 alike on average, 3 pictures or more, no title card in between. It says "the same shot",
+   never "the same character". The judge can say it too (`"same_scene": true`). EK-018 took any better pick for an exact scene as the
+   same scene: that was too easy, and is gone.
+3. **A character is searched for an official clip only where the place is covered.** A place that is searched anyway needs no extra search.
+   TMDB's clips and trailers that name the character come first, so often no search is made; a talk with the actor does not count. At
+   most 6 characters and 8 new videos a video, once.
+4. **Adverts are left out, and videos not shown in his country.** Of 12 new official videos of the newest film, 11 were a slogan with
+   writing. The twelfth fitted, but its page said "not available in your country": noted, and never offered again. A title that says
+   nothing needs the character's name, or two words of what the place asks for.
+5. **A video that was searched before this task is left as it is** until "fresh footage" is said, so an old edit does not change by itself.
+6. **His links:** the name comes from the place in the plan (character, actor, film), else from the words he gave with it. The two
+   nameless ones get theirs by hand: `library --who`.
+7. The library's file has a new version (11: the tables `checks` and `climbs`). It makes a copy of itself first, as always.
+8. **An official copy that is surely smaller** (under 720 lines) than the clip he has is not called clearer.
+9. **When a channel's feed is down,** yt-dlp's list of that channel is asked once. It gives dates now too (2 seconds, tried for real).
