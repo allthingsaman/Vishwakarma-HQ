@@ -49,7 +49,8 @@ views chosen, the storyboard, the saved video and the files for DaVinci Resolve.
   voice, and another conversation of the same two people with the same microphone.
 - A sentence that goes is cut out of both at the same moment.
 
-**Phase 2, a tutorial.** The camera is EditKaro's own sample, the screen was recorded for this trial; 1:32 became 53 seconds.
+**Phase 2, a tutorial.** The camera is EditKaro's own sample, the screen was made for this trial (a made-up notes program, its sound a dull copy of
+the camera's, started 4.2 seconds earlier); 1:32 became 53 seconds.
 - The screen while something happens on it, with you small in a free corner; your face for the opening, while you only talk, and for the goodbye. The
   screen comes closer (133 to 160 %) where the typing is.
 - An e-mail address, a key and a phone number on the screen were found and blurred by themselves, and listed on the storyboard.
@@ -58,7 +59,7 @@ views chosen, the storyboard, the saved video and the files for DaVinci Resolve.
 0.02 % fast. The video is 4:51.
 - 22 moments of the saved video were compared with the original film: the second camera is as exactly in time as the first.
 - Who talks: EditKaro asked one question ("Who talks at 2:15?", with a picture of both). After the answer 99 % and 100 % of the moments written down by hand
-  were right. With a microphone for each person there is no question.
+  were right. With a microphone for each person there is no question (tried with made-up sound only).
 
 EditKaro's full tests pass (1,672, 1 skipped, none failed, 512 s), with 69 new ones for this.
 
