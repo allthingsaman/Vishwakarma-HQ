@@ -33,4 +33,7 @@ Give one file: everything is as today. Settings `"auto_views": false` lines them
 ## Not in this task
 Three or more cameras. A live stream. Making a missing camera with AI.
 
+**Since 25 Dec 2026 ("make a task on that along with task 8, and let's do that"):** all three phases are built now, with recordings EditKaro makes itself (one video split in
+two, shifted, one slowed a little; a talk that is free to use). His own two recordings are the check that stays open.
+
 ## Result

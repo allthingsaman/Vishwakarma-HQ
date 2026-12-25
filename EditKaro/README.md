@@ -60,6 +60,8 @@ EditKaro's.
 | EK-027 | ["Make it 10 minutes"](tasks/done/027-make-it-n-minutes/task.md) | feature (optional) | done (25 Dec 2026; the check in DaVinci Resolve waits for the owner) |
 | EK-028 | [Gaming videos: the game and your webcam](tasks/done/028-gaming-with-webcam/task.md) | feature | done (25 Dec 2026, both phases; the check in DaVinci Resolve waits for the owner) |
 | EK-029 | [Two recordings at once: tutorials and podcasts](tasks/pending/029-tutorial-and-podcast/task.md) | feature | approved (25 Dec 2026) |
+| EK-030 | [A live stream becomes a YouTube video](tasks/pending/030-stream-to-youtube-video/task.md) | feature | waiting for yes (25 Dec 2026) |
+| EK-031 | [Four fixes from the owner's review](tasks/pending/031-four-fixes-from-the-review/task.md) | fix | waiting for yes (25 Dec 2026) |
 
 EK-001 to EK-007 came from the owner's review of a benchmark re-edit (15 Dec 2026). EK-008 and EK-009 were Claude's
 ideas, approved by the owner. EK-010 to EK-012 were the owner's ideas of 16 Dec 2026, built in phases, one window
@@ -67,6 +69,14 @@ each. EK-013 was his idea of 17 Dec 2026, before a release. EK-015 is his idea o
 here. EK-016 to EK-021 came from his full edit of a film review (22-23 Dec 2026): his asks, and what
 EditKaro noted for itself during that edit. EK-022 to EK-029 came from a talk with the owner on 25 Dec 2026 about what
 EditKaro should do next.
+
+## Build order (EK-029 to EK-031, then release 2.3.0)
+
+In one run, on `develop`, a commit after every piece. EK-030 and EK-031 come from the owner's review of 25 Dec 2026:
+1. EK-030 phase 1 (the best parts of a stream), phase 2 (how the face gets large), then the trial on his own stream
+2. EK-031 (four small fixes), beside it where the graphics card isn't needed
+3. EK-029 phases 1 to 3 (two recordings at once), with recordings EditKaro makes itself; his own are checked later
+4. The whole test run, the examples for him to look at, then the release on his word
 
 ## Build order (EK-022 to EK-029)
 
