@@ -1,11 +1,11 @@
 # EK-028: Gaming videos: the game and your webcam
 
-- **Status:** waiting for yes
+- **Status:** approved
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** big (two phases, one window each)
 - **Asked:** 25 Dec 2026, in the session that planned EK-022 to EK-029
-- **Approved:**
+- **Approved:** 25 Dec 2026: "yes, I approve all eight tasks as written"
 - **Spec:** [spec.md](spec.md)
 
 ## What you want

@@ -1,11 +1,11 @@
 # EK-022: The background blur only when you say yes, and with the best model
 
-- **Status:** waiting for yes
+- **Status:** approved
 - **Project:** EditKaro
 - **Kind:** default (it replaces the rule "blur a busy room by default" of 1.2.0)
 - **Size:** big (two phases, one window each)
 - **Asked:** 25 Dec 2026, in the session that planned EK-022 to EK-029
-- **Approved:**
+- **Approved:** 25 Dec 2026: "yes, I approve all eight tasks as written"
 - **Spec:** [spec.md](spec.md)
 
 ## What you want

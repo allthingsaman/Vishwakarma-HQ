@@ -1,11 +1,11 @@
 # EK-026: A sample project to try, and a guide for the Claude app's Code tab
 
-- **Status:** waiting for yes
+- **Status:** approved
 - **Project:** EditKaro
 - **Kind:** feature and docs
 - **Size:** one window
 - **Asked:** 25 Dec 2026, in the session that planned EK-022 to EK-029
-- **Approved:**
+- **Approved:** 25 Dec 2026: "yes, I approve all eight tasks as written"
 - **Spec:** [spec.md](spec.md)
 
 ## What you want

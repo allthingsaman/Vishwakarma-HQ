@@ -15,15 +15,17 @@ Tools change from week to week, and this spec may be older than the newest ones.
 3. Better way found? Take it, and write it under "Changes while building" with the source.
 4. Put today's date in "Research last checked".
 
-**Needs from the owner before it starts:** the link to one of his streams. Twitch deletes past broadcasts by itself: guides say after
-7 days for a regular streamer, 14 for an affiliate, 60 for a partner (Twitch's own help page was not read). So the pieces are fetched
-and kept as soon as the link is there, or he makes the stream a "highlight", which stays.
+**The recordings are ready** (25 Dec 2026, local only: `D:\EditKaro\raw\gaming-trial`, with a `README.txt`): from his stream of 20 Dec 2026, a
+**5-minute piece from the exact middle** to build on, and an **8-minute piece only for the last check**. Don't look at the second one
+while building. The sound of the whole stream is there too. (Twitch deletes past broadcasts after days or weeks: that is why they were
+fetched early.)
 
 ## What we know
 ### Research
 - **A stream's recording is one file** with the webcam drawn on the game, so nothing has to be matched in time.
 - `yt-dlp --download-sections` fetches a piece of a video; EditKaro uses it for clips already. For a stream's recording it also lists a
-  sound-only version. Neither was tried on his link yet: first thing at Step 0.
+  sound-only version (`Audio_Only`). Both worked on his link: 2 h 34 min of sound (195 MB) in about a minute, and 13 minutes of picture (1080p60,
+  about 510 MB) in 40 seconds.
 - **How long must the trial be? 5 minutes is enough** to build on: at a normal pace that holds several of each case (a reaction, a quiet
   stretch, a menu), and transcribing, scanning and drawing it takes minutes. It isn't enough to prove it: a piece that was used
   while building always looks good. Hence the second piece at the end.
@@ -40,7 +42,15 @@ and kept as soon as the link is there, or he makes the stream a "highlight", whi
   gameplay, a stream, a break screen), `eagleeye.py` (how much the picture moves; long, take only what is needed).
 
 ### The evidence
-None in EditKaro yet. ClipKaro's tests and docs have what was learned on his streams.
+Measured on his stream, 25 Dec 2026:
+- **His laughs can't be found by sound** here: YAMNet (EditKaro's sound listener, 6 s for the whole stream) found shooting and music, but not one
+  laugh. So reactions must come from the webcam's picture. How much the webcam moves is a cheap first sign: usual 1.7, and 13.5 times that at
+  the one clear moment of the trial piece; the check piece has many (up to 20 times). A movement isn't yet a laugh: the expression decides.
+- **21 minutes are a "Be Right Back" screen** without sound (2:00 to 2:21): cut break screens first (ClipKaro's `kind.py` finds them).
+- The webcam is round, about 330 of 1080 lines, at the right edge: made large it will be soft (step 7).
+- The middle piece is calm: a ride, shooting, a walk, a phone. Good for the cut of boring stretches, thin for the face moments.
+
+ClipKaro's task CK-005 has what was learned on the same stream (two scenes with almost no words).
 
 ## The plan
 **Phase 1: the piece, the webcam, the cut**
