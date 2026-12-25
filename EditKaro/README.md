@@ -6,7 +6,7 @@ creator checks and exports it. Made for creators who talk to the camera, in Hind
 
 - **Code:** [github.com/allthingsaman/EditKaro](https://github.com/allthingsaman/EditKaro) (its README, user guide and
   `CHANGELOG.md`)
-- **State:** complete. What is left is polish and new ideas.
+- **State:** complete (2.2.0). EK-022 to EK-029 are the next features, written on 25 Dec 2026.
 - **Building a task:** a fresh Claude window opened inside the `EditKaro` folder (its skills load only there), on the
   `develop` branch. How EditKaro tests and releases: its own `CLAUDE.md`.
 - **Rules for its tasks:** tests use made-up examples (Ramayan ones), never a real video's lines. Never name the
@@ -16,7 +16,10 @@ creator checks and exports it. Made for creators who talk to the camera, in Hind
 
 ## Ideas waiting to become tasks
 
-None now. The owner's next edits bring the next ideas; later ideas are in EditKaro's `docs/future-enhancements.md`.
+- **EditKaro's own desktop app**, for people who don't want an editor or a terminal. After EK-022 to EK-029 (the owner, 25 Dec
+  2026: the essential features first). Until then: the guide for the Claude app's Code tab (EK-026).
+
+The owner's next edits bring the next ideas; later ones are in EditKaro's `docs/future-enhancements.md`.
 
 ## Tasks
 
@@ -47,12 +50,33 @@ EditKaro's.
 | EK-019 | [What a film review taught: EditKaro's defaults](tasks/done/019-lessons-from-a-film-review/task.md) | default | done (24 Dec 2026, both phases) |
 | EK-020 | [Fixes from a film review edit](tasks/done/020-fixes-from-a-film-review/task.md) | bug fix | done (24 Dec 2026, both phases) |
 | EK-021 | [Story order: arrange a video by topic, with a trailer-style opening](tasks/done/021-order-by-topic/task.md) | feature (optional) | done (24 Dec 2026) |
+| EK-022 | [The background blur only when you say yes, and with the best model](tasks/pending/022-blur-only-when-asked/task.md) | default | waiting for yes |
+| EK-023 | [The B-roll library sorted by type, franchise, title and character](tasks/pending/023-library-by-franchise/task.md) | feature | waiting for yes |
+| EK-024 | [Newer footage, and a clearer copy as soon as there is one](tasks/pending/024-newer-and-clearer-footage/task.md) | feature | waiting for yes |
+| EK-025 | [Proof on screen: articles, documents and links as moving B-roll](tasks/pending/025-proof-cards-and-articles/task.md) | feature | waiting for yes |
+| EK-026 | [A sample project to try, and a guide for the Claude app's Code tab](tasks/pending/026-sample-project/task.md) | feature and docs | waiting for yes |
+| EK-027 | ["Make it 10 minutes"](tasks/pending/027-make-it-n-minutes/task.md) | feature (optional) | waiting for yes |
+| EK-028 | [Gaming videos: the game and your webcam](tasks/pending/028-gaming-with-webcam/task.md) | feature | waiting for yes |
+| EK-029 | [Two recordings at once: tutorials and podcasts](tasks/pending/029-tutorial-and-podcast/task.md) | feature | waiting for yes |
 
 EK-001 to EK-007 came from the owner's review of a benchmark re-edit (15 Dec 2026). EK-008 and EK-009 were Claude's
 ideas, approved by the owner. EK-010 to EK-012 were the owner's ideas of 16 Dec 2026, built in phases, one window
 each. EK-013 was his idea of 17 Dec 2026, before a release. EK-015 is his idea of 23 Dec 2026, the first task written
 here. EK-016 to EK-021 came from his full edit of a film review (22-23 Dec 2026): his asks, and what
-EditKaro noted for itself during that edit.
+EditKaro noted for itself during that edit. EK-022 to EK-029 came from a talk with the owner on 25 Dec 2026 about what
+EditKaro should do next.
+
+## Build order (EK-022 to EK-029)
+
+One fresh window per line, opened in the EditKaro folder, on `develop`, each after the owner's yes to that task:
+1. EK-022 phase 1 (the blur only when asked), then phase 2 (the best model; needs the graphics card)
+2. EK-023 (the library's tree)
+3. EK-024 (newer and clearer footage: it goes by the tree)
+4. EK-025 phase 1 (facts and boxes on the storyboard), then phase 2 (the moving page)
+5. EK-026 (the sample and the Code tab guide: he hears and sees the sample before it is added)
+6. EK-027 ("Make it 10 minutes")
+7. EK-028 phases 1 and 2 (gaming: needs the link to one of his streams; fetch the pieces early, streams are deleted after days)
+8. EK-029 phases 1 to 3 (phases 2 and 3 need real recordings from him)
 
 ## Build order (EK-016 to EK-021)
 

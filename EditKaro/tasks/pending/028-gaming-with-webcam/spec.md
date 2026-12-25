@@ -1,0 +1,81 @@
+# Spec EK-028: Gaming videos: the game and your webcam
+
+- **Written:** 25 Dec 2026
+- **Research last checked:** 25 Dec 2026
+- **Code:** EditKaro's repo, built on the `develop` branch
+
+Read [task.md](task.md) first: it says what is wanted. This spec says how.
+It is a plan, not a contract: if you find a better way while building, take it and write it under "Changes while
+building", with why. A change to *what* the task does (not *how*) needs the owner's yes first.
+
+## Step 0: research again (always, before any code)
+Tools change from week to week, and this spec may be older than the newest ones.
+1. Search online for anything newer, better or simpler than what this spec picked since "Research last checked".
+2. Check that the facts below still hold: versions, limits, licences, and the code as it is today.
+3. Better way found? Take it, and write it under "Changes while building" with the source.
+4. Put today's date in "Research last checked".
+
+**Needs from the owner before it starts:** the link to one of his streams. Twitch deletes past broadcasts by itself: guides say after
+7 days for a regular streamer, 14 for an affiliate, 60 for a partner (Twitch's own help page was not read). So the pieces are fetched
+and kept as soon as the link is there, or he makes the stream a "highlight", which stays.
+
+## What we know
+### Research
+- **A stream's recording is one file** with the webcam drawn on the game, so nothing has to be matched in time.
+- `yt-dlp --download-sections` fetches a piece of a video; EditKaro uses it for clips already. For a stream's recording it also lists a
+  sound-only version. Neither was tried on his link yet: first thing at Step 0.
+- **How long must the trial be? 5 minutes is enough** to build on: at a normal pace that holds several of each case (a reaction, a quiet
+  stretch, a menu), and transcribing, scanning and drawing it takes minutes. It isn't enough to prove it: a piece that was used
+  while building always looks good. Hence the second piece at the end.
+- **Which 5 minutes:** he said from anywhere. A blind pick can be five minutes of menus, so: fetch only the sound of the stream (small),
+  find where he laughs, shouts and talks the most, and take a piece with both a loud and a quiet part.
+
+### The code today
+- `ingest.download()` (88) fetches the whole link, up to 1080p. No start or end.
+- The playbook's "gaming" section has the rules (loading, travel and menus out; silence after a fail kept; the game's sound through
+  scares; zoom on the webcam for big reactions only; "Attempt 3").
+- `export.py` and `polish.py` already place a picture in a box on its own track in Resolve.
+- **ClipKaro** (his own project; code is copied with a note at the top, never imported): `facecam.py` (finds a square or round webcam),
+  `reactions.py` (laugh and shock on the face), `gameover.py` (WASTED, FAILED and such, read from the screen), `kind.py` (is it
+  gameplay, a stream, a break screen), `eagleeye.py` (how much the picture moves; long, take only what is needed).
+
+### The evidence
+None in EditKaro yet. ClipKaro's tests and docs have what was learned on his streams.
+
+## The plan
+**Phase 1: the piece, the webcam, the cut**
+1. `ingest --from --to` for links (and files): only that piece is fetched; times shown to him are the stream's own ("1:03:20 in your
+   2:31:00 stream").
+2. `gamecam.py` (from ClipKaro): gameplay or not, where the webcam is, its shape. project.json `"genre": "gaming"`, `"webcam": {box}`; said in
+   one line, and he can correct it.
+3. What looks at his face (`gestures`, the middle of the picture, the critic's pictures) looks inside the webcam box only. The background blur
+   stays off.
+4. The cut: his fumbles as always, but silence is judged with the game: kept when the game is loud, moves a lot, shows a fail, or he
+   reacts; cut when the picture stands still (loading), a menu is open, or nothing happens for long. Travel that he talks over stays.
+5. The game's sound and his voice are one track in such a file: a cut must not chop an explosion or music in the middle (a short fade).
+
+**Phase 2: the views and the finish**
+6. Three views: the game with the webcam where it is (the normal one); **his face large** for 1 to 3 s on a strong laugh or shock; the game zoomed
+   (120-150 %) on what he talks about. At most about two face moments a minute, never over a line of the game's story.
+7. The large face comes from a small webcam picture, so it is soft: at most about half the height, on a blurred copy of the game. The
+   exact size is chosen by eye with him.
+8. In Resolve: the full picture on V1, the large face as a cropped copy on V2, so he can move or delete it.
+9. The storyboard shows the view of each beat. B-roll only when he asks or names another game or film.
+10. Few, quiet sounds; the "Attempt 3" counter when he tries something again (from the fail screens).
+
+## Tests
+- `tests/test_gamecam.py`: made-up pictures with a square and a round webcam, a game character's face that isn't one, no webcam at all.
+- `tests/test_gaming_cut.py`: still picture and silence out; loud game and silence in; a fail screen's pause in; a fade at each cut.
+- A talking-head project gives the same timeline as before.
+- The two pieces of his stream: he looks at both.
+
+## Docs to update
+`README.md`, `docs/usage.md`, `docs/user-guide.md`, `BE-SMART-USER.md` (record game and voice on separate sound tracks), the playbook
+(gaming), the edit-video, full-edit and polish skills, `docs/architecture.md`, `CHANGELOG.md`, `CLAUDE.md`.
+
+## Cost and risk
+Small downloads and a small share of Claude usage, thanks to the short pieces. Risks: the stream is deleted before
+the window for this task opens (see the top); music in the stream may bring a copyright claim (EditKaro warns); game faces
+taken for his (the webcam box solves most of it).
+
+## Changes while building
