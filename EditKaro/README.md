@@ -6,7 +6,7 @@ creator checks and exports it. Made for creators who talk to the camera, in Hind
 
 - **Code:** [github.com/allthingsaman/EditKaro](https://github.com/allthingsaman/EditKaro) (its README, user guide and
   `CHANGELOG.md`)
-- **State:** complete (2.2.0). EK-022 to EK-029 are the next features, written on 25 Dec 2026.
+- **State:** complete (2.2.0). EK-022 is built on `develop`; EK-023 to EK-029 are the next features, written on 25 Dec 2026.
 - **Building a task:** a fresh Claude window opened inside the `EditKaro` folder (its skills load only there), on the
   `develop` branch. How EditKaro tests and releases: its own `CLAUDE.md`.
 - **Rules for its tasks:** tests use made-up examples (Ramayan ones), never a real video's lines. Never name the
@@ -50,7 +50,7 @@ EditKaro's.
 | EK-019 | [What a film review taught: EditKaro's defaults](tasks/done/019-lessons-from-a-film-review/task.md) | default | done (24 Dec 2026, both phases) |
 | EK-020 | [Fixes from a film review edit](tasks/done/020-fixes-from-a-film-review/task.md) | bug fix | done (24 Dec 2026, both phases) |
 | EK-021 | [Story order: arrange a video by topic, with a trailer-style opening](tasks/done/021-order-by-topic/task.md) | feature (optional) | done (24 Dec 2026) |
-| EK-022 | [The background blur only when you say yes, and with the best model](tasks/pending/022-blur-only-when-asked/task.md) | default | building: phase 1 done (25 Dec 2026) |
+| EK-022 | [The background blur only when you say yes, and with the best model](tasks/done/022-blur-only-when-asked/task.md) | default | done (25 Dec 2026, both phases; two checks in DaVinci Resolve wait for the owner) |
 | EK-023 | [The B-roll library sorted by type, franchise, title and character](tasks/pending/023-library-by-franchise/task.md) | feature | approved (25 Dec 2026) |
 | EK-024 | [Newer footage, and a clearer copy as soon as there is one](tasks/pending/024-newer-and-clearer-footage/task.md) | feature | approved (25 Dec 2026) |
 | EK-025 | [Proof on screen: articles, documents and links as moving B-roll](tasks/pending/025-proof-cards-and-articles/task.md) | feature | approved (25 Dec 2026) |
@@ -69,7 +69,7 @@ EditKaro should do next.
 ## Build order (EK-022 to EK-029)
 
 One fresh window per line, opened in the EditKaro folder, on `develop`. All eight are approved; EK-029 comes later (the owner, 25 Dec 2026):
-1. EK-022 phase 1 (the blur only when asked), then phase 2 (the best model; needs the graphics card)
+1. EK-022 phase 1 (the blur only when asked), then phase 2 (the best model): done, 25 Dec 2026
 2. EK-023 (the library's tree)
 3. EK-024 (newer and clearer footage: it goes by the tree)
 4. EK-025 phase 1 (facts and boxes on the storyboard), then phase 2 (the moving page)

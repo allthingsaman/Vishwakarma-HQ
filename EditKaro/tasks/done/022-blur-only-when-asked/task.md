@@ -1,6 +1,6 @@
 # EK-022: The background blur only when you say yes, and with the best model
 
-- **Status:** building: phase 1 done (25 Dec 2026), phase 2 open
+- **Status:** done (25 Dec 2026, both phases; the checks in DaVinci Resolve wait for the owner)
 - **Project:** EditKaro
 - **Kind:** default (it replaces the rule "blur a busy room by default" of 1.2.0)
 - **Size:** big (two phases, one window each)
@@ -50,5 +50,22 @@ Blurring B-roll. A new background instead of a blur.
 - For a 16-minute video: about 87 minutes instead of about 114, worked out, not timed.
 - Fixed on the way: the blurred picture could play one frame ahead of the voice.
 - EditKaro's full tests pass (1,313, 21 of them new).
-- Still open: phase 2 (the better model). The AFTER pictures show why it is needed: small cuts in dark hair and in a raised arm.
+- The AFTER pictures still showed small cuts in dark hair and in a raised arm: phase 2.
 - To check: [ ] the question on the next full edit; [ ] the blurred copy in Resolve; [ ] the way by hand in the free Resolve.
+
+**Phase 2, the best model (25 Dec 2026, EditKaro commits 75fc22f, c029ed7 and bcddd3f, on `develop`):**
+- **Hair, hands, arms and ears stay whole.** The better model (MatAnyone-E) is switched on on the owner's computer. For everybody else it is off,
+  not in the repo and not downloaded: its licence is non-commercial.
+- **The small cuts came from the step after the model,** the one that compares with the learned wall. It now decides only where the model is
+  unsure. That mends most of the cuts with today's model too, for everybody.
+- **A hand that comes in from the side** was missed by the better model for a sixth of a second. EditKaro now sees it and gives it back.
+- **Checked on a copy of a real edit, 2 min 57 s, two recordings, 48 parts:** 9 min 1 s said, 9 min 17 s taken; the pictures
+  compared with the recording, no drift; 18 moments looked at by eye.
+- **For a 16-minute video: about 54 minutes** (phase 1: 87; before: 114), worked out from that run.
+- **He leaves and comes back** (a made-up clip): the empty room is not kept, and he is whole again after a tenth of a second.
+- **The graphics card:** the model, the reading, the packing and now laying the room over the picture. The outline and the blur stay on the
+  processor: on the card the whole run took longer (0.071 s a picture against 0.055).
+- EditKaro's full tests pass (1,337, 1 skipped; 24 of them new).
+- Not done, because it needs DaVinci Resolve open: adding the blur after an edit by hand (`ReplaceClip`). The steps for the owner are in
+  EditKaro's `docs/test.md`. Until then: decide before you edit by hand.
+- To check: [ ] `3-` and `4-BEFORE / AFTER / EDGE.jpg` against `1-` and `2-`; [ ] the blur while DaVinci Resolve is open.

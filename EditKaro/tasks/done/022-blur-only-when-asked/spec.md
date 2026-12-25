@@ -120,3 +120,25 @@ Heavy jobs: the trials (one at a time, on the card). Downloads of several GB: as
 - **For phase 2:** `outline()` in `bgblur.py` is the one place where another model goes in. But the small cuts in his hair and arm come from the
   step after the model, which cuts away whatever matches the learned wall (seen by switching that step off at two moments). A better model alone does
   not mend them.
+
+**Phase 2 (25 Dec 2026)**
+- **The trial (step 6)** ran on pieces of 5 to 45 seconds, four models and versions. MatAnyone-E won; SAM2Matting was as good and 2.5 times slower. As
+  three ONNX files (109 MB, 1280 x 720) it needs no PyTorch and 1.4 GB of the card. At 1920 x 1080 it took twice as long and looked the same.
+- **The better model starts from one good moment of each recording,** not from the first picture of every stretch: it keeps its first
+  picture in memory to the end, so a bad first one spoils everything after it.
+- **The small cuts were the wall step, for both models.** The new rule: where the model is sure of him (0.9 and more), the wall never cuts. Today's model
+  loses 28 to 99 % fewer pixels of him at the six pieces measured, the better one 90 to 100 %.
+- **Step 8, both ways measured.** The outline and the blur are faster alone on the card (15 ms against 22), but not in the whole run (71 to 74 ms a
+  picture against 55), because the model needs the card at the same time. They were written again for the processor instead (62 to 22 ms).
+  Laying the room over the picture did move to the card (29 to 17 ms).
+- **Step 9 found a real fault:** the better model did not see a hand that came in from the side. A small check at every picture (skin colour, outside the
+  outline, not the learned wall) now asks today's model, and gives the hand back. A dark sleeve alone in the picture is not given back.
+- **When the comparison runs:** at the start of every recording, from the real run's own models, about 20 seconds. It writes a close-up only where they
+  differ in something that matters, and never stops the run.
+- **Left out: his black watch in front of a black backpack.** The idea gave 12 patches of him and 162 of the room in 480 pictures.
+- **Vertical video:** the model takes 16:9 only. A vertical recording is done by today's model, and one line says so.
+- **Found by trying a vertical recording:** the blur worked on it nearly twice as big as it is, and learning the wall took 10 GB of memory. Since
+  1.1.5, so for today's model too. It is worked on at its own size now: 9 seconds in 1 min 45 s.
+- **Every way the better model can fail was tried in a real run:** no room on the card, the card stopping in the middle, files missing, a
+  vertical recording. Today's model did it each time, and the next run made only those parts again.
+- **Step 10 was not tried** (it needs DaVinci Resolve open). The steps wait in EditKaro's `docs/test.md`.
