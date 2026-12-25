@@ -1,7 +1,7 @@
 # Spec EK-023: The B-roll library sorted by type, franchise, title and character
 
 - **Written:** 25 Dec 2026
-- **Research last checked:** 25 Dec 2026
+- **Research last checked:** 25 Dec 2026 (again while building)
 - **Code:** EditKaro's repo, built on the `develop` branch
 
 Read [task.md](task.md) first: it says what is wanted. This spec says how.
@@ -73,3 +73,21 @@ Hardly any Claude usage: code sorts; Claude looks only at what is unsure. Risk: 
 why it always goes wider, and why his correction wins.
 
 ## Changes while building
+**25 Dec 2026**
+- **Step 0:** nothing newer found. TMDB's terms are the same (credit, non-commercial, 6 months at most). Wikidata answers "too many" after
+  about ten quick questions, so it is asked once a second. The game databases with a free key need an account, so Wikidata stays.
+- **The film kept with a clip is not used as proof** (step 3 said it would be). It is the film of the video the clip was searched for, not of the
+  clip: nearly every one named the same film. The place it was searched for has the same fault. What counts: the clip's own title, TMDB's own
+  number on its pictures, and somebody of the film beside a title that is also a plain word.
+- **The type sits on the title, not on the franchise:** one franchise can have films, an anime and a game.
+- **A label keeps who said it** (the sorting, a plan, the owner) and why, so his word always wins and the sorting can be taken off again.
+  That needed two new columns in two tables (library version 10). The library is copied once, by itself, before they are added.
+- **More titles are known than the plans name:** also the films the researchers named, and names with a year in a clip's title, when TMDB
+  knows them and at least 100 people rated them.
+- **Versions got their own rows.** The library had one character per name, not one per title, so two actors' versions were mixed. Now: one version
+  for each actor, or for each title when nobody knows the actor.
+- **A name that is only a franchise's** ("Ramayan" without a year) brings a clip nearer, but never pushes it away: it may be a crossover.
+- **Nothing good in the nearer branches: exactly the old order.** The wider clips fill up what is left of the three.
+- **`data/franchises.txt`:** short names and shared film worlds, one line each, for him to add to.
+- **Added:** `--tree --undo`, `--tree --again`, and `--put ... none` and `auto`.
+- **The names (step 7)** were the slow part, as the spec said. The same answers as before, checked on 175,000 pairs.

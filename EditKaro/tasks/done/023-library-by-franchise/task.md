@@ -1,6 +1,6 @@
 # EK-023: The B-roll library sorted by type, franchise, title and character
 
-- **Status:** approved
+- **Status:** done (25 Dec 2026; the real library is sorted after the merge, and the next edit is the real test)
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** one window
@@ -46,3 +46,18 @@ Settings `"library_tree": false` searches everything at once, as before. The sor
 Moving files into folders: one trailer belongs to many characters, so labels do this better. Looking for newer footage (EK-024).
 
 ## Result
+**25 Dec 2026 (EditKaro commits f627449, b697dcc and 5857404, for 2.3.0):**
+- `python run.py library --tree` sorts the library and shows it: type, franchise, title, who is in it, what is not sorted yet, and the thin
+  branches. `--dry` writes nothing. `--undo` takes it off again. `--put` puts a clip or a title right by hand, for good.
+- **On a copy of the real library:** 1,117 of 2,208 sources sorted, in about 2 minutes. The same number of sources, moments, uses, searches
+  and files as before. A second run changes nothing, and after `--undo` every table was as before.
+- **A place's own title comes first,** then its franchise, then everything. A crossover is in both its franchises.
+- **A film never gets the game's clip,** or the same character played by somebody else. A place that names no title may use all versions.
+- **142 places of a real plan:** the same 50 covered, none lost. The clip used in the end was among the 3 offered 45 times of 110 (44
+  before), the very seconds 27 times (25 before). So: slightly better matches, as expected.
+- **Time for those places:** 12 seconds instead of 20. In a library made 10 times bigger for the test (words alone): 17 instead of 47.
+- About 300 labels were looked at by eye. Two were wrong, and the rules behind both were mended.
+- EditKaro's full tests pass (1,375, 40 of them new).
+- **Not perfect:** half of the library stays "not sorted yet", because a clip's title often names no film. A label says which film a clip is
+  about: an interview or a fan dub is under the film too. Anime and games were tested with made-up clips only: the library has none yet.
+- To check: [ ] the tree of the real library; [ ] the next edit with B-roll.
