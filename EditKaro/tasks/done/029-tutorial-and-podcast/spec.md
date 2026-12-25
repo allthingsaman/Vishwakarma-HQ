@@ -1,7 +1,7 @@
 # Spec EK-029: Two recordings at once: tutorials and podcasts
 
 - **Written:** 25 Dec 2026
-- **Research last checked:** 25 Dec 2026
+- **Research last checked:** 26 Dec 2026
 - **Code:** EditKaro's repo, built on the `develop` branch
 
 Read [task.md](task.md) first: it says what is wanted. This spec says how.
@@ -77,3 +77,33 @@ only the timing, and he can already use it in Resolve. Risk: choosing the view b
 change, and phases 2 and 3 wait for real recordings.
 
 ## Changes while building
+**Step 0 (25 and 26 Dec 2026):** the tools for lining up two recordings find one shift for a whole file; two clocks run apart, so EditKaro measures it
+itself. No model that finds the speaker fits (see phase 3).
+
+**Phase 1 (25 Dec 2026)**
+- **A command of its own, `pair`,** not a part of `ingest`: two files there already mean "one after the other", and mixing the two up would
+  spoil an edit.
+- **28 pieces, not three places.** The shift comes from pieces spread over the whole length that must agree on one line (shift and speed);
+  the start, the middle and the end are then checked sample by sample. Three places alone could agree by chance when a sentence is said twice.
+- **The camera decides the cut, also when the screen has the better sound.** The plan said "the main file (the best microphone)". The sound can come from
+  the second recording by itself (6 dB clearer), so the cut and the reader still look at his face.
+- **One file each.** A recording in several parts can't be paired yet; it says so.
+
+**Phase 2 (25 Dec 2026)**
+- **Private things are blurred by themselves,** and the storyboard lists them ("leave E2 visible"). The plan was to ask before the blur; but a
+  question nobody answers would leave a key readable.
+- **The closer or blurred stretches are small files,** the same ones in the saved video, on the storyboard and in Resolve. A blur made in
+  Resolve would need the paid version or work by hand, and the text would still be in the clip under it.
+- **Files of its own** (`twoviews.py`, `screenlook.py`, `sidebyside.py`), not the gaming video's: there one picture has a webcam in it, here
+  two pictures have to be placed.
+- The corner may change only in a long stretch and only where a new page opens.
+
+**Phase 3 (26 Dec 2026)**
+- **A small voice model, not a model that finds the speaker.** The small ones for that have free code, but they were taught on film scenes whose terms
+  are not clear for videos that earn money, and none says anything about Hindi. The first try had no model at all: the mouth that moves with the sound.
+  On a real talk, two people half turned away, that was right only 72 % and 52 % of the time. Now a small model (26 MB, CC BY 4.0) tells the two
+  voices apart, and who moves with each voice says whose it is: 99 % and 100 %, after one answer (next point).
+- **One question when it isn't clear whose voice is whose** ("Who talks at 2:15?", with a picture of both). Until the answer both stay side by side.
+- **Where only one camera was running, that one is seen.** The trial showed the same person twice in the seconds before the second camera started.
+- **ClipKaro's `reactions`** is not needed: EditKaro's own expression model gives the laugh and the surprise.
+- **"Beat 4: show the guest"** works as planned (`views --beat 4 guest`).
