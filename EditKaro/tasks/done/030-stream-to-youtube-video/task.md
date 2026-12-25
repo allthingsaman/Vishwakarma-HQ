@@ -1,6 +1,6 @@
 # EK-030: A live stream becomes a YouTube video
 
-- **Status:** building
+- **Status:** done (26 Dec 2026)
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** big (two phases and a trial on his own stream)
@@ -56,3 +56,23 @@ Short vertical clips from a stream (ClipKaro makes them). Reading the live chat:
 by themselves: only when you ask.
 
 ## Result
+Built on 25 and 26 December 2026, on `develop`.
+
+1. **One message gives the list, a yes gives the edit.** Tried from start to end on his stream of 20 Dec (2 h 34 min): 104 scenes found, 15 on the list, one
+   story with an ending, and a second story offered. Claude said yes to the list for him, because he was away.
+2. **The draft: 10 min 34 s.** The critic gave 9.7 of 10 and named three things that had to change. All three were changed; a fresh critic did not look
+   again.
+3. **Checked against a professional** on a public stream of 2 h 26 min whose edited video exists: the same story, the same ending. The professional used 79 % of what
+   EditKaro chose. By chance it would have been 24 %. Loud places alone are right 70 % of the time where guessing is 50 %.
+4. **His face gets large in three ways** (glide, jump, creep), each with its reason on the storyboard. In the draft: 4 glides, 1 jump, 1 creep.
+
+**How long it takes** (2.5 hours of stream, his laptop): 1 h 44 min to write down the words, about 10 minutes until the list, 8 minutes for the closer look, and the edit
+after that.
+
+**Not perfect**
+- Writing down the words takes most of the time. The faster way lost whole sentences.
+- Where the speech is unclear, or a character of the game talks, words in the captions are wrong.
+- Which moment is funny is a guess from words and pictures. The list is there for that.
+
+**To check:** [ ] the draft and its list in `D:/EditKaro/review-26-dec/1-stream-to-video/`; [ ] the three movements there; [ ] the opening of the draft; [ ] nothing was opened in
+DaVinci Resolve in this trial.

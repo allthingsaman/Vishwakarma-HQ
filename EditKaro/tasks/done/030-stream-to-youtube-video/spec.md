@@ -136,3 +136,14 @@ box, and `learn` keeps what he changes).
 - The moved picture may go on over a cut, and a cut right after it brings the normal picture back: the pieces of such a video are only about 4 seconds long.
 - The moved clip is worked on in the recording's own colours (YUV): no shade changes where it starts and ends.
 - The black and white look needs a line the reader marked as dry (its mark "sarcasm", which exists already): no new mark.
+
+**The trial on his own stream (26 Dec 2026): what it changed**
+- The list promised 10:21 and the first cut was 11:27: the opening was not counted and scenes play longer than guessed. Lengths on the list are
+  now 16 % longer than the plain sum, the opening included.
+- The dull middles he says yes to were stopped by the guard that protects his words ("said only once"). A yes on the list now counts.
+- In a gaming video a removal takes only its own range. Before, the silence beside it went too, and a man on fire was gone from the picture.
+- A middle never cuts a line in two (two places, found by the critic).
+- A movement towards his face never pushes the thing itself out of the picture (one creep did, found by the critic).
+- Where the story jumps over minutes, a place card is asked for ("Thodi der baad: hospital").
+- The waiting time is said before the download. The video has its own title. The list calls him "you".
+- **Not taken:** hearing several pieces of speech at once. 144 s instead of 340 s for 10 minutes, but 348 words instead of 440: whole sentences were lost.
