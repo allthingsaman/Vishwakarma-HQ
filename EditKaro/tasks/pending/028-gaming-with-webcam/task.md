@@ -1,6 +1,6 @@
 # EK-028: Gaming videos: the game and your webcam
 
-- **Status:** approved
+- **Status:** building: phase 1 done (the piece, the webcam, the cut)
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** big (two phases, one window each)

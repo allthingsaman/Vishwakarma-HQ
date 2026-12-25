@@ -92,3 +92,16 @@ the window for this task opens (see the top); music in the stream may bring a co
 taken for his (the webcam box solves most of it).
 
 ## Changes while building
+
+**Step 0 (25 Dec 2026):** nothing newer changes the plan. The expression model EditKaro has is still the current small one; yt-dlp fetches one piece of a
+link without encoding it again.
+
+**Phase 1 (25 Dec 2026), what came out different:**
+- **His face can be read** at webcam size (about 110 pixels high) when the webcam is cut out and enlarged twice: found in every picture, and a real
+  grin (0.88 to 1.00) stands apart from talk with teeth showing (up to 0.91 for half a second). A shock is hardly ever seen by the model: never over
+  0.5 in nine minutes.
+- **What the game's characters say is read from the subtitles.** They are hardly in the transcript, so a cutscene looked like silence.
+- **No pause is shortened by itself in a gaming video.** The stretches where nothing is said and nothing happens are a list (Q1 ...) with a row of
+  pictures each; code takes them out, Claude looks, and "keep #3" brings one back.
+- **A game without a webcam is only a "maybe":** an animated film looked like a game to the picture model.
+- **The voice is not cleaned by itself** either: it would take the game's sound away with it.
