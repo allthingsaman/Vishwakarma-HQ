@@ -75,7 +75,7 @@ One fresh window per line, opened in the EditKaro folder, on `develop`. All eigh
 4. EK-025 phase 1 (facts and boxes on the storyboard), then phase 2 (the moving page)
 5. EK-026 (the sample and the Code tab guide: he hears and sees the sample before it is added)
 6. EK-027 ("Make it 10 minutes")
-7. EK-028 phases 1 and 2 (gaming: the two pieces of his stream are saved, 25 Dec 2026)
+7. EK-028 phases 1 and 2 (gaming: the pieces of his stream are saved, 25 Dec 2026)
 8. EK-029 phases 1 to 3 (phases 2 and 3 need real recordings from him)
 
 ## Build order (EK-016 to EK-021)

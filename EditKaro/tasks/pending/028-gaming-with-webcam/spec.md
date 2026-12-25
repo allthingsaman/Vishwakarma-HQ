@@ -16,8 +16,8 @@ Tools change from week to week, and this spec may be older than the newest ones.
 4. Put today's date in "Research last checked".
 
 **The recordings are ready** (25 Dec 2026, local only: `D:\EditKaro\raw\gaming-trial`, with a `README.txt`): from his stream of 20 Dec 2026, a
-**5-minute piece from the exact middle** to build on, and an **8-minute piece only for the last check**. Don't look at the second one
-while building. The sound of the whole stream is there too. (Twitch deletes past broadcasts after days or weeks: that is why they were
+**5-minute piece from the exact middle** for the trial, a 4-minute piece with reactions of his to build the large face on, and an
+**8-minute piece only for the last check**: don't use that one while building. The sound of the whole stream is there too. (Twitch deletes past broadcasts after days or weeks: that is why they were
 fetched early.)
 
 ## What we know
@@ -44,11 +44,14 @@ fetched early.)
 ### The evidence
 Measured on his stream, 25 Dec 2026:
 - **His laughs can't be found by sound** here: YAMNet (EditKaro's sound listener, 6 s for the whole stream) found shooting and music, but not one
-  laugh. So reactions must come from the webcam's picture. How much the webcam moves is a cheap first sign: usual 1.7, and 13.5 times that at
-  the one clear moment of the trial piece; the check piece has many (up to 20 times). A movement isn't yet a laugh: the expression decides.
+  laugh. So reactions must come from the webcam's picture. Movement in the
+  webcam's box alone is not enough: the strongest one of the trial piece (13.5 times the usual) was no reaction, his face stayed calm; the
+  strongest of the check piece (18 to 20 times) was a real one, a big grin and both fists up. So measure inside the circle and let the
+  expression decide.
 - **21 minutes are a "Be Right Back" screen** without sound (2:00 to 2:21): cut break screens first (ClipKaro's `kind.py` finds them).
 - The webcam is round, about 330 of 1080 lines, at the right edge: made large it will be soft (step 7).
-- The middle piece is calm: a ride, shooting, a walk, a phone. Good for the cut of boring stretches, thin for the face moments.
+- The middle piece is calm: a ride, shooting, a walk, a phone. Good for cutting boring stretches; it has no face moment (looked at every
+  12 seconds). The 4-minute piece has a shocked face and a jerk backwards.
 
 ClipKaro's task CK-005 has what was learned on the same stream (two scenes with almost no words).
 
