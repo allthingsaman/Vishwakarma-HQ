@@ -54,7 +54,7 @@ EditKaro's.
 | EK-023 | [The B-roll library sorted by type, franchise, title and character](tasks/done/023-library-by-franchise/task.md) | feature | done (25 Dec 2026; the next edit with B-roll is the real test) |
 | EK-024 | [Newer footage, and a clearer copy as soon as there is one](tasks/pending/024-newer-and-clearer-footage/task.md) | feature | approved (25 Dec 2026) |
 | EK-025 | [Proof on screen: articles, documents and links as moving B-roll](tasks/done/025-proof-cards-and-articles/task.md) | feature | done (25 Dec 2026, both phases; a real video with facts is the next check) |
-| EK-026 | [A sample project to try, and a guide for the Claude app's Code tab](tasks/pending/026-sample-project/task.md) | feature and docs | approved (25 Dec 2026) |
+| EK-026 | [A sample project to try, and a guide for the Claude app's Code tab](tasks/pending/026-sample-project/task.md) | feature and docs | building: waits for the owner's yes to the voice, the video and the licences (25 Dec 2026) |
 | EK-027 | ["Make it 10 minutes"](tasks/done/027-make-it-n-minutes/task.md) | feature (optional) | done (25 Dec 2026; the check in DaVinci Resolve waits for the owner) |
 | EK-028 | [Gaming videos: the game and your webcam](tasks/pending/028-gaming-with-webcam/task.md) | feature | building: phase 1 done (25 Dec 2026) |
 | EK-029 | [Two recordings at once: tutorials and podcasts](tasks/pending/029-tutorial-and-podcast/task.md) | feature | approved (25 Dec 2026) |

@@ -64,3 +64,25 @@ easily, to prove much about real recordings (so it is a first look, not our only
 EditKaro's name, which is why he hears it first.
 
 ## Changes while building
+
+### Step 0 (25 Dec 2026)
+- **Kokoro-82M is still the choice.** `kokoro-onnx` 0.6.1 (19 Aug 2026) is the newest and runs on Python 3.10 to 3.13. Its makers say the model
+  learned only from sound that is free to use, and give their four Hindi voices the grade C. Its text is written in Devanagari: Hinglish in
+  Latin letters is read as English.
+- **The Claude app's Code tab** was read again on its own help pages: a paid plan is needed, and Git no longer is for work on the own computer.
+- **NASA** says its pictures are generally not under copyright in the USA, asks to be named, and forbids using them as if it supported
+  something. The Taj Mahal picture's own page says CC0.
+
+### Built differently
+- **The guide's picture is a drawing,** and says so, not screenshots: a screenshot of the app would show somebody's own chats, and gets old quickly.
+- **The words come with the sample too** (`words.json`, 12 KB). Without an NVIDIA card a processor needed 3 min 15 s alone and 17 minutes
+  on a busy laptop, and heard less exactly (5 of the 6 mistakes found). With the words beside it everybody sees the edit in minutes; it says so,
+  and that their own videos do take longer. `--listen` has the processor do it after all. The Windows check is quick because of it too.
+- **`--check` compares the sound, not the words:** in the seconds of a mistake nothing may be heard any more, in the seconds of a good line
+  nothing may be missing. So it doesn't matter how the speech model spells. Before there is a cut, it says which mistakes were found.
+- **`--pictures` writes the plan by itself** from the known answers. The normal B-roll steps lay the pictures; no search and no judge.
+- **The mascot is drawn 15 times a second** in a video of 30, as cartoons often are: half the size.
+- **"clap board", not "clapper board":** the voice says that word unclearly.
+- **New for everybody:** a source note beside an own picture may end with `licence: ...`. The credits say that, instead of "unclear" and a
+  warning. The sample's free pictures needed it.
+- The voice tools and models (0.5 GB) were deleted after the build. The steps to get them again are at the top of `make_sample.py`.
