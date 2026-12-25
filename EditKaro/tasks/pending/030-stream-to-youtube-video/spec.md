@@ -116,3 +116,23 @@ order, and he is told); the soft webcam; music in the stream (a copyright warnin
 box, and `learn` keeps what he changes).
 
 ## Changes while building
+**Step 0 (25 Dec 2026)**
+- DaVinci Resolve's own script manual (21.2.1, newest change 27 Nov 2026) still has no moving zoom for a clip on the Edit page. So the moved picture is made by
+  EditKaro as a clip of its own, as planned.
+- Tools that cut streams exist, but they make short clips. A 2026 paper on making one shorter video from a long one chooses parts with their length and keeps the
+  order of the recording: the same idea as this plan.
+- A new game can look so real that the picture model called 1 of 24 pictures a game. For a whole stream the webcam alone now decides (a small steady
+  face in one spot, a moving picture around it).
+
+**The list and the cut**
+- The stream stays in the stream's project (`source/`), and the video gets a project of its own next to it, made of stretches of the same file: nothing is
+  copied or written down twice, and "the other story" is one more project.
+- Short gaps (from 1.5 s) go like pauses, without a number each; the dull middles the reader names are on the Q list, each with its number.
+- Two scenes less than 2 seconds apart are one stretch: no cut for a breath.
+- "There are N good minutes" counts all scenes of strength 4 and more, not what the helper put on its reserve list (that would always have been true).
+
+**How the face gets large**
+- A jump goes 15 % further than a glide: the measured videos do that in their strongest moments.
+- The moved picture may go on over a cut, and a cut right after it brings the normal picture back: the pieces of such a video are only about 4 seconds long.
+- The moved clip is worked on in the recording's own colours (YUV): no shade changes where it starts and ends.
+- The black and white look needs a line the reader marked as dry (its mark "sarcasm", which exists already): no new mark.
