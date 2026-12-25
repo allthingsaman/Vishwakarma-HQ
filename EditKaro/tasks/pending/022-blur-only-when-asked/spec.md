@@ -100,3 +100,23 @@ Heavy jobs: the trials (one at a time, on the card). Downloads of several GB: as
 - The better model may be slower on his card than today's 0.104 s a picture: he sees both the stills and the minutes, then chooses.
 
 ## Changes while building
+**Phase 1 (25 Dec 2026)**
+- **Step 0:** searched again on 25 December: nothing newer that changes phase 1.
+- **The AFTER picture is a real blur, not a still.** `--offer` blurs 3 seconds the way the copy is made. So the picture is what he gets, and the
+  minutes come from the speed of his computer at that moment. It takes 2 to 2 and a half minutes. The hard moment: of 12 spread over what the
+  edit shows of him, and his gestures, the one where the model is least sure along his outline.
+- **It saves less than guessed:** about 87 minutes instead of 114 on the 16-minute edit (the guess was 65 to 75). The edit has 135 separate
+  stretches of him, and the half second kept on each side of every clip adds 2.7 minutes of video to the 9.0 in which he is seen.
+- **`visible_spans()` became its own file, `editkaro/seen.py`.** A hidden stretch under 1 second is blurred with its neighbours. A shot without him
+  counts from 2 seconds. A named scene ending within 0.75 seconds of a cut goes to the cut. A stretch with nothing to blur is not copied:
+  its clip shows the recording.
+- **A bug found:** a phone's pictures don't come at exactly 60 a second, and the old way of reading could start a stretch one picture late, so
+  the picture ran one frame ahead of the voice. New copies are read by the recording's own clock. Old copies stay valid and are not made again.
+- **Two options more:** `--yes` (a yes given early, kept until the end) and `--keep-sharp "L12-L18"` (writes `blur_keep_sharp`).
+- **`resolve` exports again by itself** when the answer came after the export.
+- **The new tests are in `tests/test_blur.py`,** not in `test_effects.py`. The old tests of the default now set `"auto"`.
+- **`"auto"` and `"always"` blur all of his talking, exactly as before,** also under the clips. `"background_blur_visible_only"` set to `true` or
+  `false` wins over that; not set, only `"ask"` leaves the hidden parts out.
+- **For phase 2:** `outline()` in `bgblur.py` is the one place where another model goes in. But the small cuts in his hair and arm come from the
+  step after the model, which cuts away whatever matches the learned wall (seen by switching that step off at two moments). A better model alone does
+  not mend them.

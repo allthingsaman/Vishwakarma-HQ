@@ -50,7 +50,7 @@ EditKaro's.
 | EK-019 | [What a film review taught: EditKaro's defaults](tasks/done/019-lessons-from-a-film-review/task.md) | default | done (24 Dec 2026, both phases) |
 | EK-020 | [Fixes from a film review edit](tasks/done/020-fixes-from-a-film-review/task.md) | bug fix | done (24 Dec 2026, both phases) |
 | EK-021 | [Story order: arrange a video by topic, with a trailer-style opening](tasks/done/021-order-by-topic/task.md) | feature (optional) | done (24 Dec 2026) |
-| EK-022 | [The background blur only when you say yes, and with the best model](tasks/pending/022-blur-only-when-asked/task.md) | default | approved (25 Dec 2026) |
+| EK-022 | [The background blur only when you say yes, and with the best model](tasks/pending/022-blur-only-when-asked/task.md) | default | building: phase 1 done (25 Dec 2026) |
 | EK-023 | [The B-roll library sorted by type, franchise, title and character](tasks/pending/023-library-by-franchise/task.md) | feature | approved (25 Dec 2026) |
 | EK-024 | [Newer footage, and a clearer copy as soon as there is one](tasks/pending/024-newer-and-clearer-footage/task.md) | feature | approved (25 Dec 2026) |
 | EK-025 | [Proof on screen: articles, documents and links as moving B-roll](tasks/pending/025-proof-cards-and-articles/task.md) | feature | approved (25 Dec 2026) |

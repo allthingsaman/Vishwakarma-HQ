@@ -1,6 +1,6 @@
 # EK-022: The background blur only when you say yes, and with the best model
 
-- **Status:** approved
+- **Status:** building: phase 1 done (25 Dec 2026), phase 2 open
 - **Project:** EditKaro
 - **Kind:** default (it replaces the rule "blur a busy room by default" of 1.2.0)
 - **Size:** big (two phases, one window each)
@@ -40,3 +40,15 @@ model), `"background_blur_visible_only": false` (the parts under full-screen cli
 Blurring B-roll. A new background instead of a blur.
 
 ## Result
+**Phase 1, only when you say yes (25 Dec 2026, EditKaro commits 45e3ce4, ae5bce9, eeac8b0 and 264954c, on `develop`):**
+- Nothing is blurred before your yes (a test). After you approve the edit, `python run.py blur <project> --offer` writes `BEFORE.jpg`,
+  `AFTER.jpg` and a close-up of your edge, and says the minutes. Said in your first message, you are not asked.
+- Only where you are on screen. Parts under full-screen clips, shots without you and scenes you name stay as recorded, and your clips
+  stay whole.
+- Checked on two 50-second copies of a real edit: 4 min 50 s said and 4 min 28 s taken; 3 min 53 s said and 4 min 12 s taken. The copy has exactly as
+  many pictures as the recording, and all 35 pictures compared at the edges were the right ones.
+- For a 16-minute video: about 87 minutes instead of about 114, worked out, not timed.
+- Fixed on the way: the blurred picture could play one frame ahead of the voice.
+- EditKaro's full tests pass (1,313, 21 of them new).
+- Still open: phase 2 (the better model). The AFTER pictures show why it is needed: small cuts in dark hair and in a raised arm.
+- To check: [ ] the question on the next full edit; [ ] the blurred copy in Resolve; [ ] the way by hand in the free Resolve.
