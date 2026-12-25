@@ -1,7 +1,7 @@
 # Spec EK-031: Four fixes from the owner's review of EK-022 to EK-028
 
 - **Written:** 25 Dec 2026
-- **Research last checked:** 25 Dec 2026
+- **Research last checked:** 25 Dec 2026 (again on the day it was built)
 - **Code:** EditKaro's repo, built on the `develop` branch
 
 Read [task.md](task.md) first: it says what is wanted. This spec says how.
@@ -57,3 +57,38 @@ One commit per piece.
 Claude: 8 small readings for the library, once. Risk: a wrong shelf hides a clip from its place; so "not sure" stays unsorted, and unsorted clips are still looked at.
 
 ## Changes while building
+**Step 0, 25 Dec 2026:** the facts above still hold. No way was found to show a blocked page that does not go around its wall. For a watch, other projects also take
+the forearm only where the picture itself shows something, and leave it out where that is weak.
+
+**1. Pages**
+- A page that was blocked counts as tried for every fact; a page that opened without the sentence only for the same fact.
+- `proof --make` never opens a page again that said no, unless asked (`--fresh`, `--again`).
+- His saved PDF of a page needs no sentence from him: the one the search found is marked.
+
+**2. Narrow**
+- The page goes narrower than 430 (down to 300) until its marked words are as large as the captions. The phone's page hides the words? Then the computer's page.
+- A PDF isn't cropped: the camera shows its column, and a note says when the words stay small.
+- Found on the way: a word far right in a wide table was cut off, in wide videos too. It is in the picture now.
+- Proof clips made before stay as they are.
+
+**3. Wrist** (26 Dec 2026)
+- The proof comes first, the hand second. Something beside the outline that is not in the learned empty room is looked for in every picture (5 to 10 ms); only then the
+  hand finder is asked whether it is at a wrist. Not found again in the next picture: it is followed for up to 0.4 seconds, so nothing flickers.
+- A circle around the wrist, not a narrow oval: the hand finder's direction of the forearm is off by up to 40 degrees when the hand is bent.
+- Four things seen in the trial had to be ruled out, or they would have come in sharp: the arm's shadow, a thin line of wall along the arm, a hanging thing that had moved
+  a little, and black before something as black (nobody can tell them apart, so the model's outline stays).
+- **In his review video there was nothing to repair:** the better model has the watch whole in all 20 pieces looked at (one picture excepted, 1/30 of a second, left as
+  it is: a looser rule let the room in). The fault was found in an older recording, in front of a black bag, and is repaired there.
+- A copy blurred before this step stays valid, so no long job starts by itself.
+
+**4. Library**
+- 6 packets, not 8: 897 of the 1,089 clips had words to read. 156 are pictures from TMDB, which carry the film's number: they are sorted by that number, because
+  their words can be wrong (three posters belonged to another film of a like name).
+- What a helper read has its own mark, so it can be taken off alone, and what he put by hand always wins.
+- A clip that got only a franchise (no film) never hides from a place; only a clip of another film does.
+- "Of no film" is an answer too (a song, an interview, a photo of an actor), so such a clip is not read again.
+- The helper names the kind only for fan edits, scene packs, fan dubs and reactions; code knows a GIF, a photo and an official channel by itself. An official Hindi version is no
+  fan dub.
+- TMDB or Wikidata doesn't answer: the clip waits, the answer is kept, and the next run asks again.
+- After a video, `final` reminds when 30 or more new clips wait. Never during an edit.
+- A title brought in this way never moves other clips by a short name.
