@@ -19,7 +19,10 @@ Tools change from week to week, and this spec may be older than the newest ones.
 ### Research
 - What makes a talk shorter without hurting it is an editor's rule, already in EditKaro's playbook: cut repeats and
   interesting-but-irrelevant material first; keep the hook, each point once, and the payoff.
-- Step 0 looks for studies on this (cutting a transcript to a length): none read yet.
+- Step 0 (25 Dec 2026): a language model alone misses the length (off by up to 73 percentage points in
+  [one study](https://arxiv.org/abs/2507.15202); 1 to 3 when it only weighed the pieces and code chose them). Editors there wanted to see
+  how important each piece is, and the last word. Two more point the same way: [picking under a limit](https://arxiv.org/abs/2510.08458),
+  [length control](https://arxiv.org/abs/2501.00233). It confirms the plan: the helper weighs, code adds up, the owner decides.
 
 ### The code today
 - `arrange.py` (EK-021) has the pattern to follow: `asked()` (52), topics from the reader (`topics_of()`, 95), a list in his own words with
@@ -63,3 +66,17 @@ One more read of the transcript, and less B-roll to find afterwards, so the edit
 the list. That is why he always sees it first, and why the full version stays.
 
 ## Changes while building
+- **Every length is a real cut,** built in memory for each row (0.1 to 0.3 seconds), not a sum of seconds: the pauses around a part close up too.
+- **After the lightest first, two more steps:** what isn't needed for the length goes back in, and a smaller part takes a bigger one's place when
+  it is enough and spares at least 4 seconds. "10 minutes" is reached at 10:12 (2 %).
+- **Two reasons need proof:** "said before" and "one of several" name the lines where the viewer still gets it, and both places are never ticked
+  together. A sixth reason, "a real point", says what the video would lose. It is never ticked by itself: that is the warning
+  "done when" asks for.
+- **The helper's stretches are never made smaller by code.** A stretch that ends in half a sentence, or takes a line that must stay, is a
+  `PROBLEM` to mend: its words on the list would no longer be true. (Seen on the real edit.) A pair is made whole by code.
+- **The yes counts only for the list that was shown.** Jokes, an opening or a cut that change after it make a new list, and nothing is cut.
+- **In Resolve the short edit keeps the names "v0" and "v1 my edit",** so "save my edit" and learning from it work as always. The full one is a
+  third timeline, without B-roll, built after it; "save my edit" never takes it. `resolve/timeline-full.otio` is there to import by hand.
+- **"Polish the full one too" is a second project** (`--full`) with the plan and the clips found so far, for the same project in Resolve.
+- **With story order (EK-021):** the length first, then the order. The list keeps to its lines when their numbers change.
+- **Not built:** nothing of the plan was left out. EditKaro's `CLAUDE.md` gets its line when the branch is merged.

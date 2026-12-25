@@ -1,6 +1,6 @@
 # EK-027: "Make it 10 minutes"
 
-- **Status:** approved
+- **Status:** done (25 Dec 2026)
 - **Project:** EditKaro
 - **Kind:** feature (optional)
 - **Size:** one window
@@ -42,3 +42,20 @@ Don't ask for it. After a yes: `python run.py shorten <project> --undo`; the ful
 Speeding up your voice. Making a video longer. Short vertical clips (ClipKaro does those).
 
 ## Result
+
+Built on 25 Dec 2026 (EditKaro commits 0d829b8, c6c0fc4 and 7a38299, on the branch `ek-027`, to be merged into `develop`).
+- "Make it 10 minutes" in the message: `python run.py shorten <project> --to 10`. A helper reads the lines as text and weighs what could go,
+  code does the sums, and the owner gets the list above, in the chat or as a page with a tick box a row. "Yes", or "keep 2 and 5".
+- Nothing leaves before the yes, and B-roll waits for it. The yes counts only for the list that was shown: when the cut changed since, the new
+  list comes first.
+- The opening, the goodbye, the teaser's lines and what the owner said must stay are never offered. A punchline and a real point are never ticked
+  by themselves; the list says what they would cost.
+- The full version stays: `cut.full.json`, and a third timeline in Resolve, "full version - only the mistakes out". "Polish the full one too"
+  makes a second project and says what it costs.
+- **On a copy of a real 16-minute review** (16:17 with its teaser): for 12 minutes, ten parts and 12:07. For 10 minutes: "11:06 is the honest
+  limit", and 9:42 with two real points gone. The new joins heard again by the speech model: all the words as they should be, no
+  clicks; at one the voice gets 7 dB louder. The undo gave back the same cut.
+- Without the words nothing is different (a test). EditKaro's whole test suite passes (1,370 tests, 1
+  skipped); 36 tests are new (`tests/test_shorten.py`; the last one was added after that run and passed on its own).
+- Open: [ ] the two timelines in the real DaVinci Resolve (tried on a stand-in only), [ ] the helper's own reading (for the test the
+  window that built this wrote it, by the same instructions), [ ] the joins by the owner's ear (`docs/test.md` in EditKaro, "Make it 10 minutes").
