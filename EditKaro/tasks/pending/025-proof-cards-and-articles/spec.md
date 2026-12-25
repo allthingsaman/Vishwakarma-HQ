@@ -82,3 +82,23 @@ With a link: hardly any Claude usage. Without: one search for all open facts. Dr
 headless browser (then he saves the page as a PDF and pastes its path); too many facts marked (the limit).
 
 ## Changes while building
+
+### Step 0 (25 Dec 2026)
+- `pypdfium2` 5.16.0 is still the current version (21 Dec 2026, no other packages needed, 4.3 MB).
+- **How much of an article may be shown:** neither country has a number. India (section 52, fair dealing for criticism, review and
+  reporting current events): "no fixed numerical limits exist", and naming the source shows good faith (a law firm's article, June
+  2025). USA (copyright.gov, fair use): four questions, no fixed number of words. So: one or two sentences to read, the source always
+  on screen, and a warning for more; never a block.
+- `screentext.py` is not a text reader (it is about the language of the words on screen); the reader is `vision.ocr_engine`.
+- `isAccessibleForFree` is Google's own documented way for a site to say "this is paid".
+
+### Phase 1
+- **A proof card is a place of plan.json** (type `proof`, ids `PR1`, `PR2`), not a thing of its own beside it: the sketch, the
+  storyboard, `--place` and the change table then work with it as with every picture. Code writes them again at every
+  `broll --check`, so the planners can't lose or change them. What belongs to a fact (its link, who gave it) is in
+  `proof/proof.json`.
+- **A new command:** `python run.py proof <project>` lists the facts; `--link "Beat 7" "..."` does in the chat what the box does.
+- **The box is checked at "Send"**: a wrong address or path is said at that beat, the page stays open and nothing typed is lost.
+- **A PDF at an ordinary beat** is shown as a moving page there too. A picture or a video goes to `mine/` by itself.
+- **"No proof cards"** works for one video as well (project.json `"proof_cards": false`), like the other "no ..." wishes.
+- Tests: the whole suite, 1,348, with 13 new ones in `tests/test_proof.py`.

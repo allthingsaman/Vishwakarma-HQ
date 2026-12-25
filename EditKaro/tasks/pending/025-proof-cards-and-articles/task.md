@@ -1,6 +1,6 @@
 # EK-025: Proof on screen: articles, documents and links as moving B-roll
 
-- **Status:** approved
+- **Status:** building: phase 1 done (25 Dec 2026), phase 2 open
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** big (two phases, one window each)
