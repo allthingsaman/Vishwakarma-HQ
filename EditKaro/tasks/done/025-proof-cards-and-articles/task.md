@@ -1,6 +1,6 @@
 # EK-025: Proof on screen: articles, documents and links as moving B-roll
 
-- **Status:** building: phase 1 done (25 Dec 2026), phase 2 open
+- **Status:** done (25 Dec 2026)
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** big (two phases, one window each)
@@ -38,3 +38,21 @@ Settings `"proof_cards": false` (no cards, no search for sources). The boxes can
 Going around a paywall or a login. Judging who is right: you see both numbers and decide.
 
 ## Result
+**Phase 1, facts and boxes (25 Dec 2026, EditKaro commit 2534223, on the branch `ek-025`):**
+- A made-up review with facts gets a green proof card for each on the storyboard before B-roll, about one a minute, never for an opinion.
+- Every beat has a box for a link or a file. A wrong one is said at that beat, and nothing typed is lost.
+- EditKaro's full tests passed (1,348, 13 of them new).
+
+**Phase 2, the moving page (25 Dec 2026, EditKaro commits c1394a6, 4a5508e, acc6087 and 5b99abe, on the branch `ek-025`):**
+- `python run.py capture "<link or file>" --quote "<words>"` makes the clip: the page glides to the line, the words are marked, the site and
+  the date stay on screen. A web page, a PDF, a picture; wide and vertical.
+- Words that are not on the page: nothing is marked, and the nearest sentences are shown.
+- **The made-up review with four facts, from the storyboard to the clips:** two real pages placed; one number that differed (3.5 lakh km
+  against the page's 384,400 kilometers), told before anything was made; one site that refused, told, nothing shown. Four pages: 27 seconds.
+  The part of the search helper was played by the building session, with a real web search.
+- Making a 6.6 second clip took 4.0 to 4.9 seconds in 1080p, on the graphics card (5.2 to 5.6 without it).
+- EditKaro's full tests pass (1,375, 27 of them new in this phase; 429 s).
+- **Not perfect:** many news sites refuse EditKaro (save the page as a PDF); the glide over a long page is a blur; in a vertical video the text
+  beside the marked words can run out of the picture.
+- To check: [ ] the samples in `D:/EditKaro/review-25-dec/4-proof-cards/`; [ ] green cards at the right facts in a real video; [ ] a pasted link and
+  a PDF's path; [ ] the page clips in DaVinci Resolve.

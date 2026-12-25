@@ -102,3 +102,23 @@ headless browser (then he saves the page as a PDF and pastes its path); too many
 - **A PDF at an ordinary beat** is shown as a moving page there too. A picture or a video goes to `mine/` by itself.
 - **"No proof cards"** works for one video as well (project.json `"proof_cards": false`), like the other "no ..." wishes.
 - Tests: the whole suite, 1,348, with 13 new ones in `tests/test_proof.py`.
+
+### Phase 2
+- **Drawn by EditKaro's own code (OpenCV), not as a new graphic kind `article`.** The graphics engine draws a web page picture by picture,
+  about a minute for 4 seconds in 4K. Moving over a finished picture takes 4 to 5 seconds in 1080p and about 25 in 4K at 60 pictures.
+- **One picture per screen instead of one tall picture.** Pages change while they scroll (bars that stay on top, pictures that load late),
+  and a very tall picture breaks. The words are measured again at every screen, and code compares the marked place with the
+  browser's own highlight before anything is shown.
+- **The browser says honestly what it is.** Several news sites and an encyclopedia refuse it (401 or 403). It does not pretend to be
+  somebody else: the owner is told, and a PDF saved by him works.
+- **His face stays where no page can be shown,** instead of a card with the source's name (point 6). The plain card is there when he asks
+  (`proof <project> --card PR4`).
+- **A cookie question that covers the page counts as a wall:** nobody presses a button for him.
+- **A number found by the helper needs an official page, or two pages that agree** (point 9). The second page is opened by code too.
+- **Numbers are compared with their unit:** lakh and crore, million, money, percent, kilometres and miles. Within 1 % is the same; "more
+  than" allows up to 15 % above.
+- **A page clip lasts 4.5 to 9 seconds** (longer for a longer quote), also when the line is shorter: less can't be read.
+- **Nothing goes over a page clip:** no zoom, pop-up, graphic or caption.
+- **The library remembers the page** (its address, the line, the day) for the next video's search; it is never offered as B-roll.
+- A scanned PDF without text: the words are read from the picture, as planned; pictures and phone photos the same way.
+- Tests: the whole suite, 1,375, with 27 new ones in phase 2 (`tests/test_capture.py`, `tests/test_proofpages.py`).
