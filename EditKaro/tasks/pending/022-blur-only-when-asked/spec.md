@@ -71,6 +71,9 @@ minutes lie under full-screen clips: about 1 h 05 to 1 h 15 of blurring instead 
 6. A trial on three 10-second pieces of his recording (hair, fast hands, the neck and what hangs near it):
    today's model, MatAnyone-E at 1080p and, if it fits, SAM2Matting. Stills side by side for him; seconds a picture and card
    memory for each. PyTorch goes into a folder of its own next to the other models, never into `.venv`.
+   PyTorch is for the trial. If the winner can be turned into an ONNX file with the same picture, EditKaro runs that and PyTorch is
+   deleted again: about 100 MB more on his computer instead of several GB, and nothing more for anyone else (the owner asked on 25 Dec
+   what several models do to EditKaro's size: only the one that is used stays).
 7. The winner behind `"background_blur_model"` (default: today's). The first mask from today's model; a new one when he leaves
    the picture and comes back. Out of card memory: today's model, and one line that says so.
 8. The outline and the blur on the card too, if the pictures come out the same (compare as EK-016 did) and it is faster.

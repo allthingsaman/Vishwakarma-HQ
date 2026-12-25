@@ -18,6 +18,13 @@ grows". So the library is sorted like a tree:
 - A crossover sits in both franchises ("should crossover sit in both franchise? Yes").
 - Everything already in the library moves over safely, with a backup.
 
+Added on 25 Dec 2026, when you asked "is there any improvement or suggestion from your side" (Claude's suggestions, taken while you
+were away; say so if you don't want them):
+- **Versions of a character.** The same character in a film, an anime and a game, or played by two actors, is one character with
+  separate versions, so a video about the film never gets the game's clip by mistake.
+- **Thin branches.** `library --tree` also says where the library is weak: a character with only low-quality clips, no official one, or
+  only clips already used in your last videos.
+
 ## Why
 The library can already store a franchise, but not one was ever saved. Of its 2,208 sources only 164 say who or what they are
 about, so it often can't tell which film a clip belongs to.

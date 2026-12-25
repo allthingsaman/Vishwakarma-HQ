@@ -52,6 +52,10 @@ in 24.6 s, 42.1 s with 5 times the moments and 65.6 s with 10 times (made-up cop
    moment without a label is always looked at too, so a missing label can hide nothing.
 7. The names: compare a name with each different "who" text once for the whole edit (2,802 texts for 7,399 moments).
 8. The judge's line says the branch, so it sees at once when a clip comes from another franchise.
+9. Versions: a character's subject stays one per title (as `subjects` has it now), and versions of the same character are linked (`version_of`), so
+   a place that names no title may use all of them and one that names a title only its own.
+10. `library --tree` ends with the thin branches: only low clips, no official one, or only moments used in the last `USED_LAST` videos. It
+   is a list for EK-024 and for him, it searches nothing.
 
 ## Tests
 - `tests/test_librarytree.py`, a made-up library: two Ramayan series, an anime and a game; the same first name in two
