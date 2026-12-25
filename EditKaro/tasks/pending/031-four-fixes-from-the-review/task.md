@@ -1,11 +1,11 @@
 # EK-031: Four fixes from the owner's review of EK-022 to EK-028
 
-- **Status:** waiting for yes
+- **Status:** building
 - **Project:** EditKaro
 - **Kind:** fix
 - **Size:** one window (four small pieces)
 - **Asked:** 25 Dec 2026, in his review: "I am approving all of this, your solution with my suggestion"
-- **Approved:**
+- **Approved:** 25 Dec 2026: "yes, I approve all three tasks, build everything in one run"
 - **Spec:** [spec.md](spec.md)
 
 ## What you want
@@ -13,7 +13,8 @@
    tell that I already tried these and these are not working, so I don't end up sending the same one".
 2. **Proof in a vertical video:** the page is laid out narrow, like on a phone, so its words are big enough to read.
 3. **The blur:** the area at your wrist stays sharp, so a black watch is not lost.
-4. **The B-roll library:** the 1,089 clips without a shelf get one. A helper reads their titles once and sorts them.
+4. **The B-roll library:** the 1,089 clips without a shelf get one. A helper reads their titles once and sorts them,
+   by what a person would know: a duel named with "episode 6" and no film belongs to its franchise and its show.
 
 ## Why
 These are the flaws found in the examples you looked at on 25 Dec 2026.

@@ -59,9 +59,9 @@ EditKaro's.
 | EK-026 | [A sample project to try, and a guide for the Claude app's Code tab](tasks/done/026-sample-project/task.md) | feature and docs | done (25 Dec 2026) |
 | EK-027 | ["Make it 10 minutes"](tasks/done/027-make-it-n-minutes/task.md) | feature (optional) | done (25 Dec 2026; the check in DaVinci Resolve waits for the owner) |
 | EK-028 | [Gaming videos: the game and your webcam](tasks/done/028-gaming-with-webcam/task.md) | feature | done (25 Dec 2026, both phases; the check in DaVinci Resolve waits for the owner) |
-| EK-029 | [Two recordings at once: tutorials and podcasts](tasks/pending/029-tutorial-and-podcast/task.md) | feature | approved (25 Dec 2026) |
-| EK-030 | [A live stream becomes a YouTube video](tasks/pending/030-stream-to-youtube-video/task.md) | feature | waiting for yes (25 Dec 2026) |
-| EK-031 | [Four fixes from the owner's review](tasks/pending/031-four-fixes-from-the-review/task.md) | fix | waiting for yes (25 Dec 2026) |
+| EK-029 | [Two recordings at once: tutorials and podcasts](tasks/pending/029-tutorial-and-podcast/task.md) | feature | building (25 Dec 2026) |
+| EK-030 | [A live stream becomes a YouTube video](tasks/pending/030-stream-to-youtube-video/task.md) | feature | building (25 Dec 2026) |
+| EK-031 | [Four fixes from the owner's review](tasks/pending/031-four-fixes-from-the-review/task.md) | fix | building (25 Dec 2026) |
 
 EK-001 to EK-007 came from the owner's review of a benchmark re-edit (15 Dec 2026). EK-008 and EK-009 were Claude's
 ideas, approved by the owner. EK-010 to EK-012 were the owner's ideas of 16 Dec 2026, built in phases, one window

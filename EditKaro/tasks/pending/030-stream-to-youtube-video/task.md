@@ -1,11 +1,11 @@
 # EK-030: A live stream becomes a YouTube video
 
-- **Status:** waiting for yes
+- **Status:** building
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** big (two phases and a trial on his own stream)
 - **Asked:** 25 Dec 2026, in his review of EK-022 to EK-028
-- **Approved:**
+- **Approved:** 25 Dec 2026: "yes, I approve all three tasks, build everything in one run"
 - **Spec:** [spec.md](spec.md)
 
 ## What you want

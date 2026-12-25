@@ -1,6 +1,6 @@
 # EK-029: Two recordings at once: tutorials and podcasts
 
-- **Status:** approved
+- **Status:** building
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** big (three phases, one window each)
