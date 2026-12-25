@@ -6,7 +6,7 @@ creator checks and exports it. Made for creators who talk to the camera, in Hind
 
 - **Code:** [github.com/allthingsaman/EditKaro](https://github.com/allthingsaman/EditKaro) (its README, user guide and
   `CHANGELOG.md`)
-- **State:** complete (2.2.0). EK-022 to EK-028 are built and joined on `develop` (25 Dec 2026, for 2.3.0); the sample of EK-026 waits for the owner's yes; EK-029 is next.
+- **State:** complete (2.2.0). EK-022 to EK-028 are built and joined on `develop` (25 Dec 2026, for 2.3.0); the owner looked at all of it the same day and asked for small changes, which are in; the release is next, then EK-029.
 - **Building a task:** a fresh Claude window opened inside the `EditKaro` folder (its skills load only there), on the
   `develop` branch. How EditKaro tests and releases: its own `CLAUDE.md`.
 - **Rules for its tasks:** tests use made-up examples (Ramayan ones), never a real video's lines. Never name the
@@ -56,7 +56,7 @@ EditKaro's.
 | EK-023 | [The B-roll library sorted by type, franchise, title and character](tasks/done/023-library-by-franchise/task.md) | feature | done (25 Dec 2026; the next edit with B-roll is the real test) |
 | EK-024 | [Newer footage, and a clearer copy as soon as there is one](tasks/done/024-newer-and-clearer-footage/task.md) | feature | done (25 Dec 2026; the next edit with B-roll is the real test) |
 | EK-025 | [Proof on screen: articles, documents and links as moving B-roll](tasks/done/025-proof-cards-and-articles/task.md) | feature | done (25 Dec 2026, both phases; a real video with facts is the next check) |
-| EK-026 | [A sample project to try, and a guide for the Claude app's Code tab](tasks/pending/026-sample-project/task.md) | feature and docs | building: waits for the owner's yes to the voice, the video and the licences (25 Dec 2026) |
+| EK-026 | [A sample project to try, and a guide for the Claude app's Code tab](tasks/done/026-sample-project/task.md) | feature and docs | done (25 Dec 2026) |
 | EK-027 | ["Make it 10 minutes"](tasks/done/027-make-it-n-minutes/task.md) | feature (optional) | done (25 Dec 2026; the check in DaVinci Resolve waits for the owner) |
 | EK-028 | [Gaming videos: the game and your webcam](tasks/done/028-gaming-with-webcam/task.md) | feature | done (25 Dec 2026, both phases; the check in DaVinci Resolve waits for the owner) |
 | EK-029 | [Two recordings at once: tutorials and podcasts](tasks/pending/029-tutorial-and-podcast/task.md) | feature | approved (25 Dec 2026) |
@@ -75,7 +75,7 @@ One fresh window per line, opened in the EditKaro folder, on `develop`. All eigh
 2. EK-023 (the library's tree): done, 25 Dec 2026
 3. EK-024 (newer and clearer footage: it goes by the tree): done, 25 Dec 2026
 4. EK-025 phase 1 (facts and boxes on the storyboard), then phase 2 (the moving page): done, 25 Dec 2026
-5. EK-026 (the sample and the Code tab guide: he hears and sees the sample before it is added): built, waits for his yes
+5. EK-026 (the sample and the Code tab guide: he hears and sees the sample before it is added): done, 25 Dec 2026
 6. EK-027 ("Make it 10 minutes"): done, 25 Dec 2026
 7. EK-028 phases 1 and 2 (gaming): done, 25 Dec 2026
 8. EK-029 phases 1 to 3 (phases 2 and 3 need real recordings from him)

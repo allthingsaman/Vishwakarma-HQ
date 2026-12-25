@@ -69,3 +69,9 @@ Blurring B-roll. A new background instead of a blur.
 - Not done, because it needs DaVinci Resolve open: adding the blur after an edit by hand (`ReplaceClip`). The steps for the owner are in
   EditKaro's `docs/test.md`. Until then: decide before you edit by hand.
 - To check: [ ] `3-` and `4-BEFORE / AFTER / EDGE.jpg` against `1-` and `2-`; [ ] the blur while DaVinci Resolve is open.
+
+**After the owner's review (25 Dec 2026):** he wanted the better model for everybody, not only on his computer. Its switch is on in EditKaro itself now
+(settings `"background_blur_model"`). The makers' licence allows passing it on, also in another form, for non-commercial use with the licence beside it. So its
+three files (109 MB) stay out of the repo: EditKaro says the terms, asks once, and fetches them from its own release page after a yes, each one checked
+(`blur --get-model --agree`; EditKaro commit 48f2965). A no keeps today's model. The spec said "never the default of the public repo": this is his decision instead of it.
+- Open: [ ] the files on EditKaro's release page (until then a new computer uses today's model).

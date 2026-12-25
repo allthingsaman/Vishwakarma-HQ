@@ -56,3 +56,8 @@ Going around a paywall or a login. Judging who is right: you see both numbers an
   beside the marked words can run out of the picture.
 - To check: [ ] the samples in `D:/EditKaro/review-25-dec/4-proof-cards/`; [ ] green cards at the right facts in a real video; [ ] a pasted link and
   a PDF's path; [ ] the page clips in DaVinci Resolve.
+
+**After the owner's review (25 Dec 2026):** beside the link's box he did not see the feedback box any more. Both have their name now ("Your feedback", and the one for a
+link or a file), and "No proof here" is one click on a proof card (EditKaro commit 9e57a48). Suggested to him, waiting for his yes: when a page is blocked, try the next good
+source by itself, then open the page in his own browser and take the PDF he saves; in a vertical video, lay the page out narrower so the text beside the marked words
+is not cut off.
