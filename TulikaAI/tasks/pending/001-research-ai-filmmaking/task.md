@@ -22,6 +22,11 @@ In your words:
   YouTube videos, and then we will start the implementation."
 - "EditKaro and Tulika AI are two sides of the same coin ... If EditKaro has to make some AI-generated video for its
   B-roll, it can take help from Tulika. But Tulika is a standalone, different product."
+- **The story comes first (added the same evening):** "Before making the video, we will first make the story. I will
+  read it myself, then approve that."
+- **Earning from AI videos (added the same evening):** "It seems AI content could also be monetized if we are doing it
+  in the right way ... we will research on that and find the possible way, and our Tulika AI will follow those rules
+  as well."
 - One film you are curious to make for yourself: a published comic you love, animated and dubbed in Hindi. Its details
   stay in Tulika's private notes.
 
@@ -37,12 +42,15 @@ In your words:
 - Five reports exist in `TulikaAI/private/research/`, each fact with its link and the date it was read:
   1. the tools that already make a video from an idea, and what each does well and badly;
   2. filmmaking itself: story, shots, camera, light, sound, pace;
-  3. how AI films are really made today, what it costs, and what runs on your laptop;
+  3. how AI films are really made today, what it costs, what runs on your laptop, and **the rules for earning from
+     AI videos**, each from the platform's own pages;
   4. 3D and animation made by code, and the "blueprint" idea, with small trials on your laptop;
   5. one plan: what Tulika AI should be, where it can be better than the others, how it works with EditKaro, the
      honest risks, and the first three build tasks it suggests.
 - `TulikaAI/data/filmmaking-playbook.md` exists: numbered rules a director follows, each with its reason and source,
   the way EditKaro has its editing playbook.
+- `TulikaAI/data/earning-rules.md` exists: a short checklist a video must pass before it is posted on a channel that
+  earns, each line with the platform's own page as its source.
 - `TulikaAI/docs/knowledge/` holds the clean, public version of what was learned (no other creators' or rival tools'
   names).
 - `TulikaAI/private/research/READ-ME-FIRST.md` is at most two pages, in simple words: what was found, what is

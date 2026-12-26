@@ -85,7 +85,17 @@ Rules for every part:
 - What runs on a 4 GB card with 14 GB of memory, what runs on free cloud cards, what needs a rented card and what
   that costs per finished minute.
 - A comic or manga turned into animation with a Hindi dub: the methods, and what viewers said about the results.
-- The platform rules: YouTube's AI label, its rule on mass-made videos, likeness and voice rules in India.
+- **Earning from AI videos, done right** (his ask; a reel that sells a course claims it is possible and says no more):
+  - YouTube's own pages, read in full and quoted with the date: who may join the Partner Program, the "inauthentic
+    content" and "reused content" rules, the "altered or synthetic" label, advertiser-friendly rules, what a
+    reviewer looks for. The same for Instagram and Facebook, shorter.
+  - What channels with AI-made animated stories that do earn have in common, and what the removed ones did (news
+    reports and the creators' own accounts, never a course seller's word alone). Hindi channels first.
+  - The answer as `data/earning-rules.md`: a checklist Tulika runs on every video before it is posted (a real story
+    by a person, his voice or a disclosed one, the label where it is due, no mass-made look-alikes, nothing reused
+    without change, rights known for every picture, voice and track). Say plainly what stays uncertain: only a
+    review by the platform decides.
+- Likeness and voice rules in India.
 
 **Part 4. 3D and animation made by code, and the "blueprint"** → `private/research/4-code-3d.md`,
 `docs/knowledge/code-3d.md`, trials in `phase0/3d-test/`
@@ -104,6 +114,7 @@ Rules for every part:
 
 **Part 5. The plan** → `private/research/5-plan.md`, `private/research/READ-ME-FIRST.md`, `docs/research.md`
 - What Tulika AI is, in one page: the steps from an idea to a film, what the creator approves, what each step uses.
+  **Fixed by him: the story is written first, he reads it and approves it, and only then is any picture made.**
 - Which tool makes which kind of shot (the old plan's "shot router", corrected by parts 3 and 4).
 - Where it can honestly be better than what exists, and where it can't yet.
 - **EditKaro and Tulika AI:** what they share (knowledge, the graphics engine, voices), how EditKaro asks Tulika for
