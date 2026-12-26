@@ -94,4 +94,16 @@ today's polish, the length between 10 and 15 by scenes, the teaser's order. No t
 - **Downloads:** about 1 GB of videos to learn from (small pictures, deleted after), the shelf about 0.5 GB.
 
 ## Changes while building
-<Empty until building. Each change: what, why, the source.>
+- **The video waits (a "stop").** The plan laid a meme over the game with the sound turned down. The studied videos stop the game instead, and a meme with its own words would
+  cover his. So a full-picture meme, one that talks, a freeze and a black cut are put between two pieces of the game, where the preview and the Resolve files are built.
+  `timeline.json` never holds their time, so every other time in the edit stays valid, as with the opening.
+- **The shelf is a JSON file with links** in the cache on D, not a table in the library's database: it belongs to this computer, and the library stays about footage.
+- **Drawn with Pillow and OpenCV,** not by the browser engine: works without Node.js.
+- **Kinds:** meme, emoji, joke, words, flash, freeze, black, sound. Not built: `replay` (the fail again, slower): none of the eight videos did it.
+- **Limits a minute** are a little above the measured ones (memes 0.8 against 0.3 at most in the videos), because he wants the videos as funny as they can be. The rules about
+  *when* are the measured ones.
+- **No fun in the teaser:** none of the eight did that, and "COMING UP" is there already.
+- **No note about songs:** YouTube has already silenced the claimed songs in his streams, and EK-034's look leaves those parts out.
+- **Where the memes came from:** YouTube refused downloads that night, so clips came from Dailymotion, stickers from GIPHY, sounds from free collections. No clip with a politician, a
+  child, religion or a tragedy.
+- **The helper that watches** got its own page (`editkaro-viewer`), at most two rounds.
