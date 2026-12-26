@@ -6,7 +6,7 @@ creator checks and exports it. Made for creators who talk to the camera, in Hind
 
 - **Code:** [github.com/allthingsaman/EditKaro](https://github.com/allthingsaman/EditKaro) (its README, user guide and
   `CHANGELOG.md`)
-- **State:** complete (2.2.0). EK-022 to EK-031 are built and joined on `develop` (26 Dec 2026, for 2.3.0). The owner looked at EK-022 to EK-028 on 25 Dec and at EK-029 to EK-031 on 26 Dec; the release waits for his word. EK-032 to EK-039 are written (26 Dec) and wait for his yes.
+- **State:** complete (2.3.0, 26 Dec 2026, the first big release: EK-022 to EK-031 and the demo video, on `main` and tagged). EK-032 to EK-039 are written (26 Dec) and wait for his yes.
 - **Building a task:** a fresh Claude window opened inside the `EditKaro` folder (its skills load only there), on the
   `develop` branch. How EditKaro tests and releases: its own `CLAUDE.md`.
 - **Rules for its tasks:** tests use made-up examples (Ramayan ones), never a real video's lines. Never name the
