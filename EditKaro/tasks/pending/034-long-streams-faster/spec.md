@@ -80,6 +80,8 @@ d. Together 2 h 25 min of 22 h 28 min (11 %) never need to be written down. The 
 e. **Too little left** (under 10 minutes with sound): the stream is left out, one line why.
 f. **Is he understood?** Three pieces of 20 s are written down as they are and after the voice cleaner. Surer by 0.05 or more, with no fewer words: the cleaned sound is
    used for the words of that stream. What the viewer hears is a choice of its own: game and voice are one sound, so the cleaner can eat the game.
+   Measured on 33 pieces of 11 streams: words in 32 of them as they are; cleaned 1,376 words instead of 1,521, hardly surer (0.89 against 0.88), better in 1 of
+   33. So as it is by default, the cleaner only for a piece that is really poor.
 g. **Words from another copy** (`stream <link> --words <folder>`): the times when somebody speaks are laid over each other in windows of ten minutes. The same shift
    everywhere (within 0.5 s): the words are moved by it. Two shifts: moved in pieces, the joint looked for. No shift: refused. Seen: -22.7 s everywhere in one
    stream (fits), +38.7 then +102 s in one that has pieces missing (fits in pieces), nothing in a third (another recording: refused).
