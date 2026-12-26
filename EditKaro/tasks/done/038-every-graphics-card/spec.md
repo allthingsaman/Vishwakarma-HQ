@@ -171,3 +171,17 @@ One commit after every numbered step. One phase per window.
 - Many trials at the first use cost a minute or two: once, said, and `gpu --try` does them all at a quiet moment.
 
 ## Changes while building
+- **DirectML's number** comes from onnxruntime's own list with the maker (`get_ep_devices`; the add-on's 1.24.4 has it), else Windows' order.
+- **Quality steps:** three were too few (22, 19, 16 jumped over the good one). Now a halving over 16 to 23, at most 4 tries. At least 1.3 times as fast, as for the models, instead of just "faster".
+- **120 pictures** in each writing trial (2 to 4 seconds), reading 3 seconds, each way twice.
+- **`sampled` is for other makes too,** against the spec: plain reading gains nothing on the AMD chip (8.1 s both ways), only "pictures stay on the card" does (3.7 s), bit for bit the same.
+- **The encoder's trial is kept per picture size** (1080, 2160): at 1080 lines the chip isn't faster enough, in 4K it is 3 to 4 times.
+- **The better outline model** has a speed limit there (0.3 s a picture), because nothing on the processor can be compared with it.
+- **The first trial of a model runs in its own process,** also of the small ones: the first try inside `blur` ended Python without a word while the outline model worked on the same chip.
+- **The text reader** did not take the chip's number from its own setting (it went to the processor silently). Put in where it asks.
+- **Linux: reading through VAAPI is in, writing through VAAPI is not.** Its encoders only take pictures that are already on the chip: every job that writes would need another step in its filters, and
+  nobody here can run it. Intel's (`h264_qsv`) and AMD's (`h264_amf`) encoders take ordinary pictures there too and try themselves.
+- **An NVIDIA card the system's list leaves out** (Linux without the card's screen part, a card for computing only) answers its own tool, `nvidia-smi`, so it stays the one that is used, as before.
+- `hear_vulkan`, the Hinglish model's conversion and the download question (phase 3, steps 2, 4, 5): not built, because step 3 said no.
+Sources: onnxruntime's DirectML page; Microsoft's DirectML and Windows ML pages; ffmpeg's documentation (hwaccel, QSV, VAAPI) and its filter `af_whisper.c`; whisper.cpp's releases. The numbers and
+links: `docs/research.md`, "Every make of graphics card".
