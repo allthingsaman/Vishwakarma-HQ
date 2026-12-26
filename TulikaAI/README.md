@@ -55,7 +55,7 @@ task here (TA-001 onwards), split into one window per piece.
 
 | ID | Task | Kind | Status |
 |---|---|---|---|
-| TA-001 | [Learn first: research AI filmmaking before anything is built](tasks/pending/001-research-ai-filmmaking/task.md) | research | waiting for yes |
+| TA-001 | [Learn first: research AI filmmaking before anything is built](tasks/pending/001-research-ai-filmmaking/task.md) | research | building (approved 26 Dec 2026) |
 
 ## Shared tasks
 

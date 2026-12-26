@@ -1,11 +1,14 @@
 # TA-001: Learn first: research AI filmmaking before anything is built
 
-- **Status:** waiting for yes
+- **Status:** building (approved 26 Dec 2026)
 - **Project:** TulikaAI (its last part also says how EditKaro and Tulika AI will work together)
 - **Kind:** research (no app code; knowledge files and a plan come out of it)
 - **Size:** big (five parts; one window can run them one after another, with a helper for each part)
 - **Asked:** 2026-12-26, your message in the EditKaro window, after Tulika AI was set up on Windows
-- **Approved:**
+- **Approved:** 26 Dec 2026: "Yes, I approve TA-001 as written. Build TA-001. It is research only: write no app code."
+  Two things he fixed again with his yes: the story comes first (Tulika writes it, he reads and approves it, only then is
+  any picture made), and the right way to earn from AI videos comes from the platforms' own rules, "not from people who
+  sell courses". He was away during the run: "take the option you recommend and go on."
 - **Spec:** [spec.md](spec.md)
 
 ## What you want
