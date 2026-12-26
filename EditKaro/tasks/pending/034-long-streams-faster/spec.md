@@ -66,6 +66,28 @@ Hindi, clips of at most 30 s, and they need PyTorch, which EditKaro keeps out on
   the base.
 
 ## The plan
+### Phase 0: look before you listen (added 26 Dec 2026, the owner's idea)
+Tried by hand on his 12 streams on 26 Dec 2026 (the scripts: `D:\EditKaro\raw\streams\tools`): sound and preview pictures of all of them fetched in 5 min 16 s, each
+checked in 10 to 48 s on the processor.
+
+a. `quicklook.py`: for a YouTube link the sound alone (format 140, about 1 MB a minute) and the preview pictures (`sb0`: 320x180, one every 10 s, 3 to 8 MB). For a
+   file or another site: its sound, and one small picture every 10 s.
+b. **No sound:** half seconds whose loudest sample is under 0.0003 (a quiet game still has a noise floor). Holes under 20 s stay, longer ones are left out.
+   Found: 21 min in one stream (his break), 20 min at the end of another while he still plays, 1 to 8 min in six more.
+c. **Break screens:** the picture stands still for 45 s or more (difference under 3 of 255 at 64x36). He is not there and nothing is said: a break. He is there: a
+   menu or a map, only a note. The words on the screen (`screentext.py`) name it. The same screens come in every stream: remember them per brand.
+d. Together 2 h 25 min of 22 h 28 min (11 %) never need to be written down. The rest of the time must come from phases 1 and 2.
+e. **Too little left** (under 10 minutes with sound): the stream is left out, one line why.
+f. **Is he understood?** Three pieces of 20 s are written down as they are and after the voice cleaner. Surer by 0.05 or more, with no fewer words: the cleaned sound is
+   used for the words of that stream. What the viewer hears is a choice of its own: game and voice are one sound, so the cleaner can eat the game.
+g. **Words from another copy** (`stream <link> --words <folder>`): the times when somebody speaks are laid over each other in windows of ten minutes. The same shift
+   everywhere (within 0.5 s): the words are moved by it. Two shifts: moved in pieces, the joint looked for. No shift: refused. Seen: -22.7 s everywhere in one
+   stream (fits), +38.7 then +102 s in one that has pieces missing (fits in pieces), nothing in a third (another recording: refused).
+h. `stream <channel link> --list`: all streams with length, what is usable, and a proposal which become videos. Titles with a giveaway are left out.
+i. **The big video last:** scenes are chosen on a small copy (360p); in full quality only the chosen ones are fetched when that is faster than the whole.
+
+**Done when:** the points in task.md; `streamscan.breaks` and this give the same breaks on the stream of 20 Dec.
+
 ### Phase 1: measuring only (no behaviour changes)
 1. `editkaro/wordsbench.py` (new, a tool for the builder; ClipKaro's `asrbench.py` is the pattern): one sound file, one way, one result file: seconds,
    pieces, words, sentences, memory on the card. It also says how today's time divides: finding speech, encoder, writing, gaps, second listening.
@@ -112,6 +134,7 @@ told in three sentences.
 rule of step 4: none lost.
 
 ## Tests
+- New `tests/test_quicklook.py`: no sound, still screens, a menu with him there, the shift between two copies (one, two, none), a stream with too little left.
 - New `tests/test_quickwords.py`: joining pieces to windows (never over 28 s, times come back right), thin pieces found, the "lost sentence" rule,
   `(speech, unclear)` marks, careful words replace quick ones without doubles at the edges, edges snapped again, a stopped careful listen goes on,
   `takes` refuses quick words, `"careful"` gives today's calls.

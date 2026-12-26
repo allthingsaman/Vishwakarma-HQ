@@ -132,7 +132,8 @@ None of his own yet: no documentary was edited. The demo he saw was a short tuto
     thins them, and writes them into the page. The page moves the camera and lets the area grow from year to year. Full screen, opaque, on V2 like a
     clip. Small text: "Borders: Cliopatria, about 1450".
 18. The storyboard shows the map's picture, its sources and the word "about". The critic gets the same list and looks for a wrong name or place.
-19. **The trial:** his voice recording, or a free one, from start to end; saved as a video for him. Only the trial, no video of his is changed.
+19. **The trial:** a story from the Mahabharata, 3 to 5 minutes, told respectfully and only what the epic says, in his copied voice (his wish, 26 Dec 2026; the tool is on
+    his computer, never in the repo), from start to end; saved as a video for him. Only the trial, no video of his is changed.
 
 **Done when:** a map grows over at least four years of one state, one border without a source is refused in a test, and the trial is saved.
 

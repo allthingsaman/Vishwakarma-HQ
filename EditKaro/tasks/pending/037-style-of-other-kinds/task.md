@@ -33,7 +33,8 @@ The style card (how your favourite channels edit) knows movie reviews only. Gami
 `"style_by_kind": false`: the numbers of today. Or `python run.py style gaming --override <number> --off` for one line. Without a card, everything is as today.
 
 ## What needs you
-- **2 or 3 links for gaming, 2 or 3 for podcasts**, edited the way you like. Until then EditKaro stays with the numbers from EK-030.
+- Nothing. For gaming, the channels you named on 25 Dec are used. **Podcasts are left out** (26 Dec 2026: "I don't do podcast"): the machine can learn them later, when you
+  have links.
 - Your yes to the table, line by line if you want.
 - A look at one of your own gaming videos made with it.
 

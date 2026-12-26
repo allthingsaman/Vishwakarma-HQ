@@ -44,7 +44,8 @@ borders are written as "about 1450", because nobody knows them to the kilometre.
 - EditKaro's own tests pass (`python run.py test --full`), with new tests for what changed.
 
 ## What I need from you
-- **A voice recording of 3 to 5 minutes about a piece of history you like.** Best before phase 4. Without it, Claude tries it on a free recording.
+- Nothing for the voice: on 26 Dec 2026 you said to use your copied voice (as in the demo video) with a story from the Mahabharata. Claude writes the text, 3 to 5
+  minutes. The copied voice stays on your computer.
 - One look at the map of India before the first video with a map goes online: does it match the official one?
 - One look at the trial.
 

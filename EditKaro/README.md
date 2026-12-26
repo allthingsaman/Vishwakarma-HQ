@@ -6,7 +6,7 @@ creator checks and exports it. Made for creators who talk to the camera, in Hind
 
 - **Code:** [github.com/allthingsaman/EditKaro](https://github.com/allthingsaman/EditKaro) (its README, user guide and
   `CHANGELOG.md`)
-- **State:** complete (2.3.0, 26 Dec 2026, the first big release: EK-022 to EK-031 and the demo video, on `main` and tagged). EK-032 to EK-038 are written (26 Dec) and wait for his word to start; EK-039 is on hold.
+- **State:** complete (2.3.0, 26 Dec 2026, the first big release: EK-022 to EK-031 and the demo video, on `main` and tagged). EK-032 to EK-038 and EK-040 are written (26 Dec) and wait for his word to start; EK-039 is on hold.
 - **Building a task:** a fresh Claude window opened inside the `EditKaro` folder (its skills load only there), on the
   `develop` branch. How EditKaro tests and releases: its own `CLAUDE.md`.
 - **Rules for its tasks:** tests use made-up examples (Ramayan ones), never a real video's lines. Never name the
@@ -59,12 +59,13 @@ EditKaro's.
 | EK-031 | [Four fixes from the owner's review](tasks/done/031-four-fixes-from-the-review/task.md) | fix | done (26 Dec 2026) |
 | EK-032 | [Documentaries (your voice, and the pictures tell the story)](tasks/pending/032-documentaries/task.md) | feature | waiting for yes (4 phases) |
 | EK-033 | [Unclear words: you listen once, and it is right everywhere](tasks/pending/033-unclear-words/task.md) | feature | waiting for yes (2 phases) |
-| EK-034 | [The list of a long stream in about half the time](tasks/pending/034-long-streams-faster/task.md) | feature (speed) | waiting for yes (2 phases; the first only measures) |
+| EK-034 | [The list of a long stream in about half the time](tasks/pending/034-long-streams-faster/task.md) | feature (speed) | waiting for yes (3 phases; the look before the listening is his idea) |
 | EK-035 | [EditKaro learns when you change who is on screen](tasks/pending/035-learn-view-changes/task.md) | feature | waiting for yes (2 phases) |
 | EK-036 | [Two recordings at once, when one of them comes in parts](tasks/pending/036-two-recordings-in-parts/task.md) | feature | waiting for yes (3 phases) |
 | EK-037 | [Learn how gaming and podcast channels you like edit](tasks/pending/037-style-of-other-kinds/task.md) | feature | waiting for yes (3 phases) |
 | EK-038 | [Every make of graphics card](tasks/pending/038-every-graphics-card/task.md) | feature | waiting for yes (4 phases) |
 | EK-039 | [EditKaro as its own app on the desktop](tasks/pending/039-desktop-app/task.md) | feature | on hold (26 Dec 2026, his word) |
+| EK-040 | [Gaming videos that are fun (teaser, beep, memes, emojis, sounds)](tasks/pending/040-fun-in-gaming-videos/task.md) | feature | waiting for yes (4 phases) |
 
 EK-001 to EK-007 came from the owner's review of a benchmark re-edit (15 Dec 2026). EK-008 and EK-009 were Claude's
 ideas, approved by the owner. EK-010 to EK-012 were the owner's ideas of 16 Dec 2026, built in phases, one window
@@ -72,25 +73,26 @@ each. EK-013 was his idea of 17 Dec 2026, before a release. EK-015 is his idea o
 here. EK-016 to EK-021 came from his full edit of a film review (22-23 Dec 2026): his asks, and what
 EditKaro noted for itself during that edit. EK-022 to EK-029 came from a talk with the owner on 25 Dec 2026 about what
 EditKaro should do next. EK-032 to EK-039 are what was left on 26 Dec 2026, when the owner asked what could still be better: the urgent things were
-done at once, the rest became tasks.
+done at once, the rest became tasks. EK-040 is his wish of the same evening, for the videos from his live streams.
 
-## Build order (EK-032 to EK-039)
+## Build order (EK-032 to EK-040)
 
 After the owner's yes, one by one, on `develop`, a commit after every piece; the later phases of a task only when the one before is done and tested.
-The order: what helps his next videos first, the big ones after it.
+The order (changed 26 Dec 2026): what the videos from his live streams need comes first, so they get better even when the night is too short for all.
 
 | | Task | What it needs from him |
 |---|---|---|
-| 1 | EK-033, unclear words | 5 minutes with the first list, afterwards |
-| 2 | EK-034, long streams faster | nothing; the graphics card is busy for some hours |
-| 3 | EK-035, who is on screen | nothing now; one real edit of his later proves it |
-| 4 | EK-036, recordings in parts | nothing now; 3 minutes of a real recording in parts later |
-| 5 | EK-032, documentaries | a voice recording of 3 to 5 minutes; without it a free one is used |
-| 6 | EK-037, the style of other kinds | nothing for gaming (the channels he named on 25 Dec are used); 2 or 3 podcast links if he wants a podcast card |
-| 7 | EK-038, every graphics card | nothing: he allowed the download (up to 1.6 GB) on 26 Dec 2026 |
+| 1 | EK-034, long streams faster (with the look before the listening) | nothing; the graphics card is busy for some hours |
+| 2 | EK-040, fun in gaming videos | nothing; his own memes if he has some |
+| 3 | EK-037, the style of other kinds (gaming only) | nothing: the channels he named on 25 Dec; podcasts are left out |
+| 4 | EK-033, unclear words | 5 minutes with the first list, afterwards |
+| 5 | EK-035, who is on screen | nothing now; one real edit of his later proves it |
+| 6 | EK-036, recordings in parts | nothing now; 3 minutes of a real recording in parts later |
+| 7 | EK-032, documentaries | nothing: a Mahabharata story in his copied voice |
+| 8 | EK-038, every graphics card | nothing: he allowed the download (up to 1.6 GB) on 26 Dec 2026 |
 | - | EK-039, the desktop app | on hold (26 Dec 2026), not part of this run |
 
-After EK-038: videos of 10 to 15 minutes from his live streams, made with the new version (he gives the links; use of EditKaro, not a task).
+After EK-038: videos of 10 to 15 minutes from his 12 live streams, made with the new version (use of EditKaro, not a task).
 
 All of it is more than one night. A night ends after a finished task or phase, never in the middle of one.
 
