@@ -1,0 +1,57 @@
+# EK-034: The list of a long stream in about half the time
+
+- **Status:** waiting for yes
+- **Project:** EditKaro
+- **Kind:** feature (faster, nothing new to see)
+- **Size:** medium (two phases: first only measuring, then building; the second only when the numbers are good)
+- **Asked:** 26 Dec 2026, when you asked what could still be better. This is one of Claude's proposals
+- **Approved:** not yet
+- **Spec:** [spec.md](spec.md)
+
+## What you want
+Your stream of 2 hours 34 minutes takes 1 hour 44 minutes just to write down the words, before you see the list of the best parts. It
+should be much faster, and no sentence of yours may be lost.
+
+## Why
+Most of the stream never reaches the video. From 2 h 34 min, only about 20 minutes were used. Yet every minute gets the same careful, slow listening.
+
+A faster way was tried on 26 Dec: 144 seconds instead of 340 for ten minutes, but 348 words instead of 440. Whole sentences were missing. It was not
+taken, and that was right.
+
+## How it will work
+1. **A quick listen to the whole stream,** with a smaller model. Good enough to understand what happens, not good enough for captions.
+2. The helpers choose the best parts, and you get the list, as today. Places where somebody speaks but the quick listen is unsure are marked, so they
+   look at the picture there.
+3. **A careful listen, today's way, only to the ticked parts of your list.** It starts while you are looking at the list. On your stream that is 20
+   minutes, which take about 13.
+4. The edit uses only the careful words.
+
+| | Today | Goal |
+|---|---|---|
+| Writing down the words until the list, for a stream like yours | 1 h 44 min | 52 minutes or less |
+| Choosing the parts | about 10 minutes | the same |
+| The words in your video | careful | the same careful way |
+
+## Done when
+- The words of your stream of 20 Dec are there for the list in **half the time or less** (52 minutes instead of 104).
+- **No sentence is lost in the scenes of the video:** their words are as many as with today's way.
+- The quick listen leads to the same strong scenes: every ticked scene of the list you have seen is found again.
+- The same 10 minutes were measured with every way tried, and the numbers are written down.
+- EditKaro's own tests pass (`python run.py test --full`), with new tests for what changed.
+
+## When it is not taken
+If one sentence is lost in the chosen scenes, if a strong scene is missing from the list, or if it doesn't save half the time, everything stays as it
+is. Then this task ends with the numbers, and you are told why.
+
+## What I need from you
+Nothing for the building. The computer is busy for a few hours while it measures (at night). One model of about 0.8 GB is downloaded.
+
+## The way back
+`"stream_words": "careful"`: every minute the slow way, as today. Videos that are already made are not touched.
+
+## Not in this task
+Normal recordings (they are short, and every word of them is needed). Better words where you are hard to understand (EK-033). Renting a faster
+computer.
+
+## Result
+<Filled when done: what was built, where, and what to check.>
