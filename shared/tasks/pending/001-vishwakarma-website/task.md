@@ -189,3 +189,10 @@ on a phone: Home 91 (the start of the page 997 -> 477 KB), the tool pages 99; la
 
 - Still to come from you: the hamsa and Tulika stickers, the Web3Forms key, the LinkedIn link, your photo (optional),
   your look on the laptop and phone, then the publish (create the repo `vishwakarma`; see the spec's publish steps).
+
+**On GitHub, 26 Dec 2026:** you created the repo (as `Vishwakarma`), and `develop` is pushed (`9d2cba6`, the same code
+as above). Before the push, the whole history was checked: no keys, no private files; the only address in it is the
+e-mail on the Contact page, which is meant to be there. GitHub Pages addresses care about capital letters, and the
+site's links use `/vishwakarma/`, so the repo is renamed to `vishwakarma` (small letters) before Pages is turned on.
+- Next, yours: rename the repo, make `main` from `develop` and make it the default branch, then turn on Pages
+  (`main`, root). Then the live checks.
