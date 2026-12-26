@@ -1,0 +1,37 @@
+# Gravity
+
+**Thumbnails that pull the eye and hold it, made on the creator's own computer.** Say "make a thumbnail for this
+video" and it reads what the video is about, thinks of ideas, finds real pictures (a film's or game's official
+stills, the creator's own face), builds the thumbnails, checks them the way a viewer sees them (small, on a phone,
+between other thumbnails), lets a fresh critic look, and shows two versions: one with the creator's face, one
+without. Later it writes the titles and the description too.
+
+- **Code:** its own repo, `Gravity`, next to the others on the owner's computer (not on GitHub yet; the owner
+  pushes it).
+- **State:** new. Version 0.1.0 (24 Dec 2026) makes thumbnails from real pictures; the plan's other phases are open.
+- **Building a task:** a fresh Claude window opened inside the `Gravity` folder. Tests: `python run.py test` there.
+- **Why the name:** a good thumbnail pulls the eye and holds it.
+
+## How it fits the family
+
+EditKaro edits the video and already understands it: the title, the main point, every film and person named, the
+creator's strongest expressions. Gravity reads that from the edit's folder, so nothing is explained twice. The
+finished thumbnail and texts go on to PostKaro.
+
+## Ideas waiting to become tasks
+
+- **A fuller hand-over from EditKaro** (the owner, 24 Dec 2026: "it will be very good if we make a pipeline between
+  them to share the data"): today Gravity reads what an edit happens to leave. To decide: what EditKaro should
+  write for Gravity on purpose (the stills it already found in its B-roll library, the best frames of the creator,
+  the verdict, the hook it chose), and whether a full edit should end by asking for the thumbnail.
+- **The designers' new posts and the admired channels watched by the assistant on the server**, so the look stays
+  current (a task of Vidur's when the owner wants it).
+
+## Tasks
+
+| ID | Task | Kind | Status |
+|---|---|---|---|
+| GR-001 | [A thumbnail, titles and a description that earn the click](tasks/pending/001-thumbnails-titles-descriptions/task.md) | feature | building (five phases; the first part of phases 2 and 3 is built, 24 Dec 2026) |
+
+GR-001 was written as EK-015 in EditKaro's list on 23 Dec 2026 and moved here on 24 Dec, when the owner asked for a
+tool of its own.

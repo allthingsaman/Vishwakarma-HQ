@@ -1,16 +1,16 @@
 <h1 align="center">Vishwakarma</h1>
 
-<p align="center"><b>Six AI tools that run a creator's channel, from the idea to the post.</b><br>
+<p align="center"><b>Seven AI tools that run a creator's channel, from the idea to the post.</b><br>
 On the creator's own computer, in Hindi, Hinglish and English.</p>
 
 A creator who talks to the camera, streams games or reviews films spends most of the week on work that is not
 creating: cutting clips, editing, posting at the right times, reading numbers, finding the next idea.
-Vishwakarma does that work. The creator records and decides; the six tools do the rest.
+Vishwakarma does that work. The creator records and decides; the seven tools do the rest.
 
 *Vishwakarma is the divine architect of Indian tradition, the maker of tools and cities. "Karo" is Hindi for "do it":
 ClipKaro, PostKaro, EditKaro, DesignKaro.*
 
-## The six
+## The seven
 
 <table>
 <tr>
@@ -59,6 +59,17 @@ Videos made from nothing: a documentary from a topic, an ad from a website, a co
 <a href="TulikaAI/">The plan</a>
 </td>
 </tr>
+<tr>
+<td align="center" width="33%" valign="top">
+<br><br><b>🧲</b><br><br>
+<b><a href="Gravity/">Gravity</a></b><br>
+Thumbnails that pull the eye and hold it: real pictures of the film or game, the creator's own face, checked at phone size before the creator sees them.<br>
+<img src="https://img.shields.io/badge/status-new%2C%200.1.0-blue" alt="New, version 0.1.0"><br>
+<a href="Gravity/">Its tasks</a>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 ## How they work together
@@ -71,13 +82,15 @@ flowchart LR
     E -->|the teaser| C
     T -.-> E
     C --> P["PostKaro<br/>posts everywhere"]
+    E -->|what the video is about| G["Gravity<br/>thumbnails"]
+    G --> P
     E --> P
     P -->|views of every post| C
     N(("channel<br/>numbers")) --> V
     D["DesignKaro<br/>pages and screens"] -.->|designs| P
 ```
 
-Vidur finds the idea, ClipKaro and EditKaro make the videos, PostKaro posts them, and the numbers come back so the
+Vidur finds the idea, ClipKaro and EditKaro make the videos, Gravity makes their thumbnails, PostKaro posts them, and the numbers come back so the
 next idea is better. The whole picture, and the lines that don't move: [VISION.md](VISION.md).
 
 ## How the work is done
@@ -99,6 +112,7 @@ EditKaro/
 PostKaro/
 Vidur/
 DesignKaro/
+Gravity/
 TulikaAI/          the plan, on hold
 shared/            tasks that touch two or more projects
 check.py           run before every commit: tasks, links, no keys

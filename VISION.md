@@ -4,12 +4,12 @@
 
 A creator who talks to the camera, streams games or reviews films spends most of the week on work that is not
 creating: cutting clips, editing, designing pages, posting at the right times, reading numbers, finding the next idea.
-Vishwakarma is a family of six tools that do that work for one creator, on the creator's own computer, in Hindi,
+Vishwakarma is a family of seven tools that do that work for one creator, on the creator's own computer, in Hindi,
 Hinglish and English. The creator records and decides; the tools do the rest.
 
 Vishwakarma is the divine architect of Indian tradition, the maker of tools and cities. The family is named after him.
 
-## How the six work together
+## How the seven work together
 
 The picture is on the [front page](README.md#how-they-work-together). In words:
 
@@ -18,10 +18,11 @@ The picture is on the [front page](README.md#how-they-work-together). In words:
 2. **The makers make it.** ClipKaro turns a long video or a live stream into short clips. EditKaro turns a raw
    recording into a finished edit. Tulika AI, when it is built, makes videos from nothing but a topic, a website or a
    comic.
-3. **PostKaro posts it**, at good times, on YouTube, Instagram and Facebook.
-4. **The numbers come back.** PostKaro reads every post's views, and ClipKaro learns from them. Vidur reads the
+3. **Gravity makes the thumbnail** that gets the video clicked, from what EditKaro understood of it.
+4. **PostKaro posts it**, at good times, on YouTube, Instagram and Facebook.
+5. **The numbers come back.** PostKaro reads every post's views, and ClipKaro learns from them. Vidur reads the
    channels' numbers himself. The next idea is better.
-5. **DesignKaro** designs the websites and the tools' own screens, so they look made by a person.
+6. **DesignKaro** designs the websites and the tools' own screens, so they look made by a person.
 
 ## The lines that don't move
 
@@ -42,6 +43,7 @@ The picture is on the [front page](README.md#how-they-work-together). In words:
 | | State |
 |---|---|
 | ClipKaro, PostKaro, EditKaro, DesignKaro | Complete: they do what they were made for. What is left is polish and new ideas. |
+| Gravity | New (December 2026): it makes thumbnails from real pictures; titles, descriptions and learning from tests are next. |
 | Vidur | Running every day, and growing: new ideas keep coming. |
 | Tulika AI | Planned in detail, on hold until the resources are there (a graphics card, disk space). |
 

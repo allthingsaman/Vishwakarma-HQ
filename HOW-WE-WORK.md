@@ -42,6 +42,7 @@ Each project counts its own tasks, from 001, and a number is never used twice.
 | PostKaro | PK | PK-001 |
 | EditKaro | EK | EK-015 (EK-001 to EK-014 were called "vision 001" to "vision 014" in EditKaro) |
 | DesignKaro | DK | DK-001 |
+| Gravity | GR | GR-001 (it was EK-015 in EditKaro's list until 24 Dec 2026) |
 | Vidur | VD | VD-001 |
 | Tulika AI | TA | TA-001 |
 | Shared (two or more projects) | SH | SH-001 |

@@ -40,10 +40,34 @@ EditKaro's.
 | EK-012 | [B-roll beyond YouTube: GIFs from anywhere, other video sites](tasks/done/012-beyond-youtube/task.md) | default | done (17 Dec) |
 | EK-013 | [A README you can see](tasks/done/013-visual-readme/task.md) | docs | done (17 Dec); README work needs no task from now on |
 | EK-014 | [EditKaro's material on another drive](tasks/done/014-links-to-another-drive/task.md) | bug fix | done (17 Dec, 2.1.1) |
+| EK-015 | [A thumbnail, titles and a description that earn the click](../Gravity/tasks/pending/001-thumbnails-titles-descriptions/task.md) | feature | moved (24 Dec 2026): it became its own project, [Gravity](../Gravity/), as GR-001 |
+| EK-016 | [The graphics card everywhere, and a faster full edit](tasks/done/016-graphics-card-everywhere/task.md) | feature (speed) | done (24 Dec 2026, all four phases) |
+| EK-017 | [A B-roll search that is faster and keeps going when YouTube refuses](tasks/done/017-broll-search-fast-and-steady/task.md) | feature (speed) | done (24 Dec 2026, both phases) |
+| EK-018 | [The library gives its best: better quality first, and the right person](tasks/done/018-library-best-quality-right-person/task.md) | feature | done (24 Dec 2026) |
+| EK-019 | [What a film review taught: EditKaro's defaults](tasks/done/019-lessons-from-a-film-review/task.md) | default | done (24 Dec 2026, both phases) |
+| EK-020 | [Fixes from a film review edit](tasks/done/020-fixes-from-a-film-review/task.md) | bug fix | done (24 Dec 2026, both phases) |
+| EK-021 | [Story order: arrange a video by topic, with a trailer-style opening](tasks/done/021-order-by-topic/task.md) | feature (optional) | done (24 Dec 2026) |
 
 EK-001 to EK-007 came from the owner's review of a benchmark re-edit (15 Dec 2026). EK-008 and EK-009 were Claude's
 ideas, approved by the owner. EK-010 to EK-012 were the owner's ideas of 16 Dec 2026, built in phases, one window
-each. EK-013 was his idea of 17 Dec 2026, before a release.
+each. EK-013 was his idea of 17 Dec 2026, before a release. EK-015 is his idea of 23 Dec 2026, the first task written
+here. EK-016 to EK-021 came from his full edit of a film review (22-23 Dec 2026): his asks, and what
+EditKaro noted for itself during that edit.
+
+## Build order (EK-016 to EK-021)
+
+One fresh window per line, opened in the EditKaro folder, on `develop`:
+1. EK-016 phase 1 (the stopwatch: it proves every later gain): done, 23 Dec 2026
+2. EK-020 phase 1 (fixes; no card needed): done, 23 Dec 2026
+3. EK-018 (the library): done, 24 Dec 2026
+4. EK-019 phase 1 (the picture), then phase 2 (the words): done, 24 Dec 2026
+5. EK-017 phase 1 (the search keeps going), then phase 2 (fewer downloads): done, 24 Dec 2026
+6. EK-016 phases 2, 3, 4 (on the computer with the card that edits the videos; measured there): done, 24 Dec 2026
+7. EK-021 (Story order): done, 24 Dec 2026, before 6
+8. EK-020 phase 2 (Resolve and the helpers): done, 24 Dec 2026, before 6 and 7 (the graphics card was in use)
+
+Checks "on a copy of the last project" need that project and the B-roll library, which live only on the computer that
+made the edit: elsewhere, build with the unit tests and leave that check as an open box in the Result.
 
 ## Shared tasks
 
