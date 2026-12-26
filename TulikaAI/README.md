@@ -3,10 +3,12 @@
 **Videos made from nothing.** Give it a topic, a brand's website, a comic, or a story with a design, and it makes the
 video: researched, written, voiced, drawn and put together. *Tulika* is Hindi for an artist's brush.
 
-- **State:** planned in detail; **the build starts next** (26 Dec 2026), mainly on the owner's Windows computer.
+- **State:** the research is done (TA-001, 26 Dec 2026). **The plan is being talked through before anything is built**; the
+  work happens mainly on the owner's Windows computer.
   Only the AI scenes need more than that: a graphics card rented for a few hours per video, from Phase 3.
 - **The vision, in the owner's words (26 Dec 2026):** an AI filmmaker. "I will give it the idea about my filmmaking, and
-  it will just make my idea and make the video out of it." Before anything is built, it learns: TA-001.
+  it will just make my idea and make the video out of it." It learned first (TA-001), and one rule is
+  fixed: the story is written first, the owner approves it, and only then is any picture made.
 - **Code:** [github.com/allthingsaman/TulikaAI](https://github.com/allthingsaman/TulikaAI): the plan, and Phase 0's
   tests with their results and two short test films.
 - **The plan there is a cleaned copy.** The full one, with its research notes, stays with the owner, because it names
@@ -55,7 +57,7 @@ task here (TA-001 onwards), split into one window per piece.
 
 | ID | Task | Kind | Status |
 |---|---|---|---|
-| TA-001 | [Learn first: research AI filmmaking before anything is built](tasks/pending/001-research-ai-filmmaking/task.md) | research | building (approved 26 Dec 2026) |
+| TA-001 | [Learn first: research AI filmmaking before anything is built](tasks/done/001-research-ai-filmmaking/task.md) | research | done (26 Dec 2026) |
 
 ## Shared tasks
 

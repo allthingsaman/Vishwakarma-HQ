@@ -1,7 +1,7 @@
 # Spec TA-001: Learn first: research AI filmmaking before anything is built
 
 - **Written:** 2026-12-26
-- **Research last checked:** 2026-12-26 (only a first look; this whole task is the research)
+- **Research last checked:** 2026-12-26 (the whole task, done that evening)
 - **Code:** `TulikaAI` (github.com/allthingsaman/TulikaAI), on `develop`. Only docs and small trial files.
 
 Read [task.md](task.md) first: it says what is wanted. This spec says how.
@@ -143,3 +143,15 @@ Rules for every part:
   two-page file is the cure); names slipping into public files (the name list and the search).
 
 ## Changes while building
+- It ran in a window opened in the EditKaro folder, not in TulikaAI. All files went to TulikaAI; nothing changed in EditKaro.
+- The full reports can't be committed, because `private/` is ignored on purpose. After each part the public files were
+  committed and the reports saved on the disk.
+- Two more public files than planned: `docs/knowledge/what-exists.md` (part 1 without names) and
+  `docs/knowledge/earning-from-ai-videos.md` (its own page, easier to find than inside the one on AI films).
+- Part 4 also used two helpers: one for the research, one for the trial. The internet dropped once and both were restarted.
+- The name list got a second file, `private/names-ok-in-public.txt`: news sites, studios and services Tulika may itself
+  use, so the search shows only real slips.
+- The November plan ruled one voice model out because its makers ask for 9.2 GB. A compressed copy already runs on the
+  4 GB card, so that choice was turned around.
+- This spec dated the renaming of YouTube's rule on "inauthentic content" to July 2026. It was renamed in July 2025; the
+  page was rewritten in July 2026.

@@ -1,6 +1,6 @@
 # TA-001: Learn first: research AI filmmaking before anything is built
 
-- **Status:** building (approved 26 Dec 2026)
+- **Status:** done (26 Dec 2026)
 - **Project:** TulikaAI (its last part also says how EditKaro and Tulika AI will work together)
 - **Kind:** research (no app code; knowledge files and a plan come out of it)
 - **Size:** big (five parts; one window can run them one after another, with a helper for each part)
@@ -73,3 +73,35 @@ sits next to it until you choose.
 - Nothing changes in EditKaro.
 
 ## Result
+Done on 26 December 2026, in one evening (TulikaAI commits b00ebec, 9baf2a3, 9e5ca64, b438fe7 and d75cda8, on `develop`,
+not pushed). No program was installed, no account was made, no money was spent.
+
+**What exists now**
+- Five full reports, the plan and the two-page `READ-ME-FIRST.md` in `TulikaAI/private/research/` (on the owner's
+  computer only: they name other tools and people).
+- Public, in TulikaAI: the filmmaking playbook (90 rules, 13 of them marked as our own starting points), the earning
+  rules (27 checks with the platforms' own pages), five knowledge pages, and `docs/research.md` with the choices.
+- One measured trial, `phase0/3d-test`: a 10-second 3D shot made only by code, with sound. It renders in 31 seconds on the
+  laptop's NVIDIA card and in 10 minutes on the built-in graphics, the same file every run.
+
+**What it says, in five lines**
+- Many tools do parts of the vision, none does all of it. Tulika can be better as the director, not as the camera.
+- Story first is right for the film, for the money, and for the platforms' rules.
+- AI videos may earn. Mass-made ones may not. Only the platform's review decides.
+- The blueprint idea holds for one shot. The same character across many shots is not proven by anyone.
+- The laptop can make a short film in a drawn look at no cost. AI video needs a rented card or a paid service.
+
+**The checks**
+- `git check-ignore` shows every private file is ignored. A search of the 24 new public files for 270 names that must
+  stay private found none.
+- A fresh helper that saw none of the work read the plan and the two-page file. It found 11 claims that were too strong or
+  differed from the reports, some without a source, and sentences that were hard to follow. They were corrected.
+
+**Not perfect**
+- Meta's own policy pages did not open, so the Instagram and Facebook checks rest on Meta's news posts.
+- Two big discussion sites were closed to the reader, so users' opinions come from fewer places.
+- Some facts were seen only in search results. The reports mark them.
+- Nobody has listened to the trial's sound yet.
+
+**Waiting for the owner:** the seven questions in `READ-ME-FIRST.md`. TA-002 to TA-004 are only suggested. They are written
+after we have talked.
