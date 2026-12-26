@@ -59,4 +59,7 @@ One setting, `scout.repos.on: false`, or `/watches off repos` in the chat, turns
   project's `develop`). It collects through the day and judges from 3 to 6 AM. Nothing is sent yet.
 - **Not met yet:** "at least 3 of every 4 useful ones found": 5 of 11 on repos the judge had never seen (3 of 167 wrongly
   sent). The higher bar and the Sunday list came out of that.
-- **Next:** read the log of the nights of 24, 25 and 26 December, then switch the messages on.
+- **26 December 2026:** the free model behind the judge was closed on 23 December, so nothing was judged for three nights. Vidur
+  1.24.2 has a new judge, one of Google's small free models. Its free calls are apart from the ones the memes use, so the
+  memes still lose nothing, but "no Gemini call" above no longer holds.
+- **Next:** read the log of the nights of 27, 28 and 29 December, then switch the messages on.

@@ -152,3 +152,9 @@ So the goal "3 of every 4 useful ones found" was not met in any single run. Each
   tested one.
 - **A fresh reviewer read the code** before the deploy and found seven weak spots (an outage that could empty the waiting
   list, a failed call taken for "gone", numbered points taken for a list of repos, and others). All are fixed, with tests.
+
+**A new judge, 26 December 2026** (Vidur 1.24.2, section 3.34 of `docs/building.md`): the free model was closed by its maker on 23
+December. Four free models were tried on the labelled repos. The two small Google ones sent nearly nothing at their own
+setting; told to think longer, one of them sent 5 of the 43 deciding repos (the reviewers: three "send", one "maybe", one
+"no") and none of 125 ordinary ones. It is strict and misses useful ones, as the old judge did. Log only until its first
+nights are read.
