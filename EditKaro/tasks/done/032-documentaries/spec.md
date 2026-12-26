@@ -162,4 +162,19 @@ asset judge and the critic, `CHANGELOG.md`, `CLAUDE.md`.
 - **What code cannot do:** it cannot judge whether the history told is right.
 
 ## Changes while building
-<Empty until building. Each change: what, why, the source.>
+- **The maps are drawn in Python, not in a browser page.** Up to 100,000 points for ten seconds of picture: drawn once, larger than the frame, then only moved and
+  blended: 0.02 to 0.05 s a frame at 1080p, and no Node.js needed.
+- **One packed file (45 MB) read in place,** not one small file for each state. The ground's coarse land file (50m) isn't needed.
+- **Old borders: Cliopatria v0.2.2** (CC BY 4.0; 13,246 shapes of 1,644 states, to 2024): https://github.com/Seshat-Global-History-Databank/cliopatria,
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11822181/, https://zenodo.org/records/13363121. Its edges are rough at the coast: cut at Natural Earth's coast.
+- **From 1947 on no border of that file** (it would draw today's disputes as they are held); a map of today comes from Natural Earth's file for India's point of view only:
+  https://www.naturalearthdata.com/about/disputed-boundaries-policy/, https://spatialthoughts.com/2025/10/13/world-map-qgis/.
+- **maps.json is written by Claude in the main window before the planner,** not by the planner: a map needs web pages opened and pictures looked at.
+- **A year is never given to a legend.** "Janapada of Kuru" is in the borders file (600 to 405 BC), but when the war was is disputed: the trial uses today's map.
+- **The law behind the outline:** publishing a map of India that doesn't match the Survey of India's: up to six months or a fine (Criminal Law Amendment Act 1961, section 2,
+  as changed in 1990): https://www.mahapolice.gov.in/uploads/acts_rules/TheCriminalLawAmendmentAct,1961.pdf,
+  https://www.mondaq.com/india/publishing/812872/maps-in-publications-permissions-restrictions-and-legal-consequences. No official outline as a file for programs
+  was found, so his one look stays.
+- **Museums (26 Dec 2026):** The Met's search is `/v1.1/search` now; the Rijksmuseum needs no key since 2025 (data.rijksmuseum.nl); Wikimedia Commons gives only certain
+  widths (1280, 1920, 3840). The search takes small copies; only the chosen picture is fetched big.
+- **A map too short for its years** is told at `broll --check` (seen in the trial: 4 seconds for 3 years).

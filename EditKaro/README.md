@@ -57,7 +57,7 @@ EditKaro's.
 | EK-029 | [Two recordings at once: tutorials and podcasts](tasks/done/029-tutorial-and-podcast/task.md) | feature | done (26 Dec 2026, all three phases; his own two recordings and the check in DaVinci Resolve wait for the owner) |
 | EK-030 | [A live stream becomes a YouTube video](tasks/done/030-stream-to-youtube-video/task.md) | feature | done (26 Dec 2026) |
 | EK-031 | [Four fixes from the owner's review](tasks/done/031-four-fixes-from-the-review/task.md) | fix | done (26 Dec 2026) |
-| EK-032 | [Documentaries (your voice, and the pictures tell the story)](tasks/pending/032-documentaries/task.md) | feature | approved, building (4 phases) |
+| EK-032 | [Documentaries (your voice, and the pictures tell the story)](tasks/done/032-documentaries/task.md) | feature | done (26 Dec 2026) |
 | EK-033 | [Unclear words: you listen once, and it is right everywhere](tasks/done/033-unclear-words/task.md) | feature | done (26 Dec 2026) |
 | EK-034 | [The list of a long stream in about half the time](tasks/done/034-long-streams-faster/task.md) | feature (speed) | done (26 Dec 2026) |
 | EK-035 | [EditKaro learns when you change who is on screen](tasks/done/035-learn-view-changes/task.md) | feature | done (26 Dec 2026) |
