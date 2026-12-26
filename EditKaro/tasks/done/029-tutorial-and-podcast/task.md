@@ -73,7 +73,7 @@ EditKaro's full tests pass (1,672, 1 skipped, none failed, 512 s), with 69 new o
 - The tutorial tried here is 53 seconds long, not 5 minutes: that is how long the sample is.
 - The podcast was tried in English only.
 - A private word the text reader can't read is not found, so look at your screen on the storyboard too.
-- A recording in several parts can't be paired yet.
+- A recording in several parts can't be paired yet (since EK-036 it can).
 - When you change a view yourself in Resolve, "learn from my edit" doesn't see it yet.
 
 **To check:** [ ] the two finished videos and the storyboards in `D:/EditKaro/review-26-dec/3-tutorial-and-podcast/`; [ ] your own two recordings, a tutorial

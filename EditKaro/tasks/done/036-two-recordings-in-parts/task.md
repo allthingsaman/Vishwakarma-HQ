@@ -45,3 +45,27 @@ Three cameras at the same time. Two recordings without any sound in one of them 
 pictures while its sound went on: the sound can't show that.
 
 ## Result
+Built in three phases. Say "these belong together: <camera 1>, <camera 2> and <screen 1>, <screen 2>".
+- Tried on EditKaro's own sample (real speech, 92 seconds), cut by ffmpeg into parts, the second recording dull, softer and with noise:
+  - 2 camera files and 3 screen files, a clock 0.02 % off: every stretch within 3.3 thousandths of a second at its start and its end (one picture is 33).
+  - The camera stopped for 15 seconds while he talked on, a paused screen, a paused camera: found by itself, most stretches within 2.7 thousandths of a second,
+    the worst 18.7 (up to 21 of that is how ffmpeg cut the test file's sound: still inside one picture). 11 seconds of talk heard where the camera was off.
+  - The place of a pause: within 0.04 seconds, or, in 2 seconds of silence, the unsure stretch it names holds the real place.
+  - Another recording, and two files that lie 9 seconds over each other: refused, not guessed.
+- How long: an hour for each side without a pause 36 seconds as before and 16 more for the new look (a busy computer); an hour with a pause 50 seconds.
+- Tried on made-up talk, from the files to the saved video, read back picture by picture: two camera and three screen files; the camera off for 18 seconds; one
+  pause on either side. Every picture that can be read is the right one of the right file, and what is private in the second screen file is blurred too.
+- One file for each side gives the same project, cut and tracks as before (a test keeps today's result).
+- A file of another day, a silent one, one that lost pictures here and there: refused by name with the reason.
+- Research page: `docs/research.md`, the last section.
+
+Done when: every box is met by tests with made-up recordings. Not tried: his own recordings, and DaVinci Resolve (the files for it were read back only).
+
+**Decided for him while he was away** (say it, and it changes):
+- Nothing at all is made when the order is wrong (he gets the right command).
+- What the screen recorded before the camera started and after it stopped is left out, and said, with the line that keeps it.
+- Two seconds of talk or more without a camera: in the video by itself. Less: left out and said.
+- "Leave E2 visible" is asked again when other files come in: E2 may be another thing then, and what is seen once is seen for good.
+- One file each and the screen's sound chosen while the screen was not running: as before there is no sound there, but now it warns. **I would change this**:
+  his first words are lost when the screen's microphone is the clearer one and he started the screen later. The part that fills such a hole is built
+  (`inparts.voices`); using it for one file each changes something that works, so it needs his yes.

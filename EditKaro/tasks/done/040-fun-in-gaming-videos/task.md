@@ -51,4 +51,29 @@ Memes in film reviews (they follow their own style card). Making new memes with 
 ([EK-037](../../done/037-style-of-other-kinds/task.md)): both use the same look at the videos.
 
 ## Result
-<Filled when done: what was built, where, and what to check.>
+Built on 26 December 2026, on `develop` (e3b57b3 to 6b24eda), in four phases. Tried on a real stream of yours, from the link to a saved video.
+
+1. **First it learned.** Eight videos of popular Hindi gaming channels were watched second by second: how many memes, jokes, sounds and large faces a minute, and on
+   which second. The numbers and eleven rules are in EditKaro's `docs/knowledge/gaming.md`, "The fun".
+2. **The fun** (`fun.py`, polish.json `"fun"`): memes, written jokes, his words one by one, emojis, a grey frozen picture, a cut to black, sounds. A meme that fills the picture or
+   talks **stops the game while it plays,** so it never covers a word.
+3. **A shelf** of 115 things on this computer (`python run.py fun`), each with its source and with what is said in it. Your own folder comes first (settings `"fun_folder"`).
+4. **10 to 15 minutes** when you name no length (`stream`, `--to 10-15`), never more.
+5. **A stranger watches it** (the `editkaro-viewer` helper): it never saw the plan, says where it would leave and which joke doesn't land. At most two rounds.
+
+**The trial:** 1 h 36 min of stream became **11 min 44 s**: a black-and-white teaser with "COMING UP" (10 seconds), your TV beep, 20 scenes in the order they happened, 15 funny
+things (1.3 a minute), your face large six times, "Attempt 2" and "Attempt 4", and a running joke that turns around at the very end.
+- The stranger gave it 6.0, then 6.5 of 10. What it asked for the second time is done too (four quiet stretches out, two jokes moved, another last line); nobody rated it after that.
+- The quality check: nothing to fix. Loudness -14.2, the memes about as loud as your voice.
+
+**Decided for him while he was away** (say it, and it changes):
+- No fun in the teaser: none of the eight videos did that.
+- Up to 0.8 memes a minute, more than in the eight videos (0.3 at most), because you want it as funny as it can be.
+- No meme with a politician, a child, religion or a tragedy, none with another site's mark on it.
+- The memes come from films and shows: a claim on YouTube is possible. Every one is in `polish/fun-credits.md` with its source, and each can be taken out alone.
+- Your logo is not in the trial: it would cover the game's stars at the top right.
+- Not built: showing a fail again slower (none of the eight did it), and a warning about songs (YouTube has already silenced them in your streams).
+
+**Tests:** `tests/test_fun.py`, new ones in `test_face_moves.py`, `test_gaming_views.py`, `test_gaming_cut.py`.
+
+**To check:** [ ] watch the trial. Which joke is not yours? Say "without U7", or "never this one again".

@@ -152,3 +152,17 @@ One commit after every numbered step. One phase per window.
 - Resolve has only been checked by reading the files back; the owner's look is needed.
 
 ## Changes while building
+- Research repeated on 26 Dec 2026, nothing better found. Looked at: a new small package that lines up whole files, one shift each
+  (https://pypi.org/project/polysync/, https://github.com/jianshuo/polysync), one for many cameras by their sound
+  (https://github.com/mprib/caliscope/discussions/496), a method for many recordings of one event
+  (https://ccrma.stanford.edu/~njb/research/icassp2012-multicamera.pdf), and how editors do it file by file
+  (community.adobe.com, topic 1421194). None finds a pause inside a file. No new package.
+- `views.json`, `private.json` and `talk.npz` count all files of a side one after another, each from an even second, not in recording time: then his answers
+  survive a moved passage.
+- The code is in two files of its own, `lineup.py` (finding places) and `inparts.py` (the project), not in `alongside.py`.
+- Two files that share half a second or less meet in the middle (a recorder that starts the next file early); the spec said one picture.
+- A stretch needs 12 seconds of sound that agrees; only at a file's edge, beside a known neighbour, 2.5 seconds. Three seconds of a wrong place can sound alike.
+- A paused camera: the screen's stretch covers the whole unsure bit, so no word is lost there. A paused screen: the unsure bit shows the camera, as the spec says.
+- A few seconds after a pause at the end of a file (under 12) are told, not lined up by themselves; one moment then sets them.
+- Three extra answers: `--by-itself`, `--keep`, and the right order for either side.
+- A cut that was made for other parts is kept aside (`cut.before-pair-....json`), not used.

@@ -87,7 +87,7 @@ itself. No model that finds the speaker fits (see phase 3).
   the start, the middle and the end are then checked sample by sample. Three places alone could agree by chance when a sentence is said twice.
 - **The camera decides the cut, also when the screen has the better sound.** The plan said "the main file (the best microphone)". The sound can come from
   the second recording by itself (6 dB clearer), so the cut and the reader still look at his face.
-- **One file each.** A recording in several parts can't be paired yet; it says so.
+- **One file each.** A recording in several parts can't be paired yet (since EK-036 it can); it says so.
 
 **Phase 2 (25 Dec 2026)**
 - **Private things are blurred by themselves,** and the storyboard lists them ("leave E2 visible"). The plan was to ask before the blur; but a
