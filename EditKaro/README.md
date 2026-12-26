@@ -6,7 +6,7 @@ creator checks and exports it. Made for creators who talk to the camera, in Hind
 
 - **Code:** [github.com/allthingsaman/EditKaro](https://github.com/allthingsaman/EditKaro) (its README, user guide and
   `CHANGELOG.md`)
-- **State:** complete (2.3.0, 26 Dec 2026, the first big release: EK-022 to EK-031 and the demo video, on `main` and tagged). EK-032 to EK-039 are written (26 Dec) and wait for his yes.
+- **State:** complete (2.3.0, 26 Dec 2026, the first big release: EK-022 to EK-031 and the demo video, on `main` and tagged). EK-032 to EK-038 are written (26 Dec) and wait for his word to start; EK-039 is on hold.
 - **Building a task:** a fresh Claude window opened inside the `EditKaro` folder (its skills load only there), on the
   `develop` branch. How EditKaro tests and releases: its own `CLAUDE.md`.
 - **Rules for its tasks:** tests use made-up examples (Ramayan ones), never a real video's lines. Never name the
@@ -64,7 +64,7 @@ EditKaro's.
 | EK-036 | [Two recordings at once, when one of them comes in parts](tasks/pending/036-two-recordings-in-parts/task.md) | feature | waiting for yes (3 phases) |
 | EK-037 | [Learn how gaming and podcast channels you like edit](tasks/pending/037-style-of-other-kinds/task.md) | feature | waiting for yes (3 phases) |
 | EK-038 | [Every make of graphics card](tasks/pending/038-every-graphics-card/task.md) | feature | waiting for yes (4 phases) |
-| EK-039 | [EditKaro as its own app on the desktop](tasks/pending/039-desktop-app/task.md) | feature | waiting for yes (4 phases, about 6 windows) |
+| EK-039 | [EditKaro as its own app on the desktop](tasks/pending/039-desktop-app/task.md) | feature | on hold (26 Dec 2026, his word) |
 
 EK-001 to EK-007 came from the owner's review of a benchmark re-edit (15 Dec 2026). EK-008 and EK-009 were Claude's
 ideas, approved by the owner. EK-010 to EK-012 were the owner's ideas of 16 Dec 2026, built in phases, one window
@@ -86,9 +86,11 @@ The order: what helps his next videos first, the big ones after it.
 | 3 | EK-035, who is on screen | nothing now; one real edit of his later proves it |
 | 4 | EK-036, recordings in parts | nothing now; 3 minutes of a real recording in parts later |
 | 5 | EK-032, documentaries | a voice recording of 3 to 5 minutes; without it a free one is used |
-| 6 | EK-037, the style of other kinds | 2 or 3 links for gaming and for podcasts; without them everything but the last step |
-| 7 | EK-038, every graphics card | his yes to one download (0.55 to 1.6 GB) for phase 3 |
-| 8 | EK-039, the desktop app, phase 1 only | his yes to shape 1 (EditKaro's window beside the Claude app); phases 2 to 4 are windows of their own |
+| 6 | EK-037, the style of other kinds | nothing for gaming (the channels he named on 25 Dec are used); 2 or 3 podcast links if he wants a podcast card |
+| 7 | EK-038, every graphics card | nothing: he allowed the download (up to 1.6 GB) on 26 Dec 2026 |
+| - | EK-039, the desktop app | on hold (26 Dec 2026), not part of this run |
+
+After EK-038: videos of 10 to 15 minutes from his live streams, made with the new version (he gives the links; use of EditKaro, not a task).
 
 All of it is more than one night. A night ends after a finished task or phase, never in the middle of one.
 

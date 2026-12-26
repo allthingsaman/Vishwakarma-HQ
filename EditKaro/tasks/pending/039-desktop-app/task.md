@@ -1,11 +1,11 @@
 # EK-039: EditKaro as its own app on the desktop
 
-- **Status:** waiting for yes
+- **Status:** on hold (26 Dec 2026, the owner: "we are going to hold that")
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** big (four phases, about six windows in all; **not one night**. Phase 1 is one window and useful by itself)
 - **Asked:** 25 Dec 2026: "first, we will build all the essential feature"; they are built now
-- **Approved:** not yet
+- **Approved:** not yet. On hold because an app may not use a Claude plan by itself; he thinks about another way first
 - **Spec:** [spec.md](spec.md)
 
 ## What you want
