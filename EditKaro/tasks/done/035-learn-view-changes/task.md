@@ -1,6 +1,6 @@
 # EK-035: EditKaro learns when you change who is on screen
 
-- **Status:** approved, building
+- **Status:** done, 26 Dec 2026 (on `develop`)
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** medium (two phases, one window for both when all goes well)
@@ -57,4 +57,31 @@ Learning from your clicks on the storyboard (that is kept already). Changing an 
 Pictures you move by hand from one place to another inside a clip: Resolve doesn't tell its scripts about them.
 
 ## Result
-<Filled when done: what was built, where, and what to check.>
+Built on 26 December 2026 (branch `ek-035`).
+
+1. **"Learn from my edit" has a new part: "Who is on screen (you changed 5 places)".** Each change once, with its time in your finished video and EditKaro's reason.
+2. **From a change to a rule:** nothing from one change; the third place or the second video gives one question in plain words; after your yes the next video of that kind
+   follows it by itself and its storyboard names the rule.
+3. **Checked with made-up edits,** because no edit of yours with changed views exists yet: 29 cases whose changes are known (a gaming video, a tutorial, a podcast; clips switched
+   off, deleted, trimmed, moved; a cut in between; an opening that shows a moment twice; EditKaro's own timeline missing). Each told once, nothing else told. The whole way was
+   tested with one gaming rule (no large face for a smile) and one podcast rule (not both side by side when both laugh).
+4. **Checked on a copy of your 10-minute stream video:** unchanged = nothing told. With 4 changes made by a script and 21 seconds cut out: exactly those 4, at the right times. 0.4 seconds.
+5. **The rest of `learn` gives the same result as before** (all its old tests pass unchanged).
+
+**Not perfect:** a picture you move by hand inside a clip (keyframes) and a compound clip can't be read, Resolve doesn't give them to a script. `learn` can't know that a word like
+"smile" was wrong in the first place: it repeats EditKaro's own reason.
+
+**To check (docs/test.md, "EK-035"):** [ ] a gaming edit where you changed three or more large faces; [ ] a tutorial or a podcast where you showed the other one; is every line true, is one
+missing? [ ] the first offer, and the next video after your yes.
+
+**Decided for you while you were away** (say it, and it changes):
+- A difference under half a second is no change (your face longer or shorter: 0.4 s).
+- What you had asked for yourself teaches nothing when you take it out again: it was one place, not your taste.
+- A blurred private place you uncover is a warning, never a rule.
+- "Sita is shown while listening" instead of "she": EditKaro doesn't guess who is a she.
+- A rule against smiles also holds against Claude: `polish --check` refuses a large face there. Only your own click goes over it.
+- "Large" (your face big in the middle, at most twice) stays where Claude chose it, also when a rule says "always jump": it is for the strongest moment.
+- The corner you like is taken wherever it is mostly free. Where you work there, you sit somewhere else, as before.
+- Dry lines, "a moment nobody measured", "both more often" and "my face more often while I work" are written rules only ("Claude will watch for it"): code can't find those moments by itself.
+
+EditKaro's full tests pass with it joined into `develop` (commit 659b75a; 1,874 tests, 1 skipped, none failed).

@@ -123,4 +123,24 @@ skills `edit-video`, `full-edit` and `polish`, `CHANGELOG.md`, `CLAUDE.md`.
 - **Honest limit:** without a real edit of his, "it works" means "on made-up edits".
 
 ## Changes while building
-<Empty until building. Each change: what, why, the source.>
+**Step 0:** the facts still hold. A script still can't read moving values. `~/.cache/editkaro/resolve-snapshots` is empty: no real saved edit.
+
+**1. Seen and told**
+- What is compared is what a viewer sees in the recording's own time, not clips one by one: he can switch off, delete or cover, it is the same change.
+- The clips are known by their file, not by their track. The second recording's times are read from the tracks EditKaro laid, not from "shift" and "speed": so it also works with
+  several files for a side (EK-036).
+- `resolve_save.lua` got one line after all: a clip without a file is marked `nested`, so a compound clip is recognised, whatever it is called.
+- More kinds than planned: his face at another place or size on the screen, and a moment changed only in the opening. Both are told, neither is learned.
+- A view beside a changed one is not told a second time. A view only made longer teaches "views stay longer" only when it was under 6 seconds.
+- Without EditKaro's timeline in the project, `plan_items` now reads the switched-off clips and the crop from `edit.json`.
+- Found on the way: the black-and-white copies of the teaser were told as "yours: B-roll" (mended).
+
+**2. Offered and followed**
+- The column is called `follows`, not "set" (a word SQL keeps for itself). `library.db` is version 12: `findings.detail`, `findings.value`, `rules.detail`, `rules.follows`; a copy of
+  the file is made first, as for every new version. **Another branch that also makes version 12 must take 13.**
+- Reach: always the kind of video, also from one video (the spec said this project only). A rule for one finished video would help nobody: the task wants the next one to follow.
+- A rule counts only for videos begun after it was made. So a rule never changes a video he already has, also when it is built again.
+- The seconds in a rule are the middle one of his, inside limits (his face 1 to 4 s, a view 3 to 8 s, the corner 20 to 50 % of the height).
+- Opposites: more than a third as often the other way = no offer.
+- When he takes a change back in Resolve and learns again, that finding stops counting.
+- Other words for a rule later (`--change`) drop the part code follows, unless they name a number; `learn` says so.
