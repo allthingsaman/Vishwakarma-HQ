@@ -48,7 +48,7 @@ is from, so it is easy to swap.
 
 ## Not in this task
 Memes in film reviews (they follow their own style card). Making new memes with an AI picture model. The numbers of a style card for gaming
-([EK-037](../037-style-of-other-kinds/task.md)): both use the same look at the videos.
+([EK-037](../../done/037-style-of-other-kinds/task.md)): both use the same look at the videos.
 
 ## Result
 <Filled when done: what was built, where, and what to check.>

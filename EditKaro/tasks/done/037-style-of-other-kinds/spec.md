@@ -136,3 +136,16 @@ two new kinds), the polish and full-edit skills (one line), `data/editing-playbo
 - YouTube may ask for a login: the rules in `CLAUDE.md` for that.
 
 ## Changes while building
+- **`stylecard.number(...)` became `stylekinds.in_use(...)`:** one small dictionary of the lines in use for this video, handed on as `look`; empty = today's numbers. One place decides who
+  wins, not each number for itself. The table is in `stylekinds.py`, the measuring in `gamestyle.py`, the side by side in `stylecompare.py`.
+- **How many examples:** "how often" needs 2 videos and 20 minutes, "how large / how long / which" 2 videos and 20 examples; the closer game at least 5 seen.
+- **A yes counts only for videos begun after it** (as with his rules, EK-035), else an old edit would change its look at the next build. One video: project.json `"style_by_kind": true` / `false`.
+- **Not measured, and said so:** the editor's sounds, slow zooms, zooms of the game alone: code can't tell them from the game's own. Cuts, black and white, "leaned in", whether the picture or only the
+  webcam grew: told under the table, they change nothing.
+- **The number he said yes to is kept beside the measured one:** measuring again never changes an edit.
+- **"How often" is a limit for the whole video,** and the old limit in one minute stays: he laughs when it is funny, not on a clock.
+- **His own rules (EK-035) win line by line:** a rule about how long his face stays or about a movement takes that line of the card out for the video.
+- **No new model or package.** Step 0, 26 Dec 2026: the face finder in use reads faces from about 10 to 300 pixels (https://huggingface.co/opencv/face_detection_yunet), a newer copy
+  (https://huggingface.co/pollen-robotics/face_detection_yunet_2026may) shows no better accuracy; one scale between two pictures: `estimateAffinePartial2D`, as OpenCV's forum recommends
+  (https://forum.opencv.org/t/measure-pan-rotate-and-resize-between-frames/16149).
+- **The movements are laid against EditKaro's own curves,** so a measured number can be used as it is.
