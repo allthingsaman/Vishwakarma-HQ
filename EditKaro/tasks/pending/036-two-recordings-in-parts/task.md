@@ -1,11 +1,11 @@
 # EK-036: Two recordings at once, when one of them comes in parts
 
-- **Status:** waiting for yes
+- **Status:** approved, building
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** big (three phases, one window each)
 - **Asked:** 26 Dec 2026, in the list of what to improve before and after 2.3.0
-- **Approved:** not yet
+- **Approved:** 26 Dec 2026: "Start the night: build all the tasks, then my stream videos"
 - **Spec:** [spec.md](spec.md)
 
 ## What you want

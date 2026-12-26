@@ -1,11 +1,11 @@
 # EK-032: Documentaries (your voice, and the pictures tell the story)
 
-- **Status:** waiting for yes
+- **Status:** approved, building
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** big (four phases, one window each, and a trial of 3 to 5 minutes)
 - **Asked:** 26 Dec 2026
-- **Approved:** not yet
+- **Approved:** 26 Dec 2026: "Start the night: build all the tasks, then my stream videos"
 - **Spec:** [spec.md](spec.md)
 
 ## What you want

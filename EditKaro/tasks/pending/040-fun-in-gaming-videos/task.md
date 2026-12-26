@@ -1,11 +1,11 @@
 # EK-040: Gaming videos that are fun (teaser, beep, memes, emojis, sounds)
 
-- **Status:** waiting for yes
+- **Status:** approved, building
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** big (four phases: learn, collect, place, check)
 - **Asked:** 26 Dec 2026, before the first list of streams becomes videos
-- **Approved:** not yet
+- **Approved:** 26 Dec 2026: "Start the night: build all the tasks, then my stream videos"
 - **Spec:** [spec.md](spec.md)
 
 ## What you want

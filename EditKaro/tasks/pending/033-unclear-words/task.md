@@ -1,11 +1,11 @@
 # EK-033: Unclear words: you listen once, and it is right everywhere
 
-- **Status:** waiting for yes
+- **Status:** approved, building
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** medium (two phases, one window for both when all goes well)
 - **Asked:** 26 Dec 2026, when you asked what could still be better. This is one of Claude's proposals
-- **Approved:** not yet
+- **Approved:** 26 Dec 2026: "Start the night: build all the tasks, then my stream videos"
 - **Spec:** [spec.md](spec.md)
 
 ## What you want

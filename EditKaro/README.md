@@ -6,7 +6,7 @@ creator checks and exports it. Made for creators who talk to the camera, in Hind
 
 - **Code:** [github.com/allthingsaman/EditKaro](https://github.com/allthingsaman/EditKaro) (its README, user guide and
   `CHANGELOG.md`)
-- **State:** complete (2.3.0, 26 Dec 2026, the first big release: EK-022 to EK-031 and the demo video, on `main` and tagged). EK-032 to EK-038 and EK-040 are written (26 Dec) and wait for his word to start; EK-039 is on hold.
+- **State:** complete (2.3.0, 26 Dec 2026, the first big release: EK-022 to EK-031 and the demo video, on `main` and tagged). EK-032 to EK-038 and EK-040 were approved on 26 Dec 2026 and are being built; EK-039 is on hold.
 - **Building a task:** a fresh Claude window opened inside the `EditKaro` folder (its skills load only there), on the
   `develop` branch. How EditKaro tests and releases: its own `CLAUDE.md`.
 - **Rules for its tasks:** tests use made-up examples (Ramayan ones), never a real video's lines. Never name the
@@ -57,15 +57,15 @@ EditKaro's.
 | EK-029 | [Two recordings at once: tutorials and podcasts](tasks/done/029-tutorial-and-podcast/task.md) | feature | done (26 Dec 2026, all three phases; his own two recordings and the check in DaVinci Resolve wait for the owner) |
 | EK-030 | [A live stream becomes a YouTube video](tasks/done/030-stream-to-youtube-video/task.md) | feature | done (26 Dec 2026) |
 | EK-031 | [Four fixes from the owner's review](tasks/done/031-four-fixes-from-the-review/task.md) | fix | done (26 Dec 2026) |
-| EK-032 | [Documentaries (your voice, and the pictures tell the story)](tasks/pending/032-documentaries/task.md) | feature | waiting for yes (4 phases) |
-| EK-033 | [Unclear words: you listen once, and it is right everywhere](tasks/pending/033-unclear-words/task.md) | feature | waiting for yes (2 phases) |
-| EK-034 | [The list of a long stream in about half the time](tasks/pending/034-long-streams-faster/task.md) | feature (speed) | waiting for yes (3 phases; the look before the listening is his idea) |
-| EK-035 | [EditKaro learns when you change who is on screen](tasks/pending/035-learn-view-changes/task.md) | feature | waiting for yes (2 phases) |
-| EK-036 | [Two recordings at once, when one of them comes in parts](tasks/pending/036-two-recordings-in-parts/task.md) | feature | waiting for yes (3 phases) |
-| EK-037 | [Learn how gaming and podcast channels you like edit](tasks/pending/037-style-of-other-kinds/task.md) | feature | waiting for yes (3 phases) |
-| EK-038 | [Every make of graphics card](tasks/pending/038-every-graphics-card/task.md) | feature | waiting for yes (4 phases) |
+| EK-032 | [Documentaries (your voice, and the pictures tell the story)](tasks/pending/032-documentaries/task.md) | feature | approved, building (4 phases) |
+| EK-033 | [Unclear words: you listen once, and it is right everywhere](tasks/pending/033-unclear-words/task.md) | feature | approved, building (2 phases) |
+| EK-034 | [The list of a long stream in about half the time](tasks/pending/034-long-streams-faster/task.md) | feature (speed) | approved, building (3 phases; the look before the listening is his idea) |
+| EK-035 | [EditKaro learns when you change who is on screen](tasks/pending/035-learn-view-changes/task.md) | feature | approved, building (2 phases) |
+| EK-036 | [Two recordings at once, when one of them comes in parts](tasks/pending/036-two-recordings-in-parts/task.md) | feature | approved, building (3 phases) |
+| EK-037 | [Learn how gaming and podcast channels you like edit](tasks/pending/037-style-of-other-kinds/task.md) | feature | approved, building (3 phases) |
+| EK-038 | [Every make of graphics card](tasks/pending/038-every-graphics-card/task.md) | feature | approved, building (4 phases) |
 | EK-039 | [EditKaro as its own app on the desktop](tasks/pending/039-desktop-app/task.md) | feature | on hold (26 Dec 2026, his word) |
-| EK-040 | [Gaming videos that are fun (teaser, beep, memes, emojis, sounds)](tasks/pending/040-fun-in-gaming-videos/task.md) | feature | waiting for yes (4 phases) |
+| EK-040 | [Gaming videos that are fun (teaser, beep, memes, emojis, sounds)](tasks/pending/040-fun-in-gaming-videos/task.md) | feature | approved, building (4 phases) |
 
 EK-001 to EK-007 came from the owner's review of a benchmark re-edit (15 Dec 2026). EK-008 and EK-009 were Claude's
 ideas, approved by the owner. EK-010 to EK-012 were the owner's ideas of 16 Dec 2026, built in phases, one window

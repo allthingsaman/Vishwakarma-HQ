@@ -1,11 +1,11 @@
 # EK-038: Every make of graphics card
 
-- **Status:** waiting for yes
+- **Status:** approved, building
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** big (four phases, one window each)
 - **Asked:** 25 Dec 2026 (the ideas list), again 26 Dec 2026
-- **Approved:** not yet
+- **Approved:** 26 Dec 2026: "Start the night: build all the tasks, then my stream videos"
 - **Spec:** [spec.md](spec.md)
 
 ## What you want

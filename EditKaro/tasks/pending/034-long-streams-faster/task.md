@@ -1,11 +1,11 @@
 # EK-034: The list of a long stream in about half the time
 
-- **Status:** waiting for yes
+- **Status:** approved, building
 - **Project:** EditKaro
 - **Kind:** feature (faster, nothing new to see)
 - **Size:** medium (three phases: the look before the listening, then measuring, then building; the last only when the numbers are good)
 - **Asked:** 26 Dec 2026, when you asked what could still be better. This is one of Claude's proposals
-- **Approved:** not yet
+- **Approved:** 26 Dec 2026: "Start the night: build all the tasks, then my stream videos"
 - **Spec:** [spec.md](spec.md)
 
 ## What you want
