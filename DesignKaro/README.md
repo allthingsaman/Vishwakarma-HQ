@@ -27,4 +27,4 @@ Work before December 2026 is recorded in DesignKaro's `CHANGELOG.md`.
 
 | ID | Task | Projects | Status |
 |---|---|---|---|
-| SH-001 | [The Vishwakarma website](../shared/tasks/pending/001-vishwakarma-website/task.md) | all six | approved (18 Dec 2026) |
+| SH-001 | [The Vishwakarma website](../shared/tasks/pending/001-vishwakarma-website/task.md) | all six | online since 26 Dec 2026: [its page on the website](https://allthingsaman.github.io/vishwakarma/designkaro.html) |

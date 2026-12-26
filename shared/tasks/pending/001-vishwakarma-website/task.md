@@ -1,6 +1,7 @@
 # SH-001: The Vishwakarma website
 
-- **Status:** building: phases 1, 2 and 3 done; the publish waits for your word
+- **Status:** online since 26 Dec 2026 at https://allthingsaman.github.io/vishwakarma/; done once a test message from Contact arrives (it needs your
+  Web3Forms key) and you have looked at it on your laptop and phone
 - **Project:** all six (ClipKaro, PostKaro, EditKaro, DesignKaro, Vidur, Tulika AI). The website shows them; it changes
   none of their code. It is a new repo of its own, designed and built with DesignKaro.
 - **Kind:** feature (a new website)
@@ -196,3 +197,16 @@ e-mail on the Contact page, which is meant to be there. GitHub Pages addresses c
 site's links use `/vishwakarma/`, so the repo is renamed to `vishwakarma` (small letters) before Pages is turned on.
 - Next, yours: rename the repo, make `main` from `develop` and make it the default branch, then turn on Pages
   (`main`, root). Then the live checks.
+
+**Online, 26 Dec 2026:** you renamed the repo to `vishwakarma`, made `main` from `develop` and turned on Pages. The
+site answers at https://allthingsaman.github.io/vishwakarma/ (`main` = `develop` = `9d2cba6`). Checks on the live site:
+- Every page answers, and all 102 files and links inside the site work; all 14 links out (GitHub) work. A wrong
+  address shows our own 404 page. `http` goes to `https`; files come compressed.
+- DesignKaro's `shots` on all nine pages: 0 FAIL, 1 WARN (R15 on Home, on purpose, as before).
+- Lighthouse: Home on a phone 99 (first view 1.8 s, 478 KB), on a laptop 100; ClipKaro on a phone 100. Accessibility
+  and SEO 100. Best practices 96 only because GitHub refused this laptop's version-number requests after the tests
+  had used up its hourly limit; the pages then show the build-day versions, as planned.
+- This repo's front page and each project's page here now link to the site.
+- Still open: the Web3Forms key and a test message (done-when 8), your look on laptop and phone (done-when 7).
+- Not on the site yet: Gravity, the seventh project since 24 Dec 2026, and Tulika AI's move from "on hold" to "starts
+  next" (26 Dec). The site still says "six tools". Changing that is new work: it waits for your yes.

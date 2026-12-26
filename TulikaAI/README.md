@@ -59,4 +59,4 @@ task here (TA-001 onwards), split into one window per piece.
 
 | ID | Task | Projects | Status |
 |---|---|---|---|
-| SH-001 | [The Vishwakarma website](../shared/tasks/pending/001-vishwakarma-website/task.md) | all six | approved (18 Dec 2026) |
+| SH-001 | [The Vishwakarma website](../shared/tasks/pending/001-vishwakarma-website/task.md) | all six | online since 26 Dec 2026: [its page on the website](https://allthingsaman.github.io/vishwakarma/tulika-ai.html) |

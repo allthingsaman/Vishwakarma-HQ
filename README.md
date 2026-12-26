@@ -3,6 +3,8 @@
 <p align="center"><b>Seven AI tools that run a creator's channel, from the idea to the post.</b><br>
 On the creator's own computer, in Hindi, Hinglish and English.</p>
 
+<p align="center"><a href="https://allthingsaman.github.io/vishwakarma/"><b>The website: allthingsaman.github.io/vishwakarma</b></a></p>
+
 A creator who talks to the camera, streams games or reviews films spends most of the week on work that is not
 creating: cutting clips, editing, posting at the right times, reading numbers, finding the next idea.
 Vishwakarma does that work. The creator records and decides; the seven tools do the rest.
