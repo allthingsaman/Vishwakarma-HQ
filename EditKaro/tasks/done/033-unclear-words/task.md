@@ -58,4 +58,31 @@ Reading all captions with you. Captions for everything the game says. A better m
 voice.
 
 ## Result
-<Filled when done: what was built, where, and what to check.>
+Built on 26 December 2026 (branch `ek-033`).
+
+1. **The page:** at most 8 rows, each with Play (3 to 6 seconds, the line with a second before and after), up to two guesses, a box, "Leave it" and "Not me". One Send.
+   Clicked through in a real browser (that found one mistake: a space typed in the box disappeared; put right).
+2. **On a copy of your 10-minute stream video:** 17 of 100 words were hard to hear. 31 doubtful places; 8 are lines the game writes on the screen; 8 of the other 23 are asked. As
+   far as reading can tell, about 6 of the 8 are really wrong or unclear ("health kaaphi company vahin par", "Aur dollar is"). **Only your ears can say it.**
+3. **One answer goes everywhere** (tried with made-up answers on the copy, and by tests): transcript, captions, the opening in cut.json, texts on screen, joke texts, posting texts. It
+   stays when the edit is made again or the words are written down again.
+4. **The next video of the same game:** the corrected name is right by itself and told; another game: nothing. Tried by tests; with a real second video only the "not asked twice"
+   part (8 moments of the first video were not asked again in the second one).
+5. **A clear recording:** no list (your talking videos: 2 to 4 of 100 words unsure; the line is 8).
+6. **The way back:** `"ask_unclear_words": 0`.
+
+**Not perfect:** a word that is wrong but that the model was sure of is never found (about half of the wrong ones, says the study in the spec). "Not me" takes the whole line he heard
+out of the captions, also a word of his in it.
+
+**To check (docs/test.md, "Words that were hard to hear"):** the three open boxes.
+
+**Decided for him while he was away** (say it, and it changes):
+1. A clear recording is one where less than 8 of 100 words were unsure: no list.
+2. The first word after a pause doesn't count when only its number is low.
+3. What the game writes on the screen: Claude may put the heard line right with `fixword` when it is plainly that line; code never does.
+4. "Not me" takes the line he heard out of the captions, only there; the same words elsewhere stay.
+5. One answer changes all unclear places of that sound; of a name also the clear ones. (An answer for one unclear "pack" must not change a clear "pack" elsewhere.)
+6. "bina" and "without" also count as a "no".
+7. The question about names waits and comes with the page in a hard recording: one message, not two.
+8. A video without a known game keeps no names; when the game is named later (`unclear <project> --game "..."`), the corrections of that video are kept then.
+9. Asked once a video, also when he never answered.

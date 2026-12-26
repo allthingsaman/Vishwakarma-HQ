@@ -118,4 +118,20 @@ skills `edit-video` (after the names check), `full-edit`, `storyboard`, `CHANGEL
 - **What only he can say:** whether the first list asks about the right words.
 
 ## Changes while building
-<Empty until building. Each change: what, why, the source.>
+**Step 0:** two searches found nothing newer or better, and no study that measures two models against each other for Hindi mixed with English. The facts of the spec still hold.
+
+- **The second model is the one EK-034 brought** (Apex, 0.8 GB, Apache 2.0, https://huggingface.co/abhayhadez/anchor-hinglish-apex-ct2), not capsbro (1.6 GB more to download): it is
+  here already and writes English letters like the first one. Its weak side: the same makers as the first model, so both can share a mistake.
+- **And it is not used by itself.** Measured on the 31 places of the 10-minute video (182 s of sound, on the processor): the same at 5, something else at 9, nothing at 17. One in
+  six; the spec says: under one in three, don't use it. A third, independent
+  model (large-v3-turbo, here already) was to check this too: on the busy processor one place took 13 minutes, so it was stopped. Not measured; the command for the card is in 5.
+  `unclear <project> --listen` still does it, and its words become guesses.
+- **So the guesses come from Claude,** who reads the list in its sentences anyway: `--guess "W1=kam hai / kam thi"`. Buttons only, never an answer.
+- **No card, no waiting:** the list takes about two seconds.
+- **When:** after `cut`, not right after the names check: only then is it known which words are in the video. The names question joins it.
+- **New: a moment is asked once, not once a video.** Two videos from one stream share scenes (`answered_before`, by the file and its own second).
+- **New: what the game writes on the screen** (read by code since EK-028) is laid beside what was heard and shown to Claude instead of asked.
+- **New: `was`.** A corrected word keeps what was heard, so a plan written later with the old word still finds its place; `polish` and `post` look once more before they build
+  (`fixword.still`).
+- **The table `heard_names` makes itself** the first time and doesn't move the library's version number (EK-035 moves it to 12).
+- **Stricter than the spec:** a remembered name never replaces an everyday word, and a word heard clearly only when it is written like a name.
