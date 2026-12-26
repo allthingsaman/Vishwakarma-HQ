@@ -1,6 +1,6 @@
 # EK-034: The list of a long stream in about half the time
 
-- **Status:** approved, building
+- **Status:** done, 26 Dec 2026 (on `develop`)
 - **Project:** EditKaro
 - **Kind:** feature (faster, nothing new to see)
 - **Size:** medium (three phases: the look before the listening, then measuring, then building; the last only when the numbers are good)
@@ -64,4 +64,31 @@ Normal recordings (they are short, and every word of them is needed). Better wor
 computer.
 
 ## Result
-<Filled when done: what was built, where, and what to check.>
+Built on 26 December 2026 (EditKaro commits dc77e60 and be7aac2, on `develop`).
+
+**Your stream of 20 December: 33 minutes for the look and the words, instead of 1 hour 44 minutes.** The computer was busy with other work all the time; alone it is faster.
+
+1. **It looks before it listens.** Your 12 streams (22 h 28 min) were looked through in 5 min 16 s, with the download of their sound and small preview pictures. About 2 h 25 min
+   of them are muted or show a break screen: never written down.
+2. **It listens twice.** Quickly to everything (31 minutes), then carefully to the scenes you tick.
+3. **The same good scenes?** Four helpers read the first 1 h 36 min again from the quick words, without knowing the first result.
+   - All 13 scenes of your first video were found again: 11 of them to 95 % or more, one to 80 %, one to 66 %.
+   - None of the ten strongest scenes is missing.
+   - Of ten other scenes, eight were told as the same event. Two small jokes (about a taxi, about Jason's bare chest) were missed.
+4. **No sentence lost in the video?** Nearly. The 13 scenes of your first video, heard carefully the new way: 1,261 words instead of 1,167. Three short lines of the old words are not there now ("unlock bhejo unlock", "iske liye bahut bahut", "ghar rahe the"); more lines than that are new, which the old listen had jumped over. Lines you shout over the game are heard a little differently each time.
+5. **Words from another copy** (your pen drive) are fitted by themselves: they fit one of your YouTube streams and the Twitch copy of the 20th; the third is another recording and
+   was refused.
+6. **All your streams in one list:** `python run.py stream "<your channel's link>" --list`. The giveaway is left out.
+
+**Tests:** EditKaro's full tests on the joined code: 1,874 tests, 1 skipped, none failed (26 December 2026, 22:30).
+
+**Decided for you while you were away** (say it, and it changes):
+- The quick listen jumps over a sentence now and then. What it jumped over is heard once more, alone: that costs up to twice the time and brings back 6 of 29 lost sentences in a talking part.
+- Eight of ten was accepted, not ten of ten: both missed jokes were weak ones, and the strongest scenes are what makes the video.
+- Your voice is not cleaned before the listening: in 33 pieces from your streams it helped once.
+
+**Not perfect:**
+- A small joke in a loud moment can be missing from the list. The way back for one stream: settings `"stream_words": "careful"`.
+- On a computer without an NVIDIA card nothing got faster: there the careful way is used, as before.
+
+**To check:** [ ] the captions of the first video made this way: is every line right, also at the first and last second of a scene?

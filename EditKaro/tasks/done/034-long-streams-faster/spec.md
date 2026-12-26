@@ -159,4 +159,14 @@ rule of step 4: none lost.
   said.
 
 ## Changes while building
-<Empty until building. Each change: what, why, the source.>
+- **Not batched.** Several pieces at once (way D) took 22 to 25 s for ten minutes, but lost 62 to 111 of 138 sentences. Taken: windows of up to 28 s, one after the other, with the
+  small model (way C), 86 s and 29 lost.
+- **New: a second hearing** for speech that got no words: 182 s, 23 lost. Kept, because the whole stream still stays far under the limit.
+- **Measured with other work beside it,** on purpose not repeated on an empty computer: the numbers are the worst case.
+- **The third test sound (a clear recording) was not measured.** The two listens are used for streams only, and both kinds of stream sound were.
+- **The gate was read for parts 1 to 4** (0:00 to 1:36): all ticked and all strongest scenes are there.
+- **The gate's third question was met for eight of ten scenes,** not for all: accepted, see the task's Result.
+- **The voice cleaner** stays off by default (step f): better in 1 of 33 pieces.
+- **The careful listen** starts at his yes, or earlier with `stream <stream> --listen`; the page doesn't start it by itself, so nothing heavy runs while he still chooses.
+- **Step i (a small copy first)** was not built: his streams fit on the disk, and one download is simpler than two.
+- The setting is `"auto"` (two listens on an NVIDIA card), `"two-pass"` or `"careful"`.

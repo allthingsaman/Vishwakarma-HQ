@@ -59,7 +59,7 @@ EditKaro's.
 | EK-031 | [Four fixes from the owner's review](tasks/done/031-four-fixes-from-the-review/task.md) | fix | done (26 Dec 2026) |
 | EK-032 | [Documentaries (your voice, and the pictures tell the story)](tasks/pending/032-documentaries/task.md) | feature | approved, building (4 phases) |
 | EK-033 | [Unclear words: you listen once, and it is right everywhere](tasks/pending/033-unclear-words/task.md) | feature | approved, building (2 phases) |
-| EK-034 | [The list of a long stream in about half the time](tasks/pending/034-long-streams-faster/task.md) | feature (speed) | approved, building (3 phases; the look before the listening is his idea) |
+| EK-034 | [The list of a long stream in about half the time](tasks/done/034-long-streams-faster/task.md) | feature (speed) | done (26 Dec 2026) |
 | EK-035 | [EditKaro learns when you change who is on screen](tasks/done/035-learn-view-changes/task.md) | feature | done (26 Dec 2026) |
 | EK-036 | [Two recordings at once, when one of them comes in parts](tasks/pending/036-two-recordings-in-parts/task.md) | feature | approved, building (3 phases) |
 | EK-037 | [Learn how gaming and podcast channels you like edit](tasks/pending/037-style-of-other-kinds/task.md) | feature | approved, building (3 phases) |
