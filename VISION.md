@@ -45,7 +45,14 @@ The picture is on the [front page](README.md#how-they-work-together). In words:
 | ClipKaro, PostKaro, EditKaro, DesignKaro | Complete: they do what they were made for. What is left is polish and new ideas. |
 | Gravity | New (December 2026): it makes thumbnails from real pictures; titles, descriptions and learning from tests are next. |
 | Vidur | Running every day, and growing: new ideas keep coming. |
-| Tulika AI | Planned in detail, on hold until the resources are there (a graphics card, disk space). |
+| Tulika AI | Planned in detail, and its first tests are on [GitHub](https://github.com/allthingsaman/TulikaAI). The build starts next; the AI scenes wait for a rented graphics card. |
+
+## On hold: desktop apps
+
+EditKaro and ClipKaro as normal apps to install and click, for people who don't use Claude Code. **On hold since
+26 Dec 2026.** An app like that must call Claude with an API key, and the basic Claude plan holds no API credit, so
+every user, and the building itself, would cost money on top of the plan. That breaks line 2 above, "free first".
+Looked at again when the basic plan includes API use, or when there is a budget for it.
 
 ## Not for now
 

@@ -53,9 +53,9 @@ A website designer inside Claude Code: designs new pages, or audits and redesign
 </td>
 <td align="center" width="33%" valign="top">
 <br><br><b>🎬</b><br><br>
-<b><a href="TulikaAI/">Tulika AI</a></b><br>
+<b><a href="https://github.com/allthingsaman/TulikaAI">Tulika AI</a></b><br>
 Videos made from nothing: a documentary from a topic, an ad from a website, a comic turned into animation.<br>
-<img src="https://img.shields.io/badge/status-planned%2C%20on%20hold-lightgrey" alt="Planned, on hold"><br>
+<img src="https://img.shields.io/badge/status-planned%2C%20starting-blue" alt="Planned, the build starts next"><br>
 <a href="TulikaAI/">The plan</a>
 </td>
 </tr>
@@ -113,7 +113,7 @@ PostKaro/
 Vidur/
 DesignKaro/
 Gravity/
-TulikaAI/          the plan, on hold
+TulikaAI/          the plan and its phases
 shared/            tasks that touch two or more projects
 check.py           run before every commit: tasks, links, no keys
 ```

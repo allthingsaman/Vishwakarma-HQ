@@ -3,11 +3,12 @@
 **Videos made from nothing.** Give it a topic, a brand's website, a comic, or a story with a design, and it makes the
 video: researched, written, voiced, drawn and put together. *Tulika* is Hindi for an artist's brush.
 
-- **State:** planned in detail, **on hold**. The plan needs resources the owner doesn't have yet: a graphics card for
-  the AI scenes (rented for a few hours per video, from Phase 3), more disk space, and a few accounts.
-- **Code:** none yet. Phase 0's laptop tests live only on the owner's laptop.
-- **The full plan** stays on the owner's laptop, because its research notes name tools and people we don't name in
-  public. This page is the public summary.
+- **State:** planned in detail; **the build starts next** (26 Dec 2026), mainly on the owner's Windows computer.
+  Only the AI scenes need more than that: a graphics card rented for a few hours per video, from Phase 3.
+- **Code:** [github.com/allthingsaman/TulikaAI](https://github.com/allthingsaman/TulikaAI): the plan, and Phase 0's
+  tests with their results and two short test films.
+- **The plan there is a cleaned copy.** The full one, with its research notes, stays with the owner, because it names
+  tools and people we don't name in public. This page is the short version.
 
 ## The idea on one page
 
@@ -45,7 +46,7 @@ moments.
 | 6. Comics and manga | A comic chapter turned into an animated video in its own style | Yes |
 | 7. Finishing | One command per way in, Windows, simple docs, a test list, then version 1.0 | — |
 
-Phase 0 started on 27 Nov 2026 and paused when the resources ran short. When work starts again, each phase becomes a
+Phase 0 started on 27 Nov 2026 and paused when the resources ran short. As the work goes on, each phase becomes a
 task here (TA-001 onwards), split into one window per piece.
 
 ## Tasks
