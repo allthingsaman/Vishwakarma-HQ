@@ -39,4 +39,5 @@ Settings `"autopilot": false`; for one video "ask me".
 Posting by itself. A picture or a short film of the feature for the README: together with the next demo pictures.
 
 ## Result
-Built on 27 Dec 2026 on `develop`. Open: the first stream from the link to the finished video, and one raw video, both without a question.
+Built on 27 Dec 2026 on `develop`. Open: the first stream from start to finish without a question.
+A raw video on autopilot is not tried before the release (his word, 27 Dec 2026): he does it himself later, and until then the README says that it is new.
