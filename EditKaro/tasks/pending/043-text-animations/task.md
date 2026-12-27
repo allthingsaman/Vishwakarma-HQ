@@ -1,11 +1,11 @@
 # EK-043: The text animations creators use
 
-- **Status:** waits for your yes
+- **Status:** approved, being built
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** one window
 - **Asked:** 27 Dec 2026, in the chat, with twelve preset files of a phone editing app
-- **Approved:** not yet
+- **Approved:** 27 Dec 2026, "yes, I approve EK-043, build it tonight"
 - **Spec:** [spec.md](spec.md)
 
 ## What you want
