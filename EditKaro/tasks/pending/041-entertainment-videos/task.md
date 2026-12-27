@@ -1,6 +1,6 @@
 # EK-041: Stream videos made for entertainment (many memes, music at the moment, a meme library that stays fresh)
 
-- **Status:** approved
+- **Status:** built on 27 Dec 2026 (all five phases); the proof, one of his stream videos made again, comes at his night command
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** big (five phases, one window each)
@@ -90,3 +90,25 @@ Nothing. Memes you love: put them in a folder and give the path, they come first
 - The five finished videos and the seven waiting streams: they are edited after this task, at his night command.
 
 ## Result
+Built on 27 December 2026, on `develop`, all five phases in one day.
+
+1. **Learned:** 24 highlight videos of ten channels, watched with their sound: 1,074 added things, 36 kinds of moment with three choices each (EditKaro's `docs/knowledge/gaming.md`, "Entertainment videos").
+2. **The library:** `python run.py library --memes` shows 336 clips and stickers, 206 sounds and 59 pieces of music by feeling, each with its source and the videos that used it. `--open` is a page to
+   look and listen.
+3. **The new tools:** a label on a meme, music from a moment to its end, five looks (grey with rain, a colour, old film, a funny mirror, a shake), a viewer's comment without the name, an ending card.
+   No ceilings any more. Tried on a copy of one of his stream videos: 13 new things, from the plan to the finished preview and the Resolve files.
+4. **Fresh:** every seven days, beside a stream's edit; `python run.py fun --fresh` by hand.
+5. **A walkthrough is edited as before:** the same plan and video through the old and the new code gave the same instructions and the same checks.
+
+**Decided for him** (he asked for that; say it, and it changes):
+- Music is loud enough to be heard: 11 to 15 dB under his voice on average, up in his pauses.
+- Every written joke, frozen picture and black card needs a sound, unless the silence is the joke.
+- Every video from a stream is entertainment, until he says "walkthrough".
+- His face alone is never bent; the whole picture swings instead.
+- Politicians' well-known lines are allowed and marked. Out: anything sexual, against a religion or a caste, anyone under 18, gore, another site's mark over the picture.
+- A comment is shown only when it was really written or he read it out. His old streams have (nearly) no saved chat: live chat replay has to be on.
+- The credit lines of the music go under the video's description by themselves.
+- Memes and sounds of his last three videos are offered later; what nobody plays for 120 days goes to the end; nothing is deleted.
+- The two strict owners' names and all web addresses stay on his computer.
+
+**Still open:** the proof video beside its old version (a night job); then this page goes to `tasks/done/`.

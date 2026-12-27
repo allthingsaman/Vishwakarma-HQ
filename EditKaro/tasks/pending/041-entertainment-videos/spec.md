@@ -134,3 +134,20 @@ part, the `polish`, `full-edit` and `broll` skills, `CLAUDE.md`, `CHANGELOG.md`,
 - Claims on videos: his decision (task.md, "Warnings"); `fun-credits.md` lists every source per video, as today.
 
 ## Changes while building
+- **One day instead of five windows:** he asked for all of it at once, on 27 Dec 2026, with every open choice made for him (listed under "Result" in task.md).
+- **Learning (phase 1):** the tool is called `funlearn.py` (`funwatch.py` measures a video that is on the computer). 24 videos of ten channels, 4.3 hours, 1,074 added things, 36 kinds of
+  moment. The picture check covered three videos: 35 of 39 things were as written. Good for kinds of moments, not for a single detail.
+- **The numbers were lower than thought:** 0.5 to 8.3 added things a minute, half of the videos between 3 and 7. Music plays 0 to 37 % of a video. Only one in five written jokes had a sound that was
+  noted; that every one gets a sound here is his wish, not a habit of others.
+- **The files of the old shelf stay where they are:** finished videos and their Resolve projects point at them. Only new files go into folders by feeling.
+- **No list of strict owners in the repo:** names of owners don't belong there; they are in a private file on his computer (`fun/sources.json`), with the web addresses.
+- **Music:** one composer's open catalogue instead of the free video libraries (those forbid automatic downloads or want an account). 59 pieces in 9 moods; the credit line goes under the video by itself.
+- **Music's level:** not 18 to 24 dB under his voice. The first try (its loudest part 12 dB under) was measured in a finished video: 16 dB under on average, the quiet track he doesn't want.
+  Now 9 dB under his words and 3 dB in his pauses, both for the tune's loudest part.
+- **A bent face became a bent picture:** the whole picture swings like a funny mirror. His face alone is never changed: that would look like a real change of him.
+- **The saved chat is nearly empty for his streams** (the site kept none or one message). So a comment card mostly comes from what he read out.
+- **The model that looks at clips has 20 questions a day per key.** It did 330 files; for the rest Claude helpers got pictures, the title and the words EditKaro's own speech model heard
+  (`funfetch --sheets`, `--read`). Sounds without words are named after their title: the model called a metal pipe a boxing bell.
+- **The weekly look runs beside the edit,** in its own process, so a stream never waits for it. The clips' catalogue had nothing newer than June 2026; what is fresh comes from the list of what is
+  played now and from the monthly look at new videos.
+- **Found on the way:** a small preview (480 lines) of a video with an opening stopped with an error, and showed only the corner of every picture over it. Fixed, with a test.
