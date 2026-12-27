@@ -145,6 +145,9 @@ part, the `polish`, `full-edit` and `broll` skills, `CLAUDE.md`, `CHANGELOG.md`,
 - **Music's level:** not 18 to 24 dB under his voice. The first try (its loudest part 12 dB under) was measured in a finished video: 16 dB under on average, the quiet track he doesn't want.
   Now 9 dB under his words and 3 dB in his pauses, both for the tune's loudest part.
 - **A bent face became a bent picture:** the whole picture swings like a funny mirror. His face alone is never changed: that would look like a real change of him.
+- **Marked instead of left out (his wish, 27 Dec 2026):** nothing he or a friend said goes out because it is delicate. `lookfirst.py` makes one list from three sources (the stream reader's `check` for a
+  scene, the marks of the memes used, the editor's `look_first`), with the time in the finished video; it stands on top of the storyboard, in the list of scenes, and `final` says it again. 47 memes that
+  had been left out are on the shelf with their marks; those with another site's sign are offered last.
 - **The saved chat is nearly empty for his streams** (the site kept none or one message). So a comment card mostly comes from what he read out.
 - **The model that looks at clips has 20 questions a day per key.** It did 330 files; for the rest Claude helpers got pictures, the title and the words EditKaro's own speech model heard
   (`funfetch --sheets`, `--read`). Sounds without words are named after their title: the model called a metal pipe a boxing bell.
