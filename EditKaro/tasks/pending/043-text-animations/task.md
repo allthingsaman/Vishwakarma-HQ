@@ -1,6 +1,6 @@
 # EK-043: The text animations creators use
 
-- **Status:** approved, being built
+- **Status:** built on 27 Dec 2026; the first videos with it are being made
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** one window
@@ -28,7 +28,17 @@ See where we can fit this if it is useful."
 - EditKaro's own tests pass, with new ones for this.
 
 ## The way back
-Settings `"text_motion": "simple"`: the movements of before.
+Settings `"text_animations": "simple"`: the movements of before.
 
 ## Not in this task
 Reading any new file of that app by itself ("learn this one too"): a second step, if you find more packs you like.
+
+## Result
+Built on 27 Dec 2026 and joined into `develop`.
+- **Twelve movements,** each learned from one of your files: spring, open, slide, float, zoom, wave, corners, cross, sides, swing, letters, cinema. With motion blur and a spring that comes to rest.
+- **Six looks:** as before, yellow comic letters, fat letters with a long shadow, a glow, a gradient, wide film letters.
+- **Two new things:** a big title (a small line above it, and the picture can close behind it) and the black bars of a film.
+- Used on written jokes, single words, the words on a frozen picture or a black card, titles and the last card. The moment decides; a text stands still for most of its time and never lies on your webcam.
+- Finished videos and texts without a movement look exactly as before.
+- Tests: 25 new ones, 2,295 in all, no failure. A sample film shows all twelve over your own game, each with the name of the file it was learned from.
+- Not done, on purpose: the small "COMING UP" in the teaser's corner stays still, and captions of vertical videos keep their own look.

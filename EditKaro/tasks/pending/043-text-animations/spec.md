@@ -17,7 +17,7 @@ Twelve XML files, 1920 x 1080, 30 or 60 pictures a second, 1 to 2.5 seconds each
 | Titles | turns in from both sides and springs; falls from above and below; a big swing with a shake; three words one after the other |
 | Others | letters rise one by one; cinema bars close, the title flies in, the bars open |
 
-- No official description of the format was found. One [open project reads such files](https://bli-aik.github.io/bevy_alight_motion/en/effects/easings.html) in another program and explains the curves.
+- No official description of the format was found. An open project that plays such files in another program explains the curves.
 - The fonts are only named in the files, not inside, and some of them cost money. Free ones that look alike and may be given on with a program: Bangers and Luckiest Guy
   ([open licence](https://fontsource.org/fonts/bangers/about)).
 
@@ -40,4 +40,10 @@ The curves against numbers worked out by hand; every movement starts outside or 
 No new program. Drawing takes a little longer because of the motion blur: seconds for a video. The risk is too much of it: a video in which every text jumps is tiring. So the calm ones are the normal case.
 
 ## Changes while building
-None so far.
+- The setting for the way back is called `"text_animations": "simple"`. `"text_motion"` was already there since 0.8.0, for the pop-ups of the other videos.
+- The cinema bars became two things: `"look": "bars"` (the two black bars of a film, a line between them if wanted) and a new kind `title` with `"bars": true` (the picture closes behind the title and opens again, as in the preset).
+- The teaser's small "COMING UP" in the corner stays still: it is there for the whole teaser, and a moving label next to moving pictures only disturbs.
+- Captions of vertical videos stay as they are: they are drawn by another part, with their own look. A task of its own if wanted.
+- Motion blur: a fixed number of pictures in between showed separate copies of a fast word. Now one picture for every 9 pixels of way.
+- A title's place is measured from its real letters, so that it never lies on the webcam.
+- One of the two fonts has another free licence than written here (Apache 2.0 instead of the open font licence). Both may be given on with a program.
