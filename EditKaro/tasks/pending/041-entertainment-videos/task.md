@@ -107,7 +107,9 @@ Built on 27 December 2026, on `develop`, all five phases in one day.
 - His face alone is never bent; the whole picture swings instead.
 - Politicians' well-known lines are allowed and marked. ~~Out: anything sexual, against a religion or a caste, anyone under 18, gore, another site's mark over the picture.~~ Changed by him the
   same day: "you don't have to left out these things ... you could just tell me on the storyboard too. Before uploading, I will once watch the video myself." Now they are kept and named under
-  "Look at this before you upload". Still left out: sexual clips, a child who suffers or is made fun of, real injury or death, clips that mock people for their religion or caste, private things.
+  "Look at this before you upload". Calls with friends stay too, when they are funny or about the game; only private data goes out (a phone
+  number, an address, a password, an account). What EditKaro itself never adds: sexual pictures or sounds, a real child who is hurt, bullied or laughed at, a real person's death, hate against people for their
+  religion or caste.
 - A comment is shown only when it was really written or he read it out. His old streams have (nearly) no saved chat: live chat replay has to be on.
 - The credit lines of the music go under the video's description by themselves.
 - Memes and sounds of his last three videos are offered later; what nobody plays for 120 days goes to the end; nothing is deleted.

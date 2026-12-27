@@ -67,6 +67,7 @@ EditKaro's.
 | EK-039 | [EditKaro as its own app on the desktop](tasks/pending/039-desktop-app/task.md) | feature | on hold (26 Dec 2026, his word) |
 | EK-040 | [Gaming videos that are fun (teaser, beep, memes, emojis, sounds)](tasks/done/040-fun-in-gaming-videos/task.md) | feature | done (26 Dec 2026) |
 | EK-041 | [Stream videos made for entertainment (many memes, music at the moment, a meme library that stays fresh)](tasks/pending/041-entertainment-videos/task.md) | feature | built (27 Dec 2026); the proof video comes at his night command |
+| EK-042 | [Autopilot: one word, no questions](tasks/pending/042-autopilot/task.md) | feature | built (27 Dec 2026); the first stream made with it is the proof |
 
 EK-001 to EK-007 came from the owner's review of a benchmark re-edit (15 Dec 2026). EK-008 and EK-009 were Claude's
 ideas, approved by the owner. EK-010 to EK-012 were the owner's ideas of 16 Dec 2026, built in phases, one window
