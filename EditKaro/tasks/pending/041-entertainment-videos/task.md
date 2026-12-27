@@ -93,11 +93,11 @@ Nothing. Memes you love: put them in a folder and give the path, they come first
 Built on 27 December 2026, on `develop`, all five phases in one day.
 
 1. **Learned:** 24 highlight videos of ten channels, watched with their sound: 1,074 added things, 36 kinds of moment with three choices each (EditKaro's `docs/knowledge/gaming.md`, "Entertainment videos").
-2. **The library:** `python run.py library --memes` shows 336 clips and stickers, 206 sounds and 59 pieces of music by feeling, each with its source and the videos that used it. `--open` is a page to
+2. **The library:** `python run.py library --memes` shows 335 clips and stickers, 219 sounds and 59 pieces of music by feeling, each with its source and the videos that used it. `--open` is a page to
    look and listen.
 3. **The new tools:** a label on a meme, music from a moment to its end, five looks (grey with rain, a colour, old film, a funny mirror, a shake), a viewer's comment without the name, an ending card.
    No ceilings any more. Tried on a copy of one of his stream videos: 13 new things, from the plan to the finished preview and the Resolve files.
-4. **Fresh:** every seven days, beside a stream's edit; `python run.py fun --fresh` by hand.
+4. **Fresh:** every seven days, beside a stream's edit; `python run.py fun --fresh` by hand. The first real look brought 13 sounds in ten minutes; the second one the same day changed nothing.
 5. **A walkthrough is edited as before:** the same plan and video through the old and the new code gave the same instructions and the same checks.
 
 **Decided for him** (he asked for that; say it, and it changes):
