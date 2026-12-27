@@ -66,6 +66,7 @@ EditKaro's.
 | EK-038 | [Every make of graphics card](tasks/done/038-every-graphics-card/task.md) | feature | done (26 Dec 2026) |
 | EK-039 | [EditKaro as its own app on the desktop](tasks/pending/039-desktop-app/task.md) | feature | on hold (26 Dec 2026, his word) |
 | EK-040 | [Gaming videos that are fun (teaser, beep, memes, emojis, sounds)](tasks/done/040-fun-in-gaming-videos/task.md) | feature | done (26 Dec 2026) |
+| EK-041 | [Stream videos made for entertainment (many memes, music at the moment, a meme library that stays fresh)](tasks/pending/041-entertainment-videos/task.md) | feature | waiting for yes (27 Dec 2026) |
 
 EK-001 to EK-007 came from the owner's review of a benchmark re-edit (15 Dec 2026). EK-008 and EK-009 were Claude's
 ideas, approved by the owner. EK-010 to EK-012 were the owner's ideas of 16 Dec 2026, built in phases, one window
