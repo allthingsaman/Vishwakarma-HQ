@@ -41,4 +41,8 @@ Built on 27 Dec 2026 and joined into `develop`.
 - Used on written jokes, single words, the words on a frozen picture or a black card, titles and the last card. The moment decides; a text stands still for most of its time and never lies on your webcam.
 - Finished videos and texts without a movement look exactly as before.
 - Tests: 25 new ones, 2,295 in all, no failure. A sample film shows all twelve over your own game, each with the name of the file it was learned from.
+- **After your review the same evening** ("it simply just pop up with some text with some random font, some black border ... we could do really better than that"): the written jokes are now drawn as the
+  thing they talk about. 29 designs: a lab report that gets its stamp, a bill whose total comes last, breaking news, a driver's rating, a wanted poster, a framed picture with a garland for the biker who did
+  nothing, phone messages, a search box, an error window ... and new letters where nothing fits. Names on memes are small yellow tags. The sound falls with the stamp.
+- No rule any more about how close memes may come ("don't hold back"): the moment decides, the story stays clear.
 - Not done, on purpose: the small "COMING UP" in the teaser's corner stays still, and captions of vertical videos keep their own look.

@@ -47,3 +47,8 @@ No new program. Drawing takes a little longer because of the motion blur: second
 - Motion blur: a fixed number of pictures in between showed separate copies of a fast word. Now one picture for every 9 pixels of way.
 - A title's place is measured from its real letters, so that it never lies on the webcam.
 - One of the two fonts has another free licence than written here (Apache 2.0 instead of the open font licence). Both may be given on with a program.
+- **The owner's review of the first two videos (27 Dec 2026, 21:15):** moving words with a black border still look like low-level editing. New: `jokes.py` and `assets/jokes` (a web page, one hidden browser for all jokes of
+  a video): `"design"` and `"data"` on a joke, freeze, black card, title or last card. The engine of the moving graphics was too slow for it (147 seconds for one text); this one drew 28 designs in 69 seconds.
+- The movements of this task stay for single words, for a text with `"design": "plain"`, and on a computer without that browser.
+- Eight more fonts, all under the open font licence.
+- The check for stops that come too close together (built the same afternoon, from what strangers said) went out again: his words are "you don't have to think about these kind of things".
