@@ -1,11 +1,11 @@
 # EK-041: Stream videos made for entertainment (many memes, music at the moment, a meme library that stays fresh)
 
-- **Status:** waiting for yes
+- **Status:** approved
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** big (five phases, one window each)
 - **Asked:** 27 Dec 2026, after he watched the first five videos made from his streams
-- **Approved:** the plan in the chat on 27 Dec 2026 ("your plan seems good to me. And I am approving that"); this page still waits for his yes
+- **Approved:** 27 Dec 2026: "yes, I approve EK-041 as written" (the plan in the chat the same day: "your plan seems good to me. And I am approving that")
 - **Spec:** [spec.md](spec.md)
 
 ## What you want
