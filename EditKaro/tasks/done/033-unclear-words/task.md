@@ -1,6 +1,6 @@
 # EK-033: Unclear words: you listen once, and it is right everywhere
 
-- **Status:** approved, building
+- **Status:** done (26 Dec 2026)
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** medium (two phases, one window for both when all goes well)

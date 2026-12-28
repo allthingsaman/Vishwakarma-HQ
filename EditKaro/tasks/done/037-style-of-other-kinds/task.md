@@ -1,6 +1,6 @@
 # EK-037: Learn how gaming and podcast channels you like edit
 
-- **Status:** approved, building
+- **Status:** done (26 Dec 2026)
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** big (three phases, one window each)

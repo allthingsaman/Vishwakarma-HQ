@@ -1,6 +1,6 @@
 # EK-043: The text animations creators use
 
-- **Status:** built on 27 Dec 2026; the first videos with it are being made
+- **Status:** done (28 Dec 2026)
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** one window
@@ -45,4 +45,6 @@ Built on 27 Dec 2026 and joined into `develop`.
   thing they talk about. 29 designs: a lab report that gets its stamp, a bill whose total comes last, breaking news, a driver's rating, a wanted poster, a framed picture with a garland for the biker who did
   nothing, phone messages, a search box, an error window ... and new letters where nothing fits. Names on memes are small yellow tags. The sound falls with the stamp.
 - No rule any more about how close memes may come ("don't hold back"): the moment decides, the story stays clear.
+- **Repaired while the first videos were made with it** (28 small things, each in EditKaro's `CHANGELOG.md`): a call shows who rings whom, second lines are larger (the punchline often stands there), small cards on the last
+  picture are larger, a drawn clock counts "4.79" and not "04:79".
 - Not done, on purpose: the small "COMING UP" in the teaser's corner stays still, and captions of vertical videos keep their own look.

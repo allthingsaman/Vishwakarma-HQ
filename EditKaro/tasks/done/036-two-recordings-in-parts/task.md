@@ -1,6 +1,6 @@
 # EK-036: Two recordings at once, when one of them comes in parts
 
-- **Status:** approved, building
+- **Status:** done (26 Dec 2026)
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** big (three phases, one window each)

@@ -6,7 +6,7 @@ creator checks and exports it. Made for creators who talk to the camera, in Hind
 
 - **Code:** [github.com/allthingsaman/EditKaro](https://github.com/allthingsaman/EditKaro) (its README, user guide and
   `CHANGELOG.md`)
-- **State:** complete (2.3.0, 26 Dec 2026, the first big release: EK-022 to EK-031 and the demo video, on `main` and tagged). EK-032 to EK-038 and EK-040 were approved on 26 Dec 2026 and are being built; EK-039 is on hold.
+- **State:** complete (2.4.0, 28 Dec 2026: EK-032 to EK-038 and EK-040 to EK-043, prepared on `develop`; the merge into `main` and the tag are the owner's step). EK-039 (a desktop app) is on hold.
 - **Building a task:** a fresh Claude window opened inside the `EditKaro` folder (its skills load only there), on the
   `develop` branch. How EditKaro tests and releases: its own `CLAUDE.md`.
 - **Rules for its tasks:** tests use made-up examples (Ramayan ones), never a real video's lines. Never name the
@@ -66,9 +66,9 @@ EditKaro's.
 | EK-038 | [Every make of graphics card](tasks/done/038-every-graphics-card/task.md) | feature | done (26 Dec 2026) |
 | EK-039 | [EditKaro as its own app on the desktop](tasks/pending/039-desktop-app/task.md) | feature | on hold (26 Dec 2026, his word) |
 | EK-040 | [Gaming videos that are fun (teaser, beep, memes, emojis, sounds)](tasks/done/040-fun-in-gaming-videos/task.md) | feature | done (26 Dec 2026) |
-| EK-041 | [Stream videos made for entertainment (many memes, music at the moment, a meme library that stays fresh)](tasks/pending/041-entertainment-videos/task.md) | feature | built (27 Dec 2026); the proof video comes at his night command |
-| EK-042 | [Autopilot: one word, no questions](tasks/pending/042-autopilot/task.md) | feature | built (27 Dec 2026); the first stream made with it is the proof |
-| EK-043 | [The text animations creators use](tasks/pending/043-text-animations/task.md) | feature | built (27 Dec 2026); the first videos with it are being made |
+| EK-041 | [Stream videos made for entertainment (many memes, music at the moment, a meme library that stays fresh)](tasks/done/041-entertainment-videos/task.md) | feature | done (28 Dec 2026) |
+| EK-042 | [Autopilot: one word, no questions](tasks/done/042-autopilot/task.md) | feature | done (28 Dec 2026) |
+| EK-043 | [The text animations creators use](tasks/done/043-text-animations/task.md) | feature | done (28 Dec 2026) |
 
 EK-001 to EK-007 came from the owner's review of a benchmark re-edit (15 Dec 2026). EK-008 and EK-009 were Claude's
 ideas, approved by the owner. EK-010 to EK-012 were the owner's ideas of 16 Dec 2026, built in phases, one window

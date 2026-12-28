@@ -1,6 +1,6 @@
 # EK-041: Stream videos made for entertainment (many memes, music at the moment, a meme library that stays fresh)
 
-- **Status:** built on 27 Dec 2026 (all five phases); the proof, one of his stream videos made again, comes at his night command
+- **Status:** done (28 Dec 2026)
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** big (five phases, one window each)
@@ -115,4 +115,16 @@ Built on 27 December 2026, on `develop`, all five phases in one day.
 - Memes and sounds of his last three videos are offered later; what nobody plays for 120 days goes to the end; nothing is deleted.
 - The two strict owners' names and all web addresses stay on his computer.
 
-**Still open:** the proof video beside its old version (a night job); then this page goes to `tasks/done/`.
+**The proof** (night of 27 to 28 Dec 2026): not one but all five finished stream videos were made again, and three new ones beside them. Counted in the five, old version against new:
+
+| | Before | Now |
+|---|---|---|
+| Funny things in all (memes, jokes, music, looks, titles) | 123 | 447 |
+| Meme clips | 33, no label | 104, 85 of them with a label |
+| Music at a moment | none | 112 pieces |
+| Written jokes, freezes and black cards with a sound | 29 of 49 | 162 of 163 (one is silent on purpose) |
+| An ending card | none | every video |
+
+Of the 104 memes one was also in the old version of its video. A stranger's view (a helper who watches like somebody on YouTube) gave the five between 6.8 and 7.9 of 10, some of them before the last repairs.
+
+**Honest limits:** the music shelf is small (59 pieces), so some pieces come back in more than one video. The sound was measured, nobody listened to it: he does that before he uploads.

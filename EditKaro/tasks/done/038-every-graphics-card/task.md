@@ -1,6 +1,6 @@
 # EK-038: Every make of graphics card
 
-- **Status:** approved, building
+- **Status:** done (26 Dec 2026)
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** big (four phases, one window each)

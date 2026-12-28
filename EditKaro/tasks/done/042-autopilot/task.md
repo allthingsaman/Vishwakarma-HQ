@@ -1,6 +1,6 @@
 # EK-042: Autopilot: one word, no questions
 
-- **Status:** built (27 Dec 2026); the first stream made with it is the proof
+- **Status:** done (28 Dec 2026)
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** one window
@@ -39,5 +39,6 @@ Settings `"autopilot": false`; for one video "ask me".
 Posting by itself. A picture or a short film of the feature for the README: together with the next demo pictures.
 
 ## Result
-Built on 27 Dec 2026 on `develop`. Open: the first stream from start to finish without a question.
+Built on 27 Dec 2026 on `develop`. **The proof:** in the night of 27 to 28 Dec 2026 eight videos of 10 to 12 minutes were made from his streams without one question, each with its list of what was decided for him
+(`autopilot <video> --report`) and what to look at before the upload.
 A raw video on autopilot is not tried before the release (his word, 27 Dec 2026): he does it himself later, and until then the README says that it is new.

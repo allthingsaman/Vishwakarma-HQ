@@ -1,6 +1,6 @@
 # EK-032: Documentaries (your voice, and the pictures tell the story)
 
-- **Status:** approved, building
+- **Status:** done (26 Dec 2026)
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** big (four phases, one window each, and a trial of 3 to 5 minutes)

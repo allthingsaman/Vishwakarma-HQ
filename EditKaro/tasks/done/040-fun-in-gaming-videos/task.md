@@ -1,6 +1,6 @@
 # EK-040: Gaming videos that are fun (teaser, beep, memes, emojis, sounds)
 
-- **Status:** approved, building
+- **Status:** done (26 Dec 2026)
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** big (four phases: learn, collect, place, check)
