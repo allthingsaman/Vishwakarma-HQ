@@ -1,0 +1,44 @@
+# SH-004: EditKaro learns from your own viewers
+
+- **Status:** waiting for yes
+- **Project:** PostKaro (reads the numbers), EditKaro (learns from them)
+- **Kind:** feature
+- **Size:** big (two phases, one window each: PostKaro first, then EditKaro)
+- **Asked:** 28 Dec 2026, in the chat, together with [EK-045](../../../../EditKaro/tasks/pending/045-humour-that-stays-current/task.md)
+- **Approved:**
+- **Spec:** [spec.md](spec.md)
+
+## What you want
+- "Learning from real views": which jokes, scenes and openings keep your viewers watching, and where they leave.
+- EditKaro gets better with every video you upload, without you having to explain it.
+
+## Why
+- PostKaro already reads views, likes, comments and how much of a video was watched. EditKaro never looks at it.
+- Nobody reads **where** people leave or go back, or what they write about a moment. YouTube gives both.
+- EditKaro knows the exact second of every joke, meme, scene and zoom in the finished video. Put side by side, the two answer the real question: did it work?
+
+## How it will work
+1. **PostKaro** reads, 3, 7 and 28 days after the upload, the curve of who is still watching (100 points over the video) and compares it with videos of the same length.
+2. **EditKaro** lays the curve over its own edit: this joke kept people, in this quiet part many left, this moment was watched twice. Comments that name a time ("3:41") count for that moment.
+   No viewer's name is kept.
+3. **You see it in plain words** on the watch page: "The opening lost a third of the viewers. The blood group report was watched twice."
+4. **Few viewers, no lesson.** A video that only a few people saw is shown, but nothing is learned from it.
+5. **A pattern becomes a rule only with your yes,** and only when several videos show it, as with every rule today.
+
+## Done when
+- For one of your uploaded videos, `python run.py viewers <project>` shows the curve over the edit and names the three best and the three weakest moments with their time.
+- The same page says how many people that is based on, and "too few to tell" when it is so.
+- A pattern in several videos is offered as a rule in one sentence; nothing changes without your yes.
+- The tests of both projects pass, with new tests for what changed.
+
+## The way back
+EditKaro's settings.json `"learn_viewers": false`. PostKaro reads one number more; it changes nothing it does today.
+
+## What I need from you
+Nothing now. The eight stream videos have to be uploaded first; the first useful numbers come about ten days later.
+
+## Not in this task
+- What viewers of other people's popular videos replay: EK-045, phase 3.
+- Titles and thumbnails: Gravity.
+
+## Result

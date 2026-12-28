@@ -70,6 +70,9 @@ EditKaro's.
 | EK-042 | [Autopilot: one word, no questions](tasks/done/042-autopilot/task.md) | feature | done (28 Dec 2026) |
 | EK-043 | [The text animations creators use](tasks/done/043-text-animations/task.md) | feature | done (28 Dec 2026) |
 | EK-044 | [The watch page: the finished video, its storyboard, and boxes for your feedback](tasks/done/044-watch-page/task.md) | feature | done (28 Dec 2026) |
+| EK-045 | [Humour that stays current in gaming videos](tasks/pending/045-humour-that-stays-current/task.md) | feature | waiting for yes (28 Dec 2026; four phases) |
+| EK-046 | [More than one video from a stream, only when it is really there](tasks/pending/046-more-videos-from-one-stream/task.md) | feature | waiting for yes (28 Dec 2026; one window) |
+| EK-047 | [An advert for your website, app or product, in your own voice](tasks/pending/047-adverts-in-your-own-voice/task.md) | feature | waiting for yes (28 Dec 2026; two phases) |
 
 EK-001 to EK-007 came from the owner's review of a benchmark re-edit (15 Dec 2026). EK-008 and EK-009 were Claude's
 ideas, approved by the owner. EK-010 to EK-012 were the owner's ideas of 16 Dec 2026, built in phases, one window
@@ -140,3 +143,4 @@ made the edit: elsewhere, build with the unit tests and leave that check as an o
 | ID | Task | Projects | Status |
 |---|---|---|---|
 | SH-001 | [The Vishwakarma website](../shared/tasks/pending/001-vishwakarma-website/task.md) | all six | online since 26 Dec 2026: [its page on the website](https://allthingsaman.github.io/vishwakarma/editkaro.html) |
+| SH-004 | [EditKaro learns from your own viewers](../shared/tasks/pending/004-learn-from-real-viewers/task.md) | PostKaro, EditKaro | waiting for yes (28 Dec 2026; PostKaro first, then EditKaro) |
