@@ -1,11 +1,11 @@
 # EK-049: The gaming library comes with your first gaming video, not before
 
-- **Status:** waiting for yes
+- **Status:** approved
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** one window
 - **Asked:** 28 Dec 2026, in the chat
-- **Approved:**
+- **Approved:** 28 Dec 2026: "I am approving the EK049 and 048 both"
 - **Spec:** [spec.md](spec.md)
 
 ## What you want

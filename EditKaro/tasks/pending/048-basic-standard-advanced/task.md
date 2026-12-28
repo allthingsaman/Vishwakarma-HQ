@@ -36,8 +36,8 @@
 ## Which mode were your finished videos?
 - **The film review: advanced.** 17 researchers, three looks of the critic. It paid off: after the first repairs the B-roll went from 2.1 to 8.1 of 10, the whole edit from 7.7 to 9.0.
 - **The stream videos: standard,** with a stranger's look or two on top. Seven of eight had one look of the critic. In the one with three, the score went from 7.9 to 9.0. Another stranger's look brought between nothing and 0.8 points.
-- **My advice:** advanced for reviews. For streams standard already gave the videos you liked; advanced for the ones you expect most from. Your default is advanced everywhere, as you said, until you say
-  "standard for streams".
+- **My advice:** advanced for reviews. For streams standard already gave the videos you liked; advanced for the ones you expect most from. Decided: your default is advanced everywhere, streams
+  too (28 Dec 2026: "I want you to keep my mode as advanced").
 
 ## Done when
 - "edit the whole video in basic mode: <path>", the same with standard and advanced, and with autopilot: each does what its column says, and the first message names the mode.
