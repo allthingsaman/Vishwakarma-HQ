@@ -6,7 +6,7 @@ creator checks and exports it. Made for creators who talk to the camera, in Hind
 
 - **Code:** [github.com/allthingsaman/EditKaro](https://github.com/allthingsaman/EditKaro) (its README, user guide and
   `CHANGELOG.md`)
-- **State:** complete (2.4.0, 28 Dec 2026: EK-032 to EK-038 and EK-040 to EK-043, prepared on `develop`; the merge into `main` and the tag are the owner's step). EK-039 (a desktop app) is on hold.
+- **State:** complete (2.5.0, 28 Dec 2026: EK-044, prepared on `develop`; the merge into `main` and the tag are the owner's step; 2.4.0 came out the same day). EK-039 (a desktop app) is on hold.
 - **Building a task:** a fresh Claude window opened inside the `EditKaro` folder (its skills load only there), on the
   `develop` branch. How EditKaro tests and releases: its own `CLAUDE.md`.
 - **Rules for its tasks:** tests use made-up examples (Ramayan ones), never a real video's lines. Never name the
@@ -69,6 +69,7 @@ EditKaro's.
 | EK-041 | [Stream videos made for entertainment (many memes, music at the moment, a meme library that stays fresh)](tasks/done/041-entertainment-videos/task.md) | feature | done (28 Dec 2026) |
 | EK-042 | [Autopilot: one word, no questions](tasks/done/042-autopilot/task.md) | feature | done (28 Dec 2026) |
 | EK-043 | [The text animations creators use](tasks/done/043-text-animations/task.md) | feature | done (28 Dec 2026) |
+| EK-044 | [The watch page: the finished video, its storyboard, and boxes for your feedback](tasks/done/044-watch-page/task.md) | feature | done (28 Dec 2026) |
 
 EK-001 to EK-007 came from the owner's review of a benchmark re-edit (15 Dec 2026). EK-008 and EK-009 were Claude's
 ideas, approved by the owner. EK-010 to EK-012 were the owner's ideas of 16 Dec 2026, built in phases, one window
