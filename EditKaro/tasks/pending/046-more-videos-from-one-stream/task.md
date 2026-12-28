@@ -1,11 +1,11 @@
 # EK-046: More than one video from a stream, only when it is really there
 
-- **Status:** waiting for yes
+- **Status:** approved
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** one window
 - **Asked:** 28 Dec 2026, in the chat: "Suppose you cut down a video of 10 to 15 minutes from my live stream. But what if there is more?"
-- **Approved:**
+- **Approved:** 28 Dec 2026: "I am approving all the tasks from 45 to 48, and also a share 004 as well"
 - **Spec:** [spec.md](spec.md)
 
 ## What you want

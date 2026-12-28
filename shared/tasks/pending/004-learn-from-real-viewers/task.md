@@ -1,11 +1,11 @@
 # SH-004: EditKaro learns from your own viewers
 
-- **Status:** waiting for yes
+- **Status:** approved
 - **Project:** PostKaro (reads the numbers), EditKaro (learns from them)
 - **Kind:** feature
 - **Size:** big (two phases, one window each: PostKaro first, then EditKaro)
 - **Asked:** 28 Dec 2026, in the chat, together with [EK-045](../../../../EditKaro/tasks/pending/045-humour-that-stays-current/task.md)
-- **Approved:**
+- **Approved:** 28 Dec 2026: "I am approving all the tasks from 45 to 48, and also a share 004 as well"
 - **Spec:** [spec.md](spec.md)
 
 ## What you want

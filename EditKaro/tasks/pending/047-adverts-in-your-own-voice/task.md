@@ -1,11 +1,11 @@
 # EK-047: An advert for your website, app or product, in your own voice
 
-- **Status:** waiting for yes
+- **Status:** approved
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** big (two phases, one window each)
 - **Asked:** 28 Dec 2026, in the chat: "I want that to be a feature as well"
-- **Approved:**
+- **Approved:** 28 Dec 2026: "I am approving all the tasks from 45 to 48, and also a share 004 as well"
 - **Spec:** [spec.md](spec.md)
 
 ## What you want

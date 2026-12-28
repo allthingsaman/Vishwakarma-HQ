@@ -1,11 +1,11 @@
 # EK-045: Humour that stays current in gaming videos
 
-- **Status:** waiting for yes
+- **Status:** approved
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** big (four phases, one window each)
 - **Asked:** 28 Dec 2026, in the chat, after the first eight stream videos were finished
-- **Approved:**
+- **Approved:** 28 Dec 2026: "I am approving all the tasks from 45 to 48, and also a share 004 as well"
 - **Spec:** [spec.md](spec.md)
 
 ## What you want

@@ -29,4 +29,4 @@ Work before December 2026 is recorded in PostKaro's release pages on GitHub.
 | ID | Task | Projects | Status |
 |---|---|---|---|
 | SH-001 | [The Vishwakarma website](../shared/tasks/pending/001-vishwakarma-website/task.md) | all six | online since 26 Dec 2026: [its page on the website](https://allthingsaman.github.io/vishwakarma/postkaro.html) |
-| SH-004 | [EditKaro learns from your own viewers](../shared/tasks/pending/004-learn-from-real-viewers/task.md) | PostKaro, EditKaro | waiting for yes (28 Dec 2026; PostKaro first, then EditKaro) |
+| SH-004 | [EditKaro learns from your own viewers](../shared/tasks/pending/004-learn-from-real-viewers/task.md) | PostKaro, EditKaro | approved (28 Dec 2026; PostKaro first, then EditKaro) |

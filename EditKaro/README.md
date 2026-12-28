@@ -70,9 +70,11 @@ EditKaro's.
 | EK-042 | [Autopilot: one word, no questions](tasks/done/042-autopilot/task.md) | feature | done (28 Dec 2026) |
 | EK-043 | [The text animations creators use](tasks/done/043-text-animations/task.md) | feature | done (28 Dec 2026) |
 | EK-044 | [The watch page: the finished video, its storyboard, and boxes for your feedback](tasks/done/044-watch-page/task.md) | feature | done (28 Dec 2026) |
-| EK-045 | [Humour that stays current in gaming videos](tasks/pending/045-humour-that-stays-current/task.md) | feature | waiting for yes (28 Dec 2026; four phases) |
-| EK-046 | [More than one video from a stream, only when it is really there](tasks/pending/046-more-videos-from-one-stream/task.md) | feature | waiting for yes (28 Dec 2026; one window) |
-| EK-047 | [An advert for your website, app or product, in your own voice](tasks/pending/047-adverts-in-your-own-voice/task.md) | feature | waiting for yes (28 Dec 2026; two phases) |
+| EK-045 | [Humour that stays current in gaming videos](tasks/pending/045-humour-that-stays-current/task.md) | feature | approved (28 Dec 2026; four phases) |
+| EK-046 | [More than one video from a stream, only when it is really there](tasks/pending/046-more-videos-from-one-stream/task.md) | feature | approved (28 Dec 2026; one window) |
+| EK-047 | [An advert for your website, app or product, in your own voice](tasks/pending/047-adverts-in-your-own-voice/task.md) | feature | approved (28 Dec 2026; two phases) |
+| EK-048 | [Three modes: basic, standard and advanced](tasks/pending/048-basic-standard-advanced/task.md) | feature and docs | approved (28 Dec 2026; two phases, after EK-045) |
+| EK-049 | [The gaming library comes with your first gaming video, not before](tasks/pending/049-gaming-library-only-for-gamers/task.md) | feature | waiting for yes (28 Dec 2026; one window) |
 
 EK-001 to EK-007 came from the owner's review of a benchmark re-edit (15 Dec 2026). EK-008 and EK-009 were Claude's
 ideas, approved by the owner. EK-010 to EK-012 were the owner's ideas of 16 Dec 2026, built in phases, one window
@@ -81,6 +83,16 @@ here. EK-016 to EK-021 came from his full edit of a film review (22-23 Dec 2026)
 EditKaro noted for itself during that edit. EK-022 to EK-029 came from a talk with the owner on 25 Dec 2026 about what
 EditKaro should do next. EK-032 to EK-039 are what was left on 26 Dec 2026, when the owner asked what could still be better: the urgent things were
 done at once, the rest became tasks. EK-040 is his wish of the same evening, for the videos from his live streams.
+
+## Build order (EK-045 to EK-049, SH-004)
+
+One fresh window for each line, opened in the EditKaro folder, on `develop`. 2.5.0 comes out before them; they become the next release.
+1. EK-046 (more than one video from a stream)
+2. EK-045 phases 1 to 4 (current humour)
+3. EK-049 (the gaming library only for gamers), when he has said yes
+4. EK-048 phases 1 and 2 (the modes, then measuring and all the docs)
+5. EK-047 phases 1 and 2 (adverts; phase 1 needs his recording at its end)
+6. SH-004 (his viewers), when the first stream videos have been online for a week; its first phase in the PostKaro folder
 
 ## Build order (EK-032 to EK-040)
 
@@ -143,4 +155,4 @@ made the edit: elsewhere, build with the unit tests and leave that check as an o
 | ID | Task | Projects | Status |
 |---|---|---|---|
 | SH-001 | [The Vishwakarma website](../shared/tasks/pending/001-vishwakarma-website/task.md) | all six | online since 26 Dec 2026: [its page on the website](https://allthingsaman.github.io/vishwakarma/editkaro.html) |
-| SH-004 | [EditKaro learns from your own viewers](../shared/tasks/pending/004-learn-from-real-viewers/task.md) | PostKaro, EditKaro | waiting for yes (28 Dec 2026; PostKaro first, then EditKaro) |
+| SH-004 | [EditKaro learns from your own viewers](../shared/tasks/pending/004-learn-from-real-viewers/task.md) | PostKaro, EditKaro | approved (28 Dec 2026; PostKaro first, then EditKaro) |
