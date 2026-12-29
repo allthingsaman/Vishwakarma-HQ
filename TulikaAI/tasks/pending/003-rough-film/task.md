@@ -1,6 +1,6 @@
 # TA-003: The rough film: you see the whole film as a sketch before it is made
 
-- **Status:** waiting for yes (after TA-002)
+- **Status:** on hold (29 Dec 2026, the owner: "we have to hold it for months", until he has a computer that can make AI video itself); after TA-002
 - **Project:** TulikaAI
 - **Kind:** feature
 - **Size:** big (two phases, one window each)

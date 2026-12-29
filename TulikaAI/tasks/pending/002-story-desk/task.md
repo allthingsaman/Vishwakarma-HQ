@@ -1,6 +1,6 @@
 # TA-002: The story desk: you give an idea, Tulika writes the story, you say yes
 
-- **Status:** waiting for yes
+- **Status:** on hold (29 Dec 2026, the owner: "we have to hold it for months", until he has a computer that can make AI video itself)
 - **Project:** TulikaAI
 - **Kind:** feature (the first app code)
 - **Size:** one window

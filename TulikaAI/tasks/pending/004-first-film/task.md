@@ -1,6 +1,6 @@
 # TA-004: The first film: 60 to 90 seconds, finished
 
-- **Status:** waiting for yes (after TA-003)
+- **Status:** on hold (29 Dec 2026, the owner: "we have to hold it for months", until he has a computer that can make AI video itself); after TA-003
 - **Project:** TulikaAI
 - **Kind:** feature
 - **Size:** big (one window, perhaps two)
