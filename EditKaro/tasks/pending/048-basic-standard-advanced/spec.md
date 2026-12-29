@@ -1,7 +1,7 @@
 # Spec EK-048: Three modes: basic, standard and advanced
 
 - **Written:** 28 Dec 2026
-- **Research last checked:** 28 Dec 2026
+- **Research last checked:** 30 Dec 2026
 - **Code:** EditKaro, built on `develop`, after EK-045
 
 Read [task.md](task.md) first: it says what is wanted. This spec says how.
@@ -59,3 +59,14 @@ Listed in phase 2; CLAUDE.md, CHANGELOG.md and the skills too.
 - A second risk is that the owner's next video changes by itself. His copy is set to advanced in the same commit that brings the modes.
 
 ## Changes while building
+(research last checked: 30 Dec 2026; the words are ClipKaro's: "Quick (basic)", "Standard, say nothing", "Deep (advanced)", "Not sure? Use Standard")
+1. **Not `settings(pdir)` but `modes.value(pdir, switch)` beside it.** The mode is only looked up where a switch of the table is read. So a check can't follow a mode by accident, and nothing else in the app had to change.
+2. **`"research": "library"` is new, instead of `"quick"` for basic.** "Quick" also switches off the library and the look for newer footage, and the task says "the library first" for basic and "the library and the search steps stay" for standard. In "library" no helper
+   researches: code gives every person and film an empty answer, and the search goes its usual way (library, newer official footage, the place's own steps). "Quick B-roll" still means what it meant.
+3. **A fourth new switch, `"gaming_music_looks"`.** The task's table gives music and effects over the picture only from standard on, and no switch did that.
+4. **`min_score` is not in the table.** The bar is the same in every mode; only the number of rounds differs. In standard an edit may therefore end under 9.5, and the message says the honest score.
+5. **What is done stays.** Changed in the middle: a place that was searched, a joke the judge chose, a drawn joke that is built, a proof card with its page, a researcher's answer: all stay. `mode` names the one thing that is half done (a critic who had begun).
+6. **`"asked": true`** on one entry brings back one thing the mode leaves out (a clip where nobody is named, one song, one drawn joke). The task asks for this: "one word brings it back".
+7. A note for basic that the spec didn't have: `broll --check` lists places where the name isn't said just before (it came out of the look at the real film review).
+8. A project of a stream made before the modes gets today's setting for the videos made from it from now on.
+9. `python run.py usage <project>` is left out (part 3).

@@ -73,7 +73,7 @@ EditKaro's.
 | EK-045 | [Humour that stays current in gaming videos](tasks/pending/045-humour-that-stays-current/task.md) | feature | built (30 Dec 2026), waits for his look |
 | EK-046 | [More than one video from a stream, only when it is really there](tasks/done/046-more-videos-from-one-stream/task.md) | feature | done (29 Dec 2026) |
 | EK-047 | [An advert for your website, app or product, in your own voice](tasks/pending/047-adverts-in-your-own-voice/task.md) | feature | approved (28 Dec 2026; two phases) |
-| EK-048 | [Three modes: basic, standard and advanced](tasks/pending/048-basic-standard-advanced/task.md) | feature and docs | approved (28 Dec 2026; two phases, after EK-045) |
+| EK-048 | [Three modes: basic, standard and advanced](tasks/pending/048-basic-standard-advanced/task.md) | feature and docs | approved; phase 1 built (30 Dec 2026), phase 2 to come |
 | EK-049 | [The gaming library comes with your first gaming video, not before](tasks/done/049-gaming-library-only-for-gamers/task.md) | feature | done (29 Dec 2026) |
 | EK-050 | [Moving graphics drawn on the graphics card](tasks/pending/050-moving-graphics-on-the-card/task.md) | feature (speed) | waiting for yes (written 29 Dec 2026) |
 | EK-051 | [In a stream, good gameplay counts too, even when you are quiet](tasks/done/051-action-counts-too/task.md) | feature | done (29 Dec 2026) |
@@ -88,13 +88,12 @@ done at once, the rest became tasks. EK-040 is his wish of the same evening, for
 
 ## Build order (EK-045 to EK-049, SH-004)
 
-One fresh window for each line, opened in the EditKaro folder, on `develop`. 2.5.0 comes out before them; they become the next release.
-1. EK-049 (the gaming library comes with the first gaming video; moved to the front on 29 Dec 2026: a new user has no memes until then, and ClipKaro's CK-010 needs it too)
-2. EK-046 (more than one video from a stream)
-3. EK-045 phases 1 to 4 (current humour)
-4. EK-048 phases 1 and 2 (the modes, then measuring and all the docs)
-5. EK-047 phases 1 and 2 (adverts; phase 1 needs his recording at its end)
-6. SH-004 (his viewers), when the first stream videos have been online for a week; its first phase in the PostKaro folder
+One fresh window for each line, opened in the EditKaro folder, on `develop`. Built in the night of 29 to 30 December 2026: EK-049, EK-046, EK-051, EK-045 (all four phases) and EK-048 phase 1. They become the
+next release together with what is left:
+1. EK-045: his picks on the joke page, and the first stream edited with it
+2. EK-048 phase 2 (the modes measured in three real edits, then all the docs)
+3. EK-047 phases 1 and 2 (adverts; phase 1 needs his recording at its end)
+4. SH-004 (his viewers), when the first stream videos have been online for a week; its first phase in the PostKaro folder
 
 EK-050 (graphics on the card) is small and fits in anywhere, after his yes.
 
