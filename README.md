@@ -56,8 +56,8 @@ A website designer inside Claude Code: designs new pages, or audits and redesign
 <td align="center" width="33%" valign="top">
 <br><br><b>🎬</b><br><br>
 <b><a href="https://github.com/allthingsaman/TulikaAI">Tulika AI</a></b><br>
-Videos made from nothing: a documentary from a topic, an ad from a website, a comic turned into animation.<br>
-<img src="https://img.shields.io/badge/status-planned%2C%20starting-blue" alt="Planned, the build starts next"><br>
+An AI filmmaker: a film from an idea. The story comes first; documentaries, ads and comics follow.<br>
+<img src="https://img.shields.io/badge/status-planned%2C%20starting-blue" alt="Researched, the first tasks are written"><br>
 <a href="TulikaAI/">The plan</a>
 </td>
 </tr>

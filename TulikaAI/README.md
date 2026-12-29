@@ -1,11 +1,12 @@
 # Tulika AI
 
-**Videos made from nothing.** Give it a topic, a brand's website, a comic, or a story with a design, and it makes the
-video: researched, written, voiced, drawn and put together. *Tulika* is Hindi for an artist's brush.
+**An AI filmmaker: a film from an idea.** The creator gives the idea. Tulika AI writes the story, the creator reads it and
+says yes, and then it makes the film: the shots, the pictures, the sound, the edit. Stories come first; documentaries, ads
+and comics follow. *Tulika* is Hindi for an artist's brush.
 
 - **State:** the research is done (TA-001, 26 Dec 2026). The first three build tasks are written and **wait for the owner's yes**; nothing is built yet; the
   work happens mainly on the owner's Windows computer.
-  Only the AI scenes need more than that: a graphics card rented for a few hours per video, from Phase 3.
+  The first film costs no money. Only rich AI pictures and AI video need more, later, with the price shown first.
 - **The vision, in the owner's words (26 Dec 2026):** an AI filmmaker. "I will give it the idea about my filmmaking, and
   it will just make my idea and make the video out of it." It learned first (TA-001), and one rule is
   fixed: the story is written first, the owner approves it, and only then is any picture made.
@@ -60,7 +61,7 @@ Each step becomes a task here when its turn comes, one window per piece.
 | TA-003 | [The rough film: you see the whole film as a sketch before it is made](tasks/pending/003-rough-film/task.md) | feature | waiting for yes (after TA-002) |
 | TA-004 | [The first film: 60 to 90 seconds, finished](tasks/pending/004-first-film/task.md) | feature | waiting for yes (after TA-003) |
 
-Built one after the other, each in a fresh window opened in the `TulikaAI` folder, on `develop`. The three cost no money. The phases above are the older plan: stories come first now, and documentaries, ads and comics follow.
+Built one after the other, each in a fresh window opened in the `TulikaAI` folder, on `develop`. The three cost no money. The owner's answers of 29 Dec 2026 are in each task ("Your answers").
 
 ## Shared tasks
 

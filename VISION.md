@@ -45,7 +45,7 @@ The picture is on the [front page](README.md#how-they-work-together). In words:
 | ClipKaro, PostKaro, EditKaro, DesignKaro | Complete: they do what they were made for. What is left is polish and new ideas. |
 | Gravity | New (December 2026): it makes thumbnails from real pictures; titles, descriptions and learning from tests are next. |
 | Vidur | Running every day, and growing: new ideas keep coming. |
-| Tulika AI | Planned in detail, and its first tests are on [GitHub](https://github.com/allthingsaman/TulikaAI). The build starts next; the AI scenes wait for a rented graphics card. |
+| Tulika AI | Researched (26 Dec 2026): a filmmaking playbook, the rules for earning, and its first tests are on [GitHub](https://github.com/allthingsaman/TulikaAI). Stories come first. The first three build tasks are written and wait for a yes; the first film costs no money. |
 
 ## On hold: desktop apps
 
