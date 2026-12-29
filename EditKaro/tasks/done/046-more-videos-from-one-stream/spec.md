@@ -1,7 +1,7 @@
 # Spec EK-046: More than one video from a stream, only when it is really there
 
 - **Written:** 28 Dec 2026
-- **Research last checked:** 28 Dec 2026
+- **Research last checked:** 29 Dec 2026
 - **Code:** EditKaro, built on `develop`
 
 Read [task.md](task.md) first: it says what is wanted. This spec says how.
@@ -68,3 +68,18 @@ The edit-video skill (streams, autopilot), the stream-reader helper, `docs/usage
 - The other risk is a judge that never says yes. The made-up stream with two strong stories is the check.
 
 ## Changes while building
+1. **Two helpers of their own instead of two more jobs for the stream reader.** A helper reads its whole job description: with "JOB: MORE" in it the chooser would have heard of a second video, and the judge that one of the ideas is
+   the first. So `editkaro-more-videos` and `editkaro-video-judge`. For the same reason CLAUDE.md only points to the docs (helpers may read it).
+2. **What the judge doesn't get:** titles, strengths, the chooser's and the finder's reasons, scene numbers of the stream. Every scene is told in the words of the helper that read the stream, with what is said there (up to 260 letters). Which letter is which
+   stands in `stream/judge-key.json`. The order is mixed by the content (the same stream always gives the same order; in the test both orders happen).
+   Source for the care: other people's tests of models as judges (2025 and 2026): the place in the list and the length sway them; one test changed 87 of 300 answers by turning A and B round. So each idea gets its own yes / no / unsure instead of a winner.
+3. **`check_choice()` for a further video** doesn't ask why the strongest scenes of the stream are not in it: they belong to another story.
+4. **An older mistake found and mended:** opening a stream's list again after its video was made wrote the list new and lost the yes (7 of the eight streams: the careful words move an edge a little), or refused the opening's words (3 of the eight).
+   A list that became a video now stays until `--undo`.
+5. **"Weaker than your first one" needs half a point.** Two strangers who saw the same video of his differ by that much (7.3, 7.3, 7.8). Less than that is called neither better nor weaker; both scores are shown.
+6. On autopilot code itself refuses to start video 2 while the first one isn't saved with every check made, and for anything but "make". His words (`--note`) always win.
+7. The helper's `WRITE:` line names the real folder when the output folder is another one (a trial): else a trial would have written into his real projects.
+8. The finder wrote its spare scenes with a reason instead of only numbers: both forms are read now, in every choice of a stream.
+9. The last line of `--more` on autopilot said "the first video's message says it to him" also when the answer was no. Now it says which of the three it is: made, offered, or nothing.
+10. **A second video after the clean-up:** without the stream's recording `--video 2 --approve` ended in an error text of code. Now it says which file is missing, before anything is heard again. Docs and skill: keep the recording until an offered second video is decided.
+11. Research: nothing new on splitting one stream into several videos. Guides (makers of tools) say 2 to 4 a stream and "by story"; none measured it. His own streams stay the best evidence.

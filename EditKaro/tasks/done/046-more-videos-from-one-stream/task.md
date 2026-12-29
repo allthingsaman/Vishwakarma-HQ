@@ -1,6 +1,6 @@
 # EK-046: More than one video from a stream, only when it is really there
 
-- **Status:** approved
+- **Status:** done (29 Dec 2026)
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** one window
@@ -48,3 +48,32 @@ settings.json `"stream_videos": "one"`: one video from each stream, as today. Fo
 - One video from several streams.
 
 ## Result
+- **Each of his eight streams holds one video.** The made-up stream with two stories (a game about Lanka, 1 h 50 min) got two.
+
+| Stream | The finder | The judge on the second idea: click / watch to the end / still wanted after the first | Second idea: length, share of strong scenes | Answer |
+|---|---|---|---|---|
+| gta5-ep1 | no second idea | - | - | one video |
+| gta5-ep3 | one idea | yes / no / yes | 6:30, 14 % | one video |
+| gta5-ep4 | no second idea | - | - | one video |
+| gta6-chapter3-a | no second idea | - | - | one video |
+| gta6-chapter3-b | one idea | yes / yes / **no** | 4:27, 54 %, 4 scenes shared | one video (the idea alone was liked: could be a short clip) |
+| lucia | one idea | yes / no / yes | 4:25, 20 %, 2 scenes shared | one video |
+| wukong | no second idea | - | - | one video |
+| tsushima | no second idea | - | - | one video |
+| made-up (Lanka) | one idea | yes / yes / yes | 13:26, 80 %, 1 scene shared | **two videos** |
+
+- The judge didn't know which idea was the first video: that one had the letter A once and B three times.
+- The made-up stream went on: both lists became projects of their own (13 and 12 scenes), and `takes` ran on the second one. Without his words code refused to begin the second one while the first isn't edited, as it should.
+- `python run.py stream <stream> --more`: a fresh look after the first video, then a blind judge, then the answer. `--video 2` works on the second list, `--videos one` = "only one video from this stream", settings `"stream_videos": "one"`.
+- The first video's choice: for all eight streams the text its chooser reads is **letter for letter** what the old code wrote (both codes run on the same copies: `D:/EditKaro/night-work/ek-046/before.json`, `after.json`, `compare.py`).
+  Its input never held an "other" part: that stood only in the helper's job, and is gone from there. The eight existing lists are read with the same scenes ticked, and with their yes.
+
+**Decided for him while he was away** (say it, and it changes):
+- Offered or made is decided by the judge's three answers only. To change it: "never make a second one by yourself, only tell me" (then `make` would have to become `offer`: one word in `morevideos.verdicts`).
+- A "no" is not told to him in the first video's message (`--more` shows it). To change it: "always tell me why there is no second one".
+- Several further videos: the best one gets number 2. When the judge would not watch both of two further ones, the second is offered.
+- A second video that he names a length for ("make the second one 12 minutes") is filled up to it like a first one; without a length it is as long as its story.
+
+**Checked by the main window** (29 Dec 2026): it started the finders and the judges fresh, each with one line and nothing else, read the inputs for hints about the first video (none), and ran the full tests (2,453, none failed).
+
+**Not done:** no second video was edited; the first stream with two stories will be the first real test. An unsure judge came up only in the tests.
