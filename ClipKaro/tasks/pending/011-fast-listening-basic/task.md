@@ -1,0 +1,39 @@
+# CK-011: Fast listening in basic mode
+
+- **Status:** waiting for yes
+- **Project:** ClipKaro
+- **Kind:** feature
+- **Size:** one window
+- **Asked:** 29 December 2026, in the talk about gaming clips
+- **Approved:** not yet
+- **Spec:** [spec.md](spec.md)
+
+## What you want
+In his words: "standard and advanced stays exactly as they are. Basic get the fast way."
+
+- **Basic (quick) mode** listens to a long Hindi or Hinglish video the fast way, to find the moments.
+- **The picked clips are heard again the careful way**, so their captions are as good as today.
+- **Standard and advanced mode do not change at all.**
+
+## Why
+Writing down the words is the longest wait on a long stream. EditKaro has a fast listener. On his 2 h 34 min GTA 6
+stream it would take about 16 minutes in place of about 40.
+
+It is not good enough for the other modes: on the 44 picked clips, 28 of 125 lines that a second model had confirmed
+were missing (22 %), mostly shouts at the big moments.
+
+## Done when
+- In basic mode his 2 h 34 min stream is written down in under 20 minutes on his laptop.
+- No caption is ever made from the fast words: a test holds this.
+- Standard and advanced give the same transcript as before, by the same steps: a test holds this.
+- He is told in the report that basic listened the fast way and can miss a moment.
+
+## The way back
+`"basic_listening": "careful"` in settings.json.
+
+## Not in this task
+- Fewer words lost by the fast listener itself.
+- English videos: they already use a fast way in every mode.
+
+## Result
+Not built yet.

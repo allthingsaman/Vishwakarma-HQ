@@ -27,6 +27,9 @@ captions that appear word by word, in Hindi, Hinglish and English.
 | CK-006 | [Eagle Eye finds long fights too (it uses the gunfire and crash marks ClipKaro already makes)](tasks/done/006-eagle-eye-long-fights/task.md) | fix | done (22 Dec 2026) |
 | CK-007 | [Lips and voice stay together, and "more clips" shows every good idea](tasks/done/007-lips-in-step-and-saved-ideas/task.md) | fix | done (23 Dec 2026) |
 | CK-008 | [Use the graphics card wherever it saves time, and never crash when it is busy](tasks/pending/008-use-the-graphics-card/task.md) | feature | building (phase 1 of 4 done, 23 Dec 2026) |
+| CK-009 | [Face on top, game below (the new default for gameplay clips)](tasks/pending/009-face-on-top/task.md) | feature | waiting for yes |
+| CK-010 | [Decorated gaming clips (a meme, a large face or a freeze, where the moment needs it)](tasks/pending/010-decorated-gaming-clips/task.md) | feature | waiting for yes |
+| CK-011 | [Fast listening in basic mode](tasks/pending/011-fast-listening-basic/task.md) | feature | waiting for yes |
 
 Work before December 2026 is recorded in ClipKaro's own docs (`docs/roadmap-v3.md` and the release pages).
 
