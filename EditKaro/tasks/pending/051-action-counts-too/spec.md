@@ -1,4 +1,4 @@
-# Spec EK-051: In a stream, good action counts too, even when you are quiet
+# Spec EK-051: In a stream, good gameplay counts too, even when you are quiet
 
 - **Written:** 29 Dec 2026
 - **Research last checked:** 29 Dec 2026 (only the measurements below; nothing was searched online yet)
@@ -51,3 +51,5 @@ A commit after every step.
 - The risk is loud, long action that pushes out jokes: that is why it points and never decides, and why the check looks at four streams.
 
 ## Changes while building
+- **29 Dec 2026, his words while it was being built:** good gameplay, not only action, and found without him telling. So the closer look goes to every stretch he plays without talking (loudness is only a hint), and the setting is
+  `"gaming_gameplay"`.

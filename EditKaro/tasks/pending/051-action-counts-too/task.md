@@ -1,4 +1,4 @@
-# EK-051: In a stream, good action counts too, even when you are quiet
+# EK-051: In a stream, good gameplay counts too, even when you are quiet
 
 - **Status:** approved
 - **Project:** EditKaro
@@ -12,28 +12,32 @@
 - "Build this feature for future, so our future streams didn't get cut by that way. It also rate good of the good gaming sequence which worth adding."
 - "I think that will be a small logical change in the code. Tell me what will it be, and I will see and will approve that as well."
 
+- Added the same evening: "We have to say good gameplay count too. Because suppose we are playing Ghost of Tsushima, so there a good gameplay can be another action as well. ... you have to find that on your own. Like I don't
+  have to tell you every time."
+
 ## Why the chase was missed
 - The helper that rates the scenes reads your words and sees one picture every 12 seconds. A chase in which you say little looks almost empty to it: it got 3 of 5 ("a few good shouts, but long").
 - The playing time counts what is said. Of the 100 seconds of the chase only 27 counted.
 - It went to the reserve list without a reason, although the video had more than three minutes of room.
 
 ## How it will work
-1. **A new mark: "the game is loud and you are quiet".** EditKaro measures the loudness already. Tried on your eight streams: it points at 17 of about 530 scenes, nearly all of them real action, and the ambulance chase is second on Lucia's list.
-2. **There the helper looks closer:** a picture every 4 seconds instead of every 12.
-3. **Every scene is rated twice:** what is said, and what one sees. The better of the two counts. The question for the second one: would a stranger enjoy this with the game's sound and music, even if nobody talks?
-4. **It names the best seconds of the action** ("the police car burns"). Those count as playing time and stay in the cut.
-5. **Strong action that stays out needs a reason you can read,** as strong jokes do today. When there is room and it fits the story, it goes in.
+1. **It finds good gameplay by itself,** whatever the game: a chase, but also a duel won without a hit, a silent kill, a narrow escape, a clever way through, a boss beaten at last. It asks first what players of this game admire.
+2. **It looks closer wherever you play and say little:** a picture every 4 seconds instead of every 12. Loud stretches are named on top (tried on your eight streams: loud and quiet points at 17 of about 530 scenes, the ambulance chase among them).
+   Loudness alone would miss a silent kill, so it is only one of the hints.
+3. **Every scene is rated twice:** what is said, and how good the gameplay is to watch. The better of the two counts.
+4. **It names the best seconds** ("the police car burns"). Those count as playing time and stay in the cut.
+5. **Good gameplay that stays out needs a reason you can read,** as strong jokes do today. When there is room and it fits the story, it goes in.
 
-**What it is not:** no rule that every video must have action, and no number. A long gunfight in the dark where nothing changes still stays out.
+**What it is not:** no rule that every video must have such a scene, and no number. A long gunfight in the dark where nothing changes still stays out.
 
 ## Done when
-- The Lucia stream, rated again: the ambulance chase is chosen, or named with a reason you can read.
-- For your other seven streams you get a list of what would be rated differently. Nothing in those videos is changed.
+- The Lucia stream, rated again by helpers who were told nothing: the ambulance chase is chosen, or named with a reason you can read.
+- For Lucia, Tsushima, Wukong and GTA 5 episode 1 you get a list of what it found by itself and what would be rated differently. Nothing in those videos is changed.
 - A long, boring shootout is still left out.
 - EditKaro's own tests pass (`python run.py test --full`), with new tests for what changed.
 
 ## The way back
-settings.json `"gaming_action": false`: scenes are rated as today.
+settings.json `"gaming_gameplay": false`: scenes are rated as today.
 
 ## Not in this task
 - The chase in the Lucia video itself: that is put back by hand on 29 Dec 2026.
