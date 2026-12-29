@@ -1,7 +1,7 @@
 # Spec EK-049: The gaming library comes with your first gaming video, not before
 
 - **Written:** 28 Dec 2026
-- **Research last checked:** 28 Dec 2026
+- **Research last checked:** 29 Dec 2026
 - **Code:** EditKaro, built on `develop`
 
 Read [task.md](task.md) first: it says what is wanted. This spec says how.
@@ -61,3 +61,15 @@ A commit after every step.
 - One window, and about half an hour of fetching for the test.
 
 ## Changes while building
+- **The words said in a clip decide, and they are compared by their sound.** Tried with 220 clips whose words were known, each heard alone (as Hindi, then as English): at 74 % alike 78 % of the right ones pass and none of the wrong ones; at 56 % it is 83 % and 3.1 %. So 74 % is right; from 56 % on only when the whole name stands in the title too; lines under 8 letters must be clearer (22 of 100 wrong ones passed there).
+- **Heard one by one, not joined to one long sound:** joined, 66 of the 220 came out empty.
+- **What words can't decide gets one look:** memes without words, unclear ones, and everything popular now. The free picture-and-sound AI of the user's own key does it; without a key Claude looks at one sheet of pictures.
+- **Found only by filling it for real, and fixed:** remakes with other people, a list of a hundred memes, the sound of a meme over a white card, black cards at the end, half sounds, somebody else's gaming video with the meme in it, the words of another meme of the same list, a clip lost while the next result was tried.
+- **The music** is found by its exact title and length in an open archive, only with the licence that asks for the maker's name; the credit line comes from there. The archive's search was "too busy" all day; its plain list of files by name answered every time.
+- **An open sound library** answers ten times a day without an account, so sounds come from the video search too (title, length, nobody talks in it).
+- **The helper's packet lies in `output/meme-scout/`**, not in the library's folder: there a helper may write without a permission question.
+- **The hearing uses a speech model that is on the computer already.** The quick one (0.8 GB) is fetched only when there is none.
+- **A library that has something in it is left alone** (the owner's has 129 of the 150 already).
+- **While a removed library comes back, the process says so first:** a second gaming video would have started it twice.
+- **A site that refuses gets a long rest** (15, then 25 minutes, beside the edit), and what was removed waits for it: its address is good, so it is never looked for by name again. Found in the trial: the music archive said "too many" after some forty big files in an hour and a half and held up everything behind it. Its files come last now, a few seconds apart, and it is asked once, not four times.
+- Research last checked: 29 December 2026. Sources: the owner's own use of 294 memes, sounds and pieces of music in eight finished videos (read only); the search pages and help pages of the video, sound, clip and music sites tried that day; newspaper and magazine lists of the memes of the year from 27 November to 26 December 2026 (each name with its two places is in the private `popular.json`, never here); the speech model's own tests above.

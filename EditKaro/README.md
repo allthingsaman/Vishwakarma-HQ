@@ -74,7 +74,7 @@ EditKaro's.
 | EK-046 | [More than one video from a stream, only when it is really there](tasks/pending/046-more-videos-from-one-stream/task.md) | feature | approved (28 Dec 2026; one window) |
 | EK-047 | [An advert for your website, app or product, in your own voice](tasks/pending/047-adverts-in-your-own-voice/task.md) | feature | approved (28 Dec 2026; two phases) |
 | EK-048 | [Three modes: basic, standard and advanced](tasks/pending/048-basic-standard-advanced/task.md) | feature and docs | approved (28 Dec 2026; two phases, after EK-045) |
-| EK-049 | [The gaming library comes with your first gaming video, not before](tasks/pending/049-gaming-library-only-for-gamers/task.md) | feature | approved (28 Dec 2026; one window) |
+| EK-049 | [The gaming library comes with your first gaming video, not before](tasks/done/049-gaming-library-only-for-gamers/task.md) | feature | done (29 Dec 2026) |
 | EK-050 | [Moving graphics drawn on the graphics card](tasks/pending/050-moving-graphics-on-the-card/task.md) | feature (speed) | waiting for yes (written 29 Dec 2026) |
 
 EK-001 to EK-007 came from the owner's review of a benchmark re-edit (15 Dec 2026). EK-008 and EK-009 were Claude's
