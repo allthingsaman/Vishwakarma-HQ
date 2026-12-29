@@ -3,7 +3,7 @@
 **Videos made from nothing.** Give it a topic, a brand's website, a comic, or a story with a design, and it makes the
 video: researched, written, voiced, drawn and put together. *Tulika* is Hindi for an artist's brush.
 
-- **State:** the research is done (TA-001, 26 Dec 2026). **The plan is being talked through before anything is built**; the
+- **State:** the research is done (TA-001, 26 Dec 2026). The first three build tasks are written and **wait for the owner's yes**; nothing is built yet; the
   work happens mainly on the owner's Windows computer.
   Only the AI scenes need more than that: a graphics card rented for a few hours per video, from Phase 3.
 - **The vision, in the owner's words (26 Dec 2026):** an AI filmmaker. "I will give it the idea about my filmmaking, and
@@ -58,6 +58,11 @@ task here (TA-001 onwards), split into one window per piece.
 | ID | Task | Kind | Status |
 |---|---|---|---|
 | TA-001 | [Learn first: research AI filmmaking before anything is built](tasks/done/001-research-ai-filmmaking/task.md) | research | done (26 Dec 2026) |
+| TA-002 | [The story desk: you give an idea, Tulika writes the story, you say yes](tasks/pending/002-story-desk/task.md) | feature | waiting for yes (written 29 Dec 2026) |
+| TA-003 | [The rough film: you see the whole film as a sketch before it is made](tasks/pending/003-rough-film/task.md) | feature | waiting for yes (after TA-002) |
+| TA-004 | [The first film: 60 to 90 seconds, finished](tasks/pending/004-first-film/task.md) | feature | waiting for yes (after TA-003) |
+
+Built one after the other, each in a fresh window opened in the `TulikaAI` folder, on `develop`. The three cost no money. The phases above are the older plan: stories come first now, and documentaries, ads and comics follow.
 
 ## Shared tasks
 

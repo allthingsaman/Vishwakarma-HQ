@@ -1,0 +1,39 @@
+# TA-003: The rough film: you see the whole film as a sketch before it is made
+
+- **Status:** waiting for yes (after TA-002)
+- **Project:** TulikaAI
+- **Kind:** feature
+- **Size:** big (two phases, one window each)
+- **Asked:** 29 Dec 2026, in the chat: "let's prepare the task only"
+- **Approved:**
+- **Spec:** [spec.md](spec.md)
+
+## What you want
+A film from your idea, made the way a director works: every shot chosen for a reason, and you say yes before the work that costs time or money.
+
+## How it will work
+1. **The look, with your eyes:** the main character of your approved story, drawn three times: as a shadow figure in front of a lamp, as a paper cut-out, in a simple 3D world. A few seconds of movement each. You pick one.
+2. **The cast and the places:** every person, place and important thing with one picture. You say yes to the look.
+3. **The shots:** a list with the size, the angle, the camera move, the light, the length, and why. "Why is this one so close?" gets an answer.
+4. **The rough film:** one simple picture for every shot, with a rough voice and rough timing. You watch the whole film as a sketch. Beside every shot stands what it will cost (for this look: ₹0).
+5. You change it by number: "shot 7: closer". Then you say yes to the rough film.
+
+## What I need from you
+- **The look** you lean to. Suggested: shadow figures. You decide after you have seen all three.
+- **Faces of real people:** suggested: never by itself, only when you ask for it in a film.
+- The rough voice is your copied voice from EditKaro's demo. It stays on your computer.
+
+## Done when
+- You have picked a look from three moving samples.
+- You have watched the rough film of your first story and said yes to it.
+- Every shot has its reason, and the price of the whole film is known before it is made.
+- Tulika's own tests pass.
+
+## The way back
+Every step is a file of its own: "redo shot 7" touches only shot 7. The story stays as you approved it.
+
+## Not in this task
+- The finished pictures, your recorded voice, music: [TA-004](../004-first-film/task.md).
+- Pictures or video made by an AI model, and the test of your 3D blueprint idea (under $3, estimated): later, with its own yes.
+
+## Result

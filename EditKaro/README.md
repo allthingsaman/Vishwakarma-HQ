@@ -75,6 +75,7 @@ EditKaro's.
 | EK-047 | [An advert for your website, app or product, in your own voice](tasks/pending/047-adverts-in-your-own-voice/task.md) | feature | approved (28 Dec 2026; two phases) |
 | EK-048 | [Three modes: basic, standard and advanced](tasks/pending/048-basic-standard-advanced/task.md) | feature and docs | approved (28 Dec 2026; two phases, after EK-045) |
 | EK-049 | [The gaming library comes with your first gaming video, not before](tasks/pending/049-gaming-library-only-for-gamers/task.md) | feature | approved (28 Dec 2026; one window) |
+| EK-050 | [Moving graphics drawn on the graphics card](tasks/pending/050-moving-graphics-on-the-card/task.md) | feature (speed) | waiting for yes (written 29 Dec 2026) |
 
 EK-001 to EK-007 came from the owner's review of a benchmark re-edit (15 Dec 2026). EK-008 and EK-009 were Claude's
 ideas, approved by the owner. EK-010 to EK-012 were the owner's ideas of 16 Dec 2026, built in phases, one window
@@ -93,6 +94,8 @@ One fresh window for each line, opened in the EditKaro folder, on `develop`. 2.5
 4. EK-048 phases 1 and 2 (the modes, then measuring and all the docs)
 5. EK-047 phases 1 and 2 (adverts; phase 1 needs his recording at its end)
 6. SH-004 (his viewers), when the first stream videos have been online for a week; its first phase in the PostKaro folder
+
+EK-050 (graphics on the card) is small and fits in anywhere, after his yes.
 
 ## Build order (EK-032 to EK-040)
 
