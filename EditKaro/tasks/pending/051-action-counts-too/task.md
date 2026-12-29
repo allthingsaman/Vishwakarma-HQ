@@ -1,11 +1,11 @@
 # EK-051: In a stream, good action counts too, even when you are quiet
 
-- **Status:** waiting for yes
+- **Status:** approved
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** one window (small)
 - **Asked:** 29 Dec 2026, in the chat, after you missed the ambulance chase in the GTA 6 Lucia video
-- **Approved:**
+- **Approved:** 29 Dec 2026: "Yes, I am approving EK051 as described and build it tonight after the current pieces."
 - **Spec:** [spec.md](spec.md)
 
 ## What you want
