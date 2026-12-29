@@ -1,11 +1,11 @@
 # CK-011: Fast listening in basic mode
 
-- **Status:** waiting for yes
+- **Status:** approved
 - **Project:** ClipKaro
 - **Kind:** feature
 - **Size:** one window
 - **Asked:** 29 December 2026, in the talk about gaming clips
-- **Approved:** not yet
+- **Approved:** 29 December 2026: "Basic get the fast way."
 - **Spec:** [spec.md](spec.md)
 
 ## What you want

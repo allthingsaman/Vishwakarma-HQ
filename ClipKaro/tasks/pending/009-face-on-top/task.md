@@ -1,11 +1,11 @@
 # CK-009: Face on top, game below (the new default for gameplay clips)
 
-- **Status:** waiting for yes
+- **Status:** approved
 - **Project:** ClipKaro
 - **Kind:** feature
 - **Size:** one window
 - **Asked:** 29 December 2026, in the talk about gaming clips
-- **Approved:** not yet
+- **Approved:** 29 December 2026: "So let's make that our default setting, but user can change that."
 - **Spec:** [spec.md](spec.md)
 
 ## What you want

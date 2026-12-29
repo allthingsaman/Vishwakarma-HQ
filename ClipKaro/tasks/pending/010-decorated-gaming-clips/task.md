@@ -1,11 +1,11 @@
 # CK-010: Decorated gaming clips (a meme, a large face or a freeze, where the moment needs it)
 
-- **Status:** waiting for yes
+- **Status:** approved (the trial; keeping it is a second yes)
 - **Project:** ClipKaro
 - **Kind:** feature, as a trial: he keeps it or drops it after seeing real clips
 - **Size:** big (in phases, one window each)
 - **Asked:** 29 December 2026, in the talk about gaming clips
-- **Approved:** not yet
+- **Approved:** 29 December 2026, for the trial: "So you have to apply this decoration stuff only there"
 - **Spec:** [spec.md](spec.md)
 
 ## What you want
@@ -17,13 +17,16 @@ And: "if you have any stream on local, let's try those on that stream to make th
 that, and if I find that feature is good, then we are going to keep it, or otherwise we will discard that."
 
 - **Where:** gameplay, and entertainment videos such as a stream where he watches and reacts to funny reels.
-- **Never:** podcasts, interviews, talks, reviews, tutorials and every other normal video.
+- **Never:** podcasts, interviews, talks, film reviews, tutorials and every other normal or scripted video.
 - **What may be added:** a meme (a picture or a very short clip), his face large at a big reaction, a frozen or grey
-  moment at a fail, and rarely a drawn joke. Each with a fitting sound.
+  moment at a fail, and rarely a drawn joke. Each with a fitting sound. Short film clips are fine as memes.
 - **How many:** no fixed number. Every one needs a reason, and "nothing" is a good answer when the moment is already
   funny.
 
 ## Why
+- His reason: a recorded video follows a script, so it already has what viewers watch it for. In a stream it is different:
+  "mainly we are just playing game, so we don't have like hooks or all to say", and so "there it is needed to make that
+  video entertaining".
 - 45 Shorts of seven big Hindi gaming channels were watched (29 December 2026). About 20 had an added meme, picture or
   film clip, about 20 made the face large at the reaction, 8 had a grey moment, one or two a frozen picture, none a
   drawn joke.

@@ -35,6 +35,8 @@ From EditKaro's study of long gaming videos (`docs/knowledge/gaming.md` there):
   thing. Nothing covers the first reaction.
 - A meme says again what he just said, or speaks for somebody (the chat, the friend, the game).
 - A joke has a sound, and silence right after a fail is a strong tool.
+- Within 20 seconds something should happen. In a stream clip, a quiet stretch before the next moment is where a meme
+  helps most; when the stretch is only dull, cut it instead.
 
 ### The code today
 All in ClipKaro at `5c82b47`.
@@ -48,10 +50,18 @@ All in ClipKaro at `5c82b47`.
   the source in full sharpness.
 
 ### Where the memes come from
-- EditKaro's shelf on the owner's laptop holds 33 sounds and **no memes yet** (checked 29 December 2026).
-- Vidur's private collection on the same laptop has 508 memes with a description (the line, the meaning, the feeling,
-  when it fits and when it does not) and about 5,850 short clips with no description. Good enough for the trial.
-- ClipKaro is public, so memes are never in the repo: each user has a folder of their own, like `sounds/`.
+- **First choice: EditKaro's library** (his wish, 29 December 2026). It holds 585 memes and sounds and 59 pieces of music,
+  each looked at, with its feeling, the words in it, the moments it fits and its source (`fun_things` in `library.db`,
+  the files in `fun/`). EditKaro looks for new ones every week, and EK-045 adds what people laugh about now. When
+  ClipKaro reads this library, its memes stay fresh too, and no second collector has to be built.
+- **It is on his Windows PC only.** On the laptop the library has 33 sounds and no memes, and the list of places where to
+  look (`fun/sources.json`) is missing, so nothing can be fetched there by itself. He copies `library.db` and `fun/` to the
+  laptop, into a folder of their own: the laptop has its own `library.db` with B-roll in it, never write over that one.
+  The rows hold Windows paths; find each file again by the end of its path (`fun/...`).
+- **Until the copy is there:** Vidur's private collection on the laptop has 508 memes with a description (the line, the
+  meaning, the feeling, when it fits and when it does not). Good enough to start the trial.
+- ClipKaro is public, so memes are never in the repo and no site is named. A user without EditKaro has a folder of their
+  own, like `sounds/`. How a new user gets a first set is EK-049's question; use its answer.
 
 ### The evidence
 The trial's stream: `output/lucia-ne-toh-had-kar-di-gta-6-chapter-1-v2963910360/` (2 h 34 min, 44 clips picked, the full
@@ -60,8 +70,9 @@ video still there). Keep its `source/` until the trial is decided.
 ## The plan
 **Phase 1: the trial (one window, after CK-009).**
 1. **Which videos.** `kind.fun_ok(project)`: true for gaming. For anything else only when project.json says
-   `"entertainment": true` with a reason. Claude writes that after reading, when the person mostly watches and reacts to
-   funny videos; in doubt it is no. Everything else gets no decoration, and the code refuses marks on it.
+   `"entertainment": true` with a reason. Claude writes that after reading, when it is an unscripted stream in which the
+   person mostly watches and reacts to funny videos. In doubt it is no. A film review, a talk or any scripted video is no,
+   also when it is funny. Everything else gets no decoration, and the code refuses marks on it.
 2. **The marks.** clips.json gets `"decor"` per clip:
    `{"at": <second in the source>, "kind": "meme" | "face" | "freeze" | "grey" | "joke", "item": <file>, "len": 1.2,
    "where": "game" | "full", "sound": <mood or file>, "why": "..."}`. An entry without a "why" is refused. No entry is a
@@ -72,9 +83,10 @@ video still there). Keep its `source/` until the trial is decided.
 4. **Drawing it.** In the frame loop, beside b-roll. `face`: the webcam fills the picture for 0.7 to 2 s, an instant
    jump there and back. `freeze`: the picture stops while the clip's time runs on, so captions and sound stay in step.
    `grey`: 1.5 to 2.5 s without colour. `joke`: one line on a simple card.
-5. **The meme folder.** `memes/<feeling>/` with a `memes.json` (what it says, when it fits, when not, where it is from),
-   git-ignored. For the trial: 40 to 60 memes from Vidur's collection, each one looked at. Sounds come from `sounds/`; a
-   film's own sound only when its line is the joke.
+5. **The memes.** `clipper/memes.py` reads EditKaro's library (setting `"meme_library"`: a folder; empty = EditKaro's own
+   place when it is there), read-only, and after it the user's own folder `memes/<feeling>/`, git-ignored. It offers only
+   what fits the moment and the words, and later what a clip of the same video already used. Short film clips are fine
+   (his word), at most 2.5 s.
 6. **The trial.** Eight to ten of the 44 picked clips: fails, deaths, big reactions, a joke with a friend, and two where
    the right answer is probably "nothing". Each one plain and decorated, face on top, into `trial-decor/` inside the
    project. The `edited/` folder and PostKaro are not touched.
@@ -100,7 +112,8 @@ CHANGELOG, `docs/since-v1.1.md` (marked ⚠, costs more).
 - Claude usage: a little more per gaming video, for choosing and checking. Measure it in the trial and tell him.
 - Disk: the trial needs less than 1 GB.
 - **Copyright:** a piece of a film can bring a claim on YouTube (usually the ad money goes to the studio). Pictures and
-  free sounds are safer than film clips with their own sound. Say this in the report.
+  free sounds are safer than film clips with their own sound. He knows this and said short film clips are fine. Say it once
+  in the report.
 - **Taste:** a wrong meme is worse than none. That is why the owner decides on real clips.
 
 ## Changes while building
