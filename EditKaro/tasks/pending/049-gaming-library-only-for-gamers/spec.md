@@ -21,6 +21,9 @@ building", with why. A change to *what* the task does (not *how*) needs the owne
 - `editkaro/funfetch.py`, `sources()`: `~/.cache/editkaro/fun/sources.json`, private, on the owner's computer only. `funfresh.due()` is false without it, so the weekly look never runs for anybody else.
 - `fun.py:1174` and `fun.py:1232` tell the user to run `fun --fill`; `main()` has no such option.
 - Fetching, looking (Gemini with the user's free keys, else sheets for Claude), taking and undoing exist: `funfetch.get()`, `look()`, `sheets()`, `take()`.
+- How the owner's library was filled (looked up on 29 December 2026): by one-time scripts on 27 December, in `night-work/fun-fill` of EditKaro's folder on his Windows PC, and by hand. Nothing of
+  that is in EditKaro, so a new user gets nothing. The scripts read two fixed websites: good for finding out which things people know, no way for GitHub.
+- A checked copy of the library is on his laptop too, with `things.json` (every row, 487 of them with how well known they are): the source for step 1.
 - The owner's library: 740 MB in all; 312 things used in his videos: 138 full-screen memes, 95 sounds, 59 pieces of music, 12 stickers, 8 clips, 537 MB together (the music is the heaviest: 306 MB for 59 pieces, not compressed enough).
 
 ## The plan
@@ -30,10 +33,15 @@ A commit after every step.
    words, about how long. No file, no address, no channel's or site's name. Music only when its licence allows it, with the licence's name and the credit line.
 2. `funstart.py`: finds each thing with the searches EditKaro has (video search through yt-dlp, the GIF services with the user's own keys, the free sound collection already in `sounds.py`), slowly as in `downloads.py`; checks it: the words are
    really said in it (the speech model), the length fits, no mark of another site; an unclear one goes on a sheet that Claude looks at once. Not found is no error.
+   - **What is popular that day** (his wish, 29 December 2026): a helper with web search writes at most 25 names with the words said in them: only what it saw in two independent places, not older than 60
+     days. They go through the same finding and the same checks as the list. It runs beside the fetching of the famous ones and holds nothing up. No web search: only the famous ones come, and the
+     weekly look brings the rest later. When EK-045 is built, its trend scout does this part.
+   - Everything goes into the B-roll library (`fun_things` in `library.db`, the files in `fun/`), like the owner's.
 3. **When:** the first project of the kind `gaming` (a webcam game, a stream), beside its first steps like `funfresh.beside()`. One line with the size before it starts. What is not there yet when the jokes are planned is simply not offered. Never at the installation,
    never for another kind. `python run.py fun --fill` does the same by hand (the option the messages already name).
 4. Music as small files (the owner's originals stay as they are); the set at most 300 MB, measured.
-5. `funfresh.due()` also works without `sources.json`: then the weekly look asks the same searches for new things (and EK-045's list, once built).
+5. `funfresh.due()` also works without `sources.json`: then the weekly look asks the same helper and the same searches for new things (and EK-045's list, once built).
+   ClipKaro's decorated clips (CK-010) read this library. Somebody who has only ClipKaro needs the same first filling: keep `funstart.py` free of the rest of EditKaro, so ClipKaro can carry a copy.
 6. `python run.py library --memes --remove`: shows the size, asks, takes away the files of the gaming part, keeps the rows (as `library --clean`), and the next gaming video fetches again. Never the user's own folder.
 7. A look at the other kinds: what `install.py` and the first run fetch that only one kind needs (the moving graphics' packages, the maps, the outline model), with sizes. What can wait for its first use waits; what can't is written in `docs/requirements.md`.
 8. The README's honest sentence about the empty library goes.

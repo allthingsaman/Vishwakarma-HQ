@@ -88,9 +88,9 @@ done at once, the rest became tasks. EK-040 is his wish of the same evening, for
 ## Build order (EK-045 to EK-049, SH-004)
 
 One fresh window for each line, opened in the EditKaro folder, on `develop`. 2.5.0 comes out before them; they become the next release.
-1. EK-046 (more than one video from a stream)
-2. EK-045 phases 1 to 4 (current humour)
-3. EK-049 (the gaming library only for gamers)
+1. EK-049 (the gaming library comes with the first gaming video; moved to the front on 29 Dec 2026: a new user has no memes until then, and ClipKaro's CK-010 needs it too)
+2. EK-046 (more than one video from a stream)
+3. EK-045 phases 1 to 4 (current humour)
 4. EK-048 phases 1 and 2 (the modes, then measuring and all the docs)
 5. EK-047 phases 1 and 2 (adverts; phase 1 needs his recording at its end)
 6. SH-004 (his viewers), when the first stream videos have been online for a week; its first phase in the PostKaro folder
