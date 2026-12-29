@@ -76,7 +76,7 @@ EditKaro's.
 | EK-048 | [Three modes: basic, standard and advanced](tasks/pending/048-basic-standard-advanced/task.md) | feature and docs | approved (28 Dec 2026; two phases, after EK-045) |
 | EK-049 | [The gaming library comes with your first gaming video, not before](tasks/done/049-gaming-library-only-for-gamers/task.md) | feature | done (29 Dec 2026) |
 | EK-050 | [Moving graphics drawn on the graphics card](tasks/pending/050-moving-graphics-on-the-card/task.md) | feature (speed) | waiting for yes (written 29 Dec 2026) |
-| EK-051 | [In a stream, good gameplay counts too, even when you are quiet](tasks/pending/051-action-counts-too/task.md) | feature | approved (29 Dec 2026; one window, small) |
+| EK-051 | [In a stream, good gameplay counts too, even when you are quiet](tasks/done/051-action-counts-too/task.md) | feature | done (29 Dec 2026) |
 
 EK-001 to EK-007 came from the owner's review of a benchmark re-edit (15 Dec 2026). EK-008 and EK-009 were Claude's
 ideas, approved by the owner. EK-010 to EK-012 were the owner's ideas of 16 Dec 2026, built in phases, one window

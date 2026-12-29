@@ -1,7 +1,7 @@
 # Spec EK-051: In a stream, good gameplay counts too, even when you are quiet
 
 - **Written:** 29 Dec 2026
-- **Research last checked:** 29 Dec 2026 (only the measurements below; nothing was searched online yet)
+Research last checked: 29 Dec 2026
 - **Code:** EditKaro, built on `develop`
 
 Read [task.md](task.md) first: it says what is wanted. This spec says how.
@@ -51,5 +51,20 @@ A commit after every step.
 - The risk is loud, long action that pushes out jokes: that is why it points and never decides, and why the check looks at four streams.
 
 ## Changes while building
-- **29 Dec 2026, his words while it was being built:** good gameplay, not only action, and found without him telling. So the closer look goes to every stretch he plays without talking (loudness is only a hint), and the setting is
-  `"gaming_gameplay"`.
+(research last checked: 29 Dec 2026)
+1. **The owner widened it while it was being built (29 Dec 2026, his words):** "Also, the chase thing you are adding, is it because I have said it to you? But apart from that, you don't find anything to add, like with the new feature, good action counts to good action not. We have to say good gameplay count too. Because suppose we are playing Ghost of Tsushima, so there a good gameplay can be another action as well. So a good gameplay count too. The feature should be like that, and you have to find that on your own. Like I don't have to tell you every time. This time I told you because I watched the video and that was in my mind the chase sequence. But maybe that were not in my mind every time. So you have to be capable on your own."
+   And: "But then again, the good gameplay should also be part of the story. It shouldn't be like that. It breaks the story flow that we are making. So you have to be intelligent enough to analyze that and choose that what to keep and what to ignore. And I mostly edit these kind of the streams in autopilot mode. So I will be not there to review anything. So it will all be onto you to decide and make a perfect edit."
+2. So the second number is **good gameplay**, not loud action, and the setting is `"gaming_gameplay"`. The reader writes first what players of this game admire (`admire`), then rates by it.
+3. **The pointer is "he plays and says little",** not "the game is loud": 12 s and more without words, laughs or unclear speech (a shout of two seconds doesn't end it). Left out: break screens, menus (many words on a calm picture), dark and still pictures, the game's
+   own film scenes. Those are told in two ways: its characters speak on 6 of 10 pictures around, or black bars above and below (Tsushima: 326 of 1377 pictures; the GTA games have none). Loud ones are named as loud on top.
+4. The closer look: a picture every 4 s, each kept picture once; two of three show the whole game (the enlarged webcam hid a third of it). At most 60 % more pictures a stream, the liveliest stretches first.
+5. Code sorts by the words when a video gets too long, and never adds a scene for its gameplay from the reserve list: a joke can't lose its place to it.
+6. **The look at the flow** uses EK-046's blind judge with a second job (`JOB: FLOW`), not a new helper: the video with these scenes and without them, in mixed order, every scene in the reader's words. Out goes one it stumbles over; one that joins two others stays;
+   an answer that contradicts itself goes back. One run a stream, none when no scene came in for its gameplay, only on autopilot (else he reads the list himself).
+7. What the helpers must not know stands in the docs only, not in CLAUDE.md (they read it). The inputs name the real folder when the output folder is another one: a trial can't write into his projects.
+8. Research (10 minutes): no ready small model for games without a commentator. A study of sports highlights found that loudness adds little once there are words ([arXiv 2606.06926](https://arxiv.org/pdf/2606.06926)); a study of game streams found the game's picture alone the
+   weakest sign ([arXiv 1807.09715](https://arxiv.org/pdf/1807.09715)); newer work gets good results from few pictures and a model that understands them ([arXiv 2512.12246](https://arxiv.org/abs/2512.12246v1)). So: code points, a reader who understands looks.
+
+9. A small piece beside it (7b1d8c1): five files had lines that only Python 3.12 and newer can read (EditKaro promises 3.10 to 3.14). Mended without changing a letter of what is printed; `tests/test_old_python.py` finds such lines in every file, also on a computer without
+   Python 3.11.
+10. **What the look at the story misses at another scene** is told too, with the left-out scenes that could be the missing piece (9560477). In the first real answer the helper had said exactly what was missing, and the code had dropped it. Nothing is added by itself.
