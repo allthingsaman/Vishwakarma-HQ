@@ -13,19 +13,25 @@
 - Your fixed rule: the story is written first, you read and approve it, and only then is any picture made.
 
 ## How it will work
-1. You open Claude in the TulikaAI folder and say your idea in one or two lines. No idea yet? "Give me three ideas."
+1. You open Claude in the TulikaAI folder and say your idea in one or two lines. No idea yet? "Give me three ideas": you get three of
+   different kinds (one funny with a twist, one that touches the heart, one mysterious), two or three lines each, in Hinglish.
 2. Tulika asks at most three questions, only about what is missing (how long, which feeling, for whom).
 3. It shows the film in two sentences: who, what they want, what is in the way. You can turn it here, before anything long is written.
-4. It writes the whole story in Hindi or Hinglish: every scene, every spoken line, what is heard. A second, fresh reader who doesn't know the idea says where it is boring or unclear, and Tulika repairs that.
+4. It writes the whole story in Hindi or Hinglish: every scene, every spoken line, what is heard. It writes for what your laptop can show well:
+   few characters, places, light and camera, and no scene that only works when a face acts. A second, fresh reader who doesn't know the idea says where it is boring or unclear, and Tulika repairs that.
 5. You read it on one page. You say what to change ("scene 3: she should say no"), or "yes".
 6. Without your yes, nothing after it can start. If a line is changed later, Tulika asks you again.
+7. Every version of the story is kept with its date, and what you asked to change, in your words. That is your proof that a person wrote and
+   approved it, if a platform ever asks.
 
-## What I need from you
-- **Your first story**, one or two lines (or "give me three ideas").
-- **The order:** stories first, then documentaries, then ads and comics. Suggested: yes.
+## Your answers (29 Dec 2026)
+- **The first story:** "give me three ideas": original stories of 60 to 90 seconds with few characters. You pick one or tell your own.
+- **Never:** a story that makes fun of your faith.
+- **The order:** stories first, then documentaries, then ads and comics.
+- **Money:** everything stays free for now. If something costs money, Tulika shows the price first and waits for your yes.
 
 ## Done when
-- One story of yours is approved, 60 to 90 seconds long when it is read aloud.
+- One story of yours is approved, 60 to 90 seconds long when it is read aloud at your own speed.
 - A command that would come after the story refuses to start without your yes, and again after a changed line.
 - Tulika's own tests pass.
 

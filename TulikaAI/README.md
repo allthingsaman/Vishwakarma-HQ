@@ -16,42 +16,40 @@ video: researched, written, voiced, drawn and put together. *Tulika* is Hindi fo
 
 ## The idea on one page
 
-**One app, four ways in, one shared path.** Whatever goes in, the video passes through the same nine stages
-(brief, research, script, look, shot plan, voice, pictures, putting it together, the check). Only the first two
-stages differ for each way in:
-- a topic → a documentary of 10 to 60 minutes;
-- a brand's website → an ad, in four shapes and three lengths;
-- a comic or manga chapter → an animated video in the comic's own style;
-- a story with a design → a video in a chosen look, with characters that always look the same.
+**You give an idea. Tulika AI is the director and the crew. The creator is the producer and says yes or no.**
+
+**The story comes first.** Tulika writes it, the creator reads it and approves it, and only then is any picture made. The
+app's code holds this rule. The creator says yes four times per film: to the story, to the look, to the rough film with its
+price, and to the finished film.
 
 **Like a small film studio:**
-- **Claude** is the director, researcher, writer and art director. It decides, and writes its decisions as plain files.
-- **The app's code** is the crew: it fetches, draws, renders, times, checks and keeps track of costs.
-- **The laptop** is the studio: voices, animation drawn in code, putting it all together.
-- **A rented graphics card** makes the AI pictures and the few AI video shots, a few hours per video, then switches off.
-- **The creator** is the producer and the voice: four approvals per video, and the narration.
+- **Claude** is the director, writer and art director. It decides by a filmmaking playbook, with a reason for every shot,
+  and writes its decisions as plain files.
+- **The app's code** is the crew: it draws, renders, times, checks and keeps track of costs.
+- **The laptop** is the studio: the story, figures and places drawn by code, 3D scenes, the voice, the edit. All of it free.
+- **A rented graphics card or a paid service** makes rich AI pictures and the few AI video shots, later, and only after the
+  price was shown and the creator said yes.
 - **The family finishes the job:** EditKaro is the finishing room, ClipKaro makes the teaser and the shorts, PostKaro
-  posts.
+  posts. EditKaro can also ask Tulika AI for one shot that exists nowhere.
 
-**Every shot gets the cheapest tool that makes it look professional:** code for words, maps and charts; real
-pictures for real things; AI pictures moved by code for scenes nobody photographed; AI video only for the key
-moments.
+**Every shot gets the cheapest means that works:** code for words, maps and charts; real pictures for real things; 3D made
+by code for places, light and camera; simple figures drawn once for people; AI pictures and AI video only where nothing
+else can do it.
 
-## The phases
+## The order of building
 
-| Phase | What it can make at the end | Rented card? |
+Stories come first (the owner, 29 Dec 2026). The older plan began with documentaries.
+
+| Step | What it can make at the end | Money |
 |---|---|---|
-| 0. Tests | Nothing yet: real timings and costs replace the estimates | One short session |
-| 1. The core + a 10-minute documentary | A documentary from a topic: research, script, maps, real pictures, the creator's voice | No |
-| 2. Brand ads | An ad from a website | No |
-| 3. The rented card | AI scenes and key AI video shots in any video | Yes |
-| 4. Long documentaries | 30-60 minute documentaries, and series | Yes |
-| 5. Stories with a design | A story in a chosen look, with characters that always look the same | Yes |
-| 6. Comics and manga | A comic chapter turned into an animated video in its own style | Yes |
-| 7. Finishing | One command per way in, Windows, simple docs, a test list, then version 1.0 | — |
+| 1. The story desk (TA-002) | A story, written and approved | none |
+| 2. The rough film (TA-003) | The look chosen from samples, and the whole film as a sketch | none |
+| 3. The first film (TA-004) | 60 to 90 seconds, finished, in the creator's own voice, open in DaVinci Resolve | none |
+| 4. Richer pictures | AI pictures and a few AI video shots, a simple 3D scene as their guide | the price first |
+| 5. Longer stories | A story of many minutes, in chapters, with the same characters | the price first |
+| 6. Documentaries, then ads, then comics | The other ways in | mostly none |
 
-Phase 0 started on 27 Nov 2026 and paused when the resources ran short. As the work goes on, each phase becomes a
-task here (TA-001 onwards), split into one window per piece.
+Each step becomes a task here when its turn comes, one window per piece.
 
 ## Tasks
 
