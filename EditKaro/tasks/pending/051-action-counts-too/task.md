@@ -30,6 +30,7 @@
 4. **It names the best seconds** ("the police car burns"). Those count as playing time and stay in the cut.
 5. **The story decides.** A scene comes in for its gameplay only when it does something in this story: the obstacle, the escape, the turn, the payoff. Great play that belongs to another story stays out, with a reason you can read.
 6. **On autopilot nobody has to check it:** a fresh helper looks at the chosen scenes in their order, as a stranger. What breaks the flow goes out before anything is cut. The message says in one line what came in, what stayed out, and why.
+7. **A second cut never loses a scene quietly.** Found while building: the scene he missed was in the first version and fell out when the video was cut again. If that happens, the message names the scene and says why.
 
 **What it is not:** no rule that every video must have such a scene, and no number. A long gunfight in the dark where nothing changes still stays out.
 
