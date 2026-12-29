@@ -1,7 +1,7 @@
 # Spec EK-045: Humour that stays current in gaming videos
 
 - **Written:** 28 Dec 2026
-- **Research last checked:** 28 Dec 2026
+- **Research last checked:** 30 Dec 2026
 - **Code:** EditKaro, built on `develop`
 
 Read [task.md](task.md) first: it says what is wanted. This spec says how.
@@ -91,3 +91,15 @@ One phase per window, a commit after every step.
 - What EditKaro never adds by itself stays as it is (`docs/knowledge/gaming.md`).
 
 ## Changes while building
+(research last checked: 30 December 2026)
+1. **One helper instead of two:** the one that looks up the trends also finds the clips of the month (EK-049's helper is gone). It gets what code saw and names it by its number, so addresses and days can't be invented.
+2. **A guess waits.** Where the helper only concluded how a thing is used, the editor doesn't get it. A wrong use is worse than none.
+3. **Viewers' comments are a second place, not the source:** of 20 lines about five are jokes, the rest are wishes.
+4. **The judge throws out, it doesn't crown.** A study of 2026 let five large models choose the best of ten jokes: hardly better than guessing. So it gets the easier work, in mixed order, and is never told what you like.
+5. **The three ideas stand in the joke's own entry.** Each must be one that can be built, before the judge is asked.
+6. **The joke page: both clips are built new,** also the old one. In the finished video it has music and other jokes around it, which would give it away. Whether the video stops, how long and in grey belongs to the moment and is the same on both sides.
+7. **"Clear" is stricter than planned:** a kind of moment must stand above the rest of its video *and* above everything else that editors add, by three times the error, in 30 places and 10 videos. With the planned rule 12 of 18 kinds would have been marked, and a mark on nearly everything orders nothing.
+8. **The curve first, watching second:** a new video is only looked at when it has a curve.
+9. **A copy of a piece of music is known by how its notes move:** copies 0.70 to 0.99, different pieces at most 0.41, the line is 0.5.
+10. **Three opinions on a piece's mood:** its maker's words, its title, and a model that listens. Where maker and model disagree, the piece stays out.
+11. **Repaired on the way:** after a clean-up the watch page found the wrong second (now within 0.02 s); a long answer on the drawn report card ran into its label; five files could not be read by the oldest Python we promise.

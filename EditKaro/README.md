@@ -70,7 +70,7 @@ EditKaro's.
 | EK-042 | [Autopilot: one word, no questions](tasks/done/042-autopilot/task.md) | feature | done (28 Dec 2026) |
 | EK-043 | [The text animations creators use](tasks/done/043-text-animations/task.md) | feature | done (28 Dec 2026) |
 | EK-044 | [The watch page: the finished video, its storyboard, and boxes for your feedback](tasks/done/044-watch-page/task.md) | feature | done (28 Dec 2026) |
-| EK-045 | [Humour that stays current in gaming videos](tasks/pending/045-humour-that-stays-current/task.md) | feature | approved (28 Dec 2026; four phases) |
+| EK-045 | [Humour that stays current in gaming videos](tasks/pending/045-humour-that-stays-current/task.md) | feature | built (30 Dec 2026), waits for his look |
 | EK-046 | [More than one video from a stream, only when it is really there](tasks/done/046-more-videos-from-one-stream/task.md) | feature | done (29 Dec 2026) |
 | EK-047 | [An advert for your website, app or product, in your own voice](tasks/pending/047-adverts-in-your-own-voice/task.md) | feature | approved (28 Dec 2026; two phases) |
 | EK-048 | [Three modes: basic, standard and advanced](tasks/pending/048-basic-standard-advanced/task.md) | feature and docs | approved (28 Dec 2026; two phases, after EK-045) |

@@ -1,6 +1,6 @@
 # EK-045: Humour that stays current in gaming videos
 
-- **Status:** approved
+- **Status:** built (30 Dec 2026), waits for his look: the joke page and the first stream edited with it
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** big (four phases, one window each)
@@ -50,3 +50,29 @@ settings.json: `"fun_now": false` (no list of trends), `"joke_versions": 1` (jok
 - Trends for thumbnails: Gravity has its own.
 
 ## Result
+Built in the night of 29 to 30 December 2026, on `develop`, all four phases. **It waits for two things from you:** your picks on the joke page, and one stream edited with it. Until then the task stays open.
+
+**1. What people laugh about now** (`python run.py fun --now`)
+- The first list has 27 things: 17 for the editor (4 rising, 13 everywhere), 1 old by now, 9 that wait because their use was only guessed. Each says how it is used, where it was seen and since when.
+- Once a week code looks at new videos of ten channels, what several viewers write (no names kept), what editors put in and which sounds climb. Before a stream one helper looks up the rest, 14 pages at most. Code opens every page itself and takes the date from the page.
+- A trend is used only where the moment fits, and the storyboard says why. None is fine.
+- 7 clips people use now came into the library. 5 were turned down (a whole trailer, a notice card, two with people who may be children ...), 6 were not found and are searched again.
+
+**2. Three ideas for every written joke**
+- A fresh judge who never met the writer takes one, or none. In a check with 18 moments it did what was expected every time: it took the praised ones and threw out all nine weak ones. That check was easy: it shows that the obvious is thrown out, not that a machine knows what is funny.
+- What you praise on the watch page is kept in your words (`fun --loved`). There are only two jokes you ever praised by name, so "eight of ten" could not be measured.
+- **The page with 15 moments is ready:** each one twice, with the old and a new joke, unmarked. Your picks decide whether the new way stays.
+
+**3. What viewers watch again** (`fun --replays`)
+- Read from the public "most replayed" curves of 34 good gaming videos of other people (993 places). Clear so far is one thing: a meme that fills the picture (67, everything else the editors add stands at 59, an ordinary second at 50). "Angry", "sad about nothing" and "a fail" may follow; four videos more every week.
+- The editor is told only what is clear. It forbids nothing.
+
+**4. Music**
+- 186 pieces instead of 59, by eleven makers instead of one, each with its source, its licence and its maker's line. All may be used in a video that earns money.
+- The pieces your videos had least often are offered first; before, the same ones wore out (each was in 2.8 of the eight videos on average).
+- A new piece is checked by its sound: does it play, is it there already, does somebody sing in it. Nobody has listened yet: `library --memes --open`, then "Music". One away: "never use <its name> again".
+- No comedy tabla and no shehnai was found with a clear free licence. No devotional music: the people who sing in those recordings were not asked.
+
+**Tests:** the whole suite, 30 December 2026: 110 files, 2,639 tests, none failed, 1 skipped (393 s).
+
+**The way back** stands above; for the music's order and check: `"music_new_first": false`.
