@@ -50,16 +50,16 @@ All in ClipKaro at `5c82b47`.
   the source in full sharpness.
 
 ### Where the memes come from
-- **First choice: EditKaro's library** (his wish, 29 December 2026). It holds 585 memes and sounds and 59 pieces of music,
-  each looked at, with its feeling, the words in it, the moments it fits and its source (`fun_things` in `library.db`,
-  the files in `fun/`). EditKaro looks for new ones every week, and EK-045 adds what people laugh about now. When
-  ClipKaro reads this library, its memes stay fresh too, and no second collector has to be built.
-- **It is on his Windows PC only.** On the laptop the library has 33 sounds and no memes, and the list of places where to
-  look (`fun/sources.json`) is missing, so nothing can be fetched there by itself. He copies `library.db` and `fun/` to the
-  laptop, into a folder of their own: the laptop has its own `library.db` with B-roll in it, never write over that one.
-  The rows hold Windows paths; find each file again by the end of its path (`fun/...`).
-- **Until the copy is there:** Vidur's private collection on the laptop has 508 memes with a description (the line, the
-  meaning, the feeling, when it fits and when it does not). Good enough to start the trial.
+- **First choice: EditKaro's library** (his wish, 29 December 2026): 349 memes that fill the picture, 23 that go over the game,
+  26 stickers, 187 sounds and 59 pieces of music. Each one was looked at. Most name the moments they fit (fail, roast,
+  shock, death, betrayal ...), the words said in them, when to use them and how well known they are.
+- **A checked copy is on the laptop** since 29 December 2026: `~/Desktop/Vishwakarma/EditKaro-library-from-Windows/` (752 MB,
+  private). `things.json` there has every row of the library with its details, and `file`: the path inside that folder.
+  No file is missing. The original stays on his Windows disk.
+- **Keeping it fresh:** EditKaro looks for new memes once a week, where the list of places (`fun/sources.json`) is; the copy
+  has that list too. EK-045 adds what people laugh about now. When the trial is kept, decide in phase 2 how the
+  laptop gets the new ones: its own weekly look, or a new copy.
+- Vidur's private collection (508 memes with a description) is the reserve for a moment the library has nothing for.
 - ClipKaro is public, so memes are never in the repo and no site is named. A user without EditKaro has a folder of their
   own, like `sounds/`. How a new user gets a first set is EK-049's question; use its answer.
 
@@ -84,7 +84,8 @@ video still there). Keep its `source/` until the trial is decided.
    jump there and back. `freeze`: the picture stops while the clip's time runs on, so captions and sound stay in step.
    `grey`: 1.5 to 2.5 s without colour. `joke`: one line on a simple card.
 5. **The memes.** `clipper/memes.py` reads EditKaro's library (setting `"meme_library"`: a folder; empty = EditKaro's own
-   place when it is there), read-only, and after it the user's own folder `memes/<feeling>/`, git-ignored. It offers only
+   place when it is there; for the trial the copy above), read-only, and after it the user's own folder
+   `memes/<feeling>/`, git-ignored. It offers only
    what fits the moment and the words, and later what a clip of the same video already used. Short film clips are fine
    (his word), at most 2.5 s.
 6. **The trial.** Eight to ten of the 44 picked clips: fails, deaths, big reactions, a joke with a friend, and two where
