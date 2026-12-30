@@ -1,6 +1,6 @@
 # CK-009: Face on top, game below (the new default for gameplay clips)
 
-- **Status:** approved
+- **Status:** done
 - **Project:** ClipKaro
 - **Kind:** feature
 - **Size:** one window
@@ -37,7 +37,8 @@ specify the game screen should be above and the person should be below, then cli
 
 ## Result
 Built on 30 December 2026 on ClipKaro's `develop` (not released yet): `fb3bd7d` (code and tests), `ec3c586` (the b-roll
-fix), `e963cd2` (docs and the new GIF). 302 tests pass (8 new).
+fix), `e963cd2` (docs and the new GIF), `d4ea446` (a broken picture description in the README). 302 tests pass (8 new), and the
+start-to-end test too.
 
 - A gameplay clip now shows the face on top and the game below, with the captions on the line between.
 - "Game on top" gives the picture of before: the filter is the same letter for letter, and a clip of the Lucia stream
