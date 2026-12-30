@@ -1,7 +1,8 @@
 # Spec GR-001: A thumbnail, titles and a description that earn the click
 
 - **Written:** 2026-12-23 (rewritten the same night: the picture is made on his computer, the thumbnail comes first)
-- **Research last checked:** 2026-12-23
+- **Research last checked:** 2026-12-30 (all phases: the report [GR-001-step0](../../../../research-2026-12-30/GR-001-step0.md);
+  phase 4: YouTube's help pages and the two newest studies read a second time)
 - **Code:** Gravity's own repo since 24 Dec 2026 (planned at first as a part of EditKaro: read "Changes while
   building" at the end before the plan)
 
@@ -447,3 +448,37 @@ The thumbnail first (his words: "mostly it is for thumbnail"), the titles after.
   length, the words' number and size at phone size, words that repeat the title. Not yet: "it is still his face".
 - **The face recipe's numbers** (grow 1.05, the jaw fade, the side cut, colour pull 0.75, the soft pass at 0.25,
   the true face core at 0.85) are in Gravity's `gravity/headset.py`; the person's fitting in `gravity/compose.py`.
+
+**30 Dec 2026: phase 4, titles and the description.**
+- **Where it is.** `knowledge/packaging.md` (step 15), `knowledge/packaging-playbook.md` (step 16), `gravity/texts.py`,
+  `gravity/edit.py` and `gravity/texts_page.html` (step 17), the skill `write-titles`. Nothing in EditKaro was changed.
+- **Two rules softened,** as the report of 30 Dec suggested: a title's length gives no warning (only over 100 letters is
+  refused), and the owner's face in a gaming thumbnail is the usual choice, not a rule.
+- **"The film or game first" became "named in every title".** The owner likes a Hinglish hook with the game's name at the
+  end, and a hook needs its strongest words first. The plain searched title has the film first; for a film it is one of
+  the three.
+- **A count of Hindi titles,** because no study has one: 1,926 long videos of eleven big Hindi channels, each compared with
+  the 20 videos around it on its own channel. The numbers are in `knowledge/packaging.md`, the channels' names only in
+  the owner's private research folder.
+- **Every title names its line** (`"from": "L170"`). The check prints what is said there, so a promise the video doesn't
+  keep is seen before it is uploaded. Only lines and words the finished video keeps count: in the film review a rating
+  that is in the recording had been cut on purpose.
+- **Times of the finished video.** Gravity works out a line's second in the finished video itself (cuts, the cold open,
+  the places where a meme stops the video), so the page shows the description with its chapters.
+- **A page to copy from** (`texts.html`): YouTube's test can only be started by hand, with three titles and three pictures.
+- **Added:** a helper that never saw the video reads the three titles (`gravity-title-reader`): what it expects from each, which one it
+  would click, what it doesn't understand. In the trial it found a word with two meanings and a promise that rested on one joke. It
+  only finds what is unclear; which title wins is still decided by YouTube's test with real viewers.
+
+### What EditKaro needs (a small change there, for later)
+Gravity leaves `final/thumbnail/post-texts.json` beside its thumbnails. It has exactly the shape EditKaro's `post` reads
+today from `final/post-texts.json`, plus one new key:
+`"youtube": {"titles": [{"text": "...", "thumbnail": "with-face"}, ...]}`; `title` is the first of them.
+1. `post.py`, `texts()`: when `final/thumbnail/post-texts.json` is there and newer than `final/post-texts.json`, say so and
+   take it after a yes (never by itself: the owner may have changed the older one).
+2. `post.py`, `texts()`: check every title of `titles` as it checks `title`, and put the list into `final/post.json`
+   (`clips[0].text.youtube.titles`).
+3. PostKaro shows the other two titles and thumbnails under the video ("for YouTube's test"), with copy buttons. It can't
+   start the test: YouTube has no way for programs.
+4. The edit-video skill, step 8: "titles and thumbnail: Gravity, when it is installed".
+Until then: copy the file to `final/post-texts.json` and run `post` again.

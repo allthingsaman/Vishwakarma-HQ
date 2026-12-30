@@ -1,6 +1,6 @@
 # GR-001: A thumbnail, titles and a description that earn the click
 
-- **Status:** building (the first part of phases 2 and 3 is built, 24 Dec 2026)
+- **Status:** building (phase 4 is built, 30 Dec 2026; the first part of phases 2 and 3 on 24 Dec)
 - **Project:** Gravity (until 24 Dec 2026 this was EK-015 in EditKaro's list)
 - **Kind:** feature (for every creator; the owner's kinds of channel, gaming, tech and movies / entertainment /
   anime, come first)
@@ -157,7 +157,24 @@ Built in five phases, one fresh window each, in this order (the thumbnail first,
 - **On the film review:** two thumbnails from real pictures only (with your face, without it); you put both into
   YouTube's test beside your first one.
 - **Still open:** phase 1 (the face bank from your clip), the thumbnail card and three ideas by itself (the rest
-  of phase 3), phase 4 (titles and the description), phase 5 (learning from the test by itself), the series layout
-  for games and live streams.
+  of phase 3), phase 5 (learning from the test by itself), the series layout for games and live streams.
+
+## Phase 4: titles and the description (built 30 Dec 2026, Gravity 0.3.0)
+- **Three titles with three angles** (a moment, what people search, a question, ...), each going with one of the three
+  thumbnails, each true to a line of the finished video, and a description whose first two lines say what the video is.
+- **The rules:** 25, each with where it comes from (YouTube's own pages, a count, a study, your word, a designer's
+  view). Nobody had numbers for Hindi titles, so 1,926 titles of eleven big Hindi channels were counted: length, capitals,
+  emoji and Hinglish against English make no difference worth a rule; in gaming a title with an episode number did better
+  in none of seven channels; for a film the plain "<Film> Movie Review" is the strongest.
+- **The check** (`python run.py texts "<edit folder>" --check`): what YouTube refuses has to be changed, everything
+  else is a hint and you decide.
+- **A page** with the three pairs, the description and the tags, each with a copy button, and how to put them into
+  YouTube's test.
+- **Decided for you that night** (the report of 30 Dec suggested both; you allowed it by starting this part):
+  1. your face in a gaming thumbnail is the usual choice, not a rule: one of the three is always without it;
+  2. the length of a title gives no warning, only YouTube's limit of 100 letters.
+- **Tried on two of your finished videos,** words only: one gaming video, one film review.
+- **Not done:** EditKaro takes the texts by itself (a small change there, written down in the spec, "What EditKaro
+  needs"); a test of three titles on YouTube (yours to start).
 
 ## Result

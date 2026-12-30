@@ -4,11 +4,12 @@
 video" and it reads what the video is about, thinks of ideas, finds real pictures (a film's or game's official
 stills, the creator's own face), builds the thumbnails, checks them the way a viewer sees them (small, on a phone,
 between other thumbnails), lets a fresh critic look, and shows two versions: one with the creator's face, one
-without. Later it writes the titles and the description too.
+without. It writes the titles and the description too.
 
 - **Code:** its own repo, `Gravity`, next to the others on the owner's computer (not on GitHub yet; the owner
   pushes it).
-- **State:** new. Version 0.1.0 (24 Dec 2026) makes thumbnails from real pictures; the plan's other phases are open.
+- **State:** version 0.3.0 (30 Dec 2026) makes thumbnails from real pictures, and writes three titles and a description
+  with their checks; the face bank and learning from tests are open.
 - **Building a task:** a fresh Claude window opened inside the `Gravity` folder. Tests: `python run.py test` there.
 - **Why the name:** a good thumbnail pulls the eye and holds it.
 
@@ -31,7 +32,7 @@ finished thumbnail and texts go on to PostKaro.
 
 | ID | Task | Kind | Status |
 |---|---|---|---|
-| GR-001 | [A thumbnail, titles and a description that earn the click](tasks/pending/001-thumbnails-titles-descriptions/task.md) | feature | building (five phases; the first part of phases 2 and 3 is built, 24 Dec 2026) |
+| GR-001 | [A thumbnail, titles and a description that earn the click](tasks/pending/001-thumbnails-titles-descriptions/task.md) | feature | building (five phases; phase 4 is built, 30 Dec 2026; the first part of phases 2 and 3 on 24 Dec) |
 
 GR-001 was written as EK-015 in EditKaro's list on 23 Dec 2026 and moved here on 24 Dec, when the owner asked for a
 tool of its own.
