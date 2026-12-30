@@ -1,6 +1,6 @@
 # CK-008: Use the graphics card wherever it saves time, and never crash when it is busy
 
-- **Status:** building (phases 1 and 2 of 4 done, 30 December 2026)
+- **Status:** building (phases 1, 2 and 3 of 4 done, 31 December 2026; phase 4 needs your yes for an install)
 - **Project:** ClipKaro
 - **Kind:** feature
 - **Size:** big (in four phases, one window each)
@@ -87,3 +87,17 @@ Already on the card: writing down the words, careful listening, the edit's final
   compilation (single pieces were measured).
 - Found on the way, older and not touched: `edit` stops when the project lies on another drive than ClipKaro (Windows).
   Projects in ClipKaro's own `output/` folder are fine.
+
+**Phase 3, cards of other makes: done 31 December 2026** (ClipKaro `32fd550` and `5a6e483` on `develop`, not released yet).
+- **The second card in this laptop makes clips.** The small AMD chip inside the processor made ten webcam clips in 111 and 105
+  seconds; the processor alone needs 185 and 175. An edit takes half the time. That is about as fast as the NVIDIA card.
+- **The picture is as good** as the processor's in every clip measured. The files are bigger: 1.5 times for cut, 1.8 for
+  compilations, 1.4 for the edit.
+- **ClipKaro finds the card by itself.** NVIDIA comes first and works exactly as before. Then AMD, Intel, a Mac's own chip, and
+  AMD or Intel on Linux. Each one is tested for a moment first. When none works, the processor makes the clips, as always.
+- `python run.py gpu` names every chip and says which one makes the videos. The install says it too.
+- **Not tried on a real computer: Intel, Macs, and AMD or Intel on Linux.** Nobody here has one ready. The docs say so in a
+  table and ask people with such a card to send what `run.py gpu` prints.
+- Writing down the words still needs an NVIDIA card (see the spec).
+- 389 tests pass, and the start-to-end test too. A real cut with "no room on the card" and one with a broken encoder both
+  finished on the processor, and every clip plays.

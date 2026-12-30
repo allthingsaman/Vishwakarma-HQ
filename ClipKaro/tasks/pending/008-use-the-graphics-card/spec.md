@@ -196,3 +196,21 @@ Measured on the owner's laptop on Windows (ffmpeg 9.0.2, RTX 3050) with ten clip
 - **The seconds before the first clip** went from 36 to 30 s for ten clips, not more: every picture of a 60 fps stream has to
   be read, and one reader already fills the processor. Idea for later, not built: let the card read them.
 - **`edit` shares cut's rule** for two at once; its own could not read the free memory on Windows.
+
+### Phase 3 (31 December 2026)
+Measured on the same laptop and clips as phase 2, on the AMD chip inside a Ryzen 5 5600H (Windows, ffmpeg 9.0.2, `h264_amf`).
+- **AMD stands before Intel in "auto"** (the plan had Intel first), because AMD is measured and Intel is not.
+- **AMD's levels:** a fixed quality number, 16 and 17 for cut and compilations, 17 and 19 for the edit. SSIM 0.9943 against
+  libx264's 0.9936 (cut, 5 clips), 0.9945 against 0.9934 (3 compilation pieces), 0.9935 against 0.9932 (edit, 4 clips); no
+  clip below libx264. No B-frames: the small chips have none.
+- **A slow chip is left out of "auto":** more than 1.5 s for a test of 2 s of video, twice. The limit is fixed, it is not
+  measured against that computer's own processor.
+- **VAAPI (AMD and Intel on Linux) needs the pictures on the chip:** `card.line` puts that into the finished command, so no
+  step has to know it. Only the form was tested, with a stand-in.
+- **Only NVIDIA's encoder is judged by NVIDIA's free memory.** A card without room means the processor, never the next card.
+- **Two clips at once helps with AMD too** (4 clips: 32 s instead of 36), so it is on there; for makes nobody measured it is off.
+- **Windows' own encoder (`h264_mf`) is left out:** it can't be known which chip it uses. `h264_vulkan` and `h264_d3d12va` did
+  not work here.
+- **The words on other cards: not built.** The speech engine has begun to run on Apple Silicon (experimental) and on newer AMD
+  cards. It looks possible, nobody has tested it with ClipKaro's models, and it needs such a machine
+  ([the report](../../../../research-2026-12-30/CK-008-step0.md)).
