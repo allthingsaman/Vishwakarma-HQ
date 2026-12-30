@@ -1,7 +1,7 @@
 # Spec CK-011: Fast listening in basic mode
 
 - **Written:** 29 December 2026
-- **Research last checked:** 29 December 2026
+- **Research last checked:** 30 December 2026
 - **Code:** ClipKaro, built on `develop`
 
 Read [task.md](task.md) first: it says what is wanted. This spec says how.
@@ -68,4 +68,35 @@ README (the table of modes), `docs/usage.md`, `docs/architecture.md`, the skill 
 - A big moment made only of a shout can be missed. That is the price of basic mode, and the report says so.
 
 ## Changes while building
-None yet.
+Built 30 December 2026.
+
+- **Research again:** no newer small Hinglish speech model worth switching to was found. The model picked here is still
+  Apache 2.0 and 0.8 GB ([model page](https://huggingface.co/abhayhadez/anchor-hinglish-apex-ct2)).
+- **The command** for point 4 is `run.py hear-clips` (in `clipper/quickwords.py`).
+- **Fast only where the careful way writes English letters.** Captions in Hindi letters, or a speech model the user
+  chose that is not the Hinglish one, keep the careful way.
+- **A card with no room** for the fast model: the careful way at once, with today's waiting.
+- **The guard is wider** than point 5: it also stops the caption check and the word check, joins of videos, and any
+  clip whose range reaches outside what was heard carefully (the fast model may have written nothing there). The Studio
+  hears a moved border carefully by itself.
+- **Titles and posting texts** are written after `hear-clips`, from the careful words.
+- **A later fetch without `--mode quick`** on a fast transcript listens again in full, and says so.
+- **The skill** got its own step (2a-0) for point 4.
+
+### Measured on his laptop (30 December 2026, 4 GB NVIDIA card)
+- **First listen of the 2 h 34 min stream:** 13.5 minutes (the whole `fetch`, with sound cues and frames: 27 minutes).
+  Most card memory in use: about 1.4 GB.
+- **The same 20 minutes of that stream:** fast 117 seconds, careful 514 seconds.
+- **Picked clips heard carefully:** 33 clips, 31.6 minutes of sound, 22 minutes. So in all about 36 minutes, against
+  about 57 for the careful way (worked out from the 20 minutes above, not measured on the whole stream, and without
+  today's second hearing of the whole video).
+- **Moments:** 33 clips and 8 spares were picked from the fast words and frame pictures, then compared with the 44 made
+  earlier. 20 of the 44 were found by a clip, 5 more only by a spare, 19 missed. Of the 20 earlier ones that had come
+  from the words alone: 9, 3 and 8. Of the 9 with the highest scores: 5, 1 and 3 (the three missed were stories joined
+  from far-apart pieces). One reader did it once, so the number is rough. It is not a like-for-like test: the 44 were
+  made with standard and deep mode together with the picture checks, and the reader had already seen a few of those
+  moments mentioned. A match means the two share at least 8 seconds, or 40 % of the shorter one.
+- **Lines lost on the gameplay stream:** 25 % of the careful transcript's lines (game dialogue included) have no fast
+  word at all.
+- **Calm speech:** one of his own 8-minute talk videos (not a podcast): 1680 words against 1688; 5 of 122 lines kept
+  under half their words, all tiny ones ("Hello", "Sorry"); no line lost whole.

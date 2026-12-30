@@ -1,6 +1,6 @@
 # CK-011: Fast listening in basic mode
 
-- **Status:** approved
+- **Status:** done
 - **Project:** ClipKaro
 - **Kind:** feature
 - **Size:** one window
@@ -36,4 +36,14 @@ were missing (22 %), mostly shouts at the big moments.
 - English videos: they already use a fast way in every mode.
 
 ## Result
-Not built yet.
+Built 30 December 2026 on ClipKaro `develop` (commits `1d4fa1c`, `5b9d201`), not released yet. 318 tests pass.
+
+- **His 2 h 34 min stream in basic mode** was written down in 13.5 minutes (the limit was 20).
+- **The picked clips are heard again carefully.** For 33 clips that took 22 more minutes. In all, about a third less
+  waiting than the careful way; fewer clips save more.
+- **No caption from the fast words:** tests hold this. **Standard and advanced:** same steps as before, a test holds
+  this.
+- **Basic can miss moments:** 25 of the 44 earlier clips were found again (5 of them only as spares), 19 were not.
+  One rough reading; see [spec.md](spec.md).
+- **Noticed, not changed:** on automatic language choice this stream is taken for English. It was run with the language
+  set to Hinglish.
