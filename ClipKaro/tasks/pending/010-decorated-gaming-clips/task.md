@@ -1,11 +1,13 @@
 # CK-010: Decorated gaming clips (a meme, a large face or a freeze, where the moment needs it)
 
-- **Status:** building (phase 1, the trial, is made on 30 December 2026; it waits for his keep or drop)
+- **Status:** building (phase 1, the trial, done and kept; phase 2 since 30 December 2026)
 - **Project:** ClipKaro
 - **Kind:** feature, as a trial: he keeps it or drops it after seeing real clips
 - **Size:** big (in phases, one window each)
 - **Asked:** 29 December 2026, in the talk about gaming clips
 - **Approved:** 29 December 2026, for the trial: "So you have to apply this decoration stuff only there"
+- **Kept:** 30 December 2026, after watching the clips: "the decoration features looks good. It actually provide a little bit of
+  more entertainment value, so I would say that to keep it up."
 - **Spec:** [spec.md](spec.md)
 
 ## What you want
@@ -51,7 +53,7 @@ that, and if I find that feature is good, then we are going to keep it, or other
 - Music under a clip stays off.
 
 ## Result
-**Phase 1 (the trial) is made. It waits for your keep or drop.** (30 December 2026)
+**Phase 1 (the trial): made and kept.** (30 December 2026)
 
 - Ten clips of the GTA 6 stream exist twice, plain and decorated, in the folder `trial-decor/` inside the stream's project
   on the laptop, with `what-was-added.md` that lists every addition.
