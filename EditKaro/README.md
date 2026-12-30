@@ -90,7 +90,7 @@ done at once, the rest became tasks. EK-040 is his wish of the same evening, for
 
 One fresh window for each line, opened in the EditKaro folder, on `develop`. Built in the night of 29 to 30 December 2026: EK-049, EK-046, EK-051, EK-045 (all four phases) and EK-048 phase 1. They become the
 next release together with what is left:
-1. EK-045: his picks on the joke page, and the first stream edited with it
+1. EK-045: the first stream edited with it (his picks on the joke page were a draw; the new way stays on, his word of 30 Dec 2026)
 2. EK-048 phase 2 (the modes measured in three real edits, then all the docs)
 3. EK-047 phases 1 and 2 (adverts; phase 1 needs his recording at its end)
 4. SH-004 (his viewers), when the first stream videos have been online for a week; its first phase in the PostKaro folder

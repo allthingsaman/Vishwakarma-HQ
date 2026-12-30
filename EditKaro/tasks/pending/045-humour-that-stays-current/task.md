@@ -1,6 +1,6 @@
 # EK-045: Humour that stays current in gaming videos
 
-- **Status:** built (30 Dec 2026), waits for his look: the joke page and the first stream edited with it
+- **Status:** built (30 Dec 2026), waits for the first stream edited with it
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** big (four phases, one window each)
@@ -50,7 +50,7 @@ settings.json: `"fun_now": false` (no list of trends), `"joke_versions": 1` (jok
 - Trends for thumbnails: Gravity has its own.
 
 ## Result
-Built in the night of 29 to 30 December 2026, on `develop`, all four phases. **It waits for two things from you:** your word on the three ideas for a joke (your picks were a draw), and one stream edited with it. Until then the task stays open.
+Built in the night of 29 to 30 December 2026, on `develop`, all four phases. **It waits for one thing:** the first stream edited with it. Until then the task stays open.
 
 **1. What people laugh about now** (`python run.py fun --now`)
 - The first list has 27 things: 17 for the editor (4 rising, 13 everywhere), 1 old by now, 9 that wait because their use was only guessed. Each says how it is used, where it was seen and since when.
@@ -63,7 +63,7 @@ Built in the night of 29 to 30 December 2026, on `develop`, all four phases. **I
 - What you praise on the watch page is kept in your words (`fun --loved`). There are only two jokes you ever praised by name, so "eight of ten" could not be measured.
 - **The page with 15 moments is ready:** each one twice, with the old and a new joke, unmarked. Your picks decide whether the new way stays.
 - **Your picks (30 December 2026): a draw.** The new joke was better 3 times, the old one 3 times, both fine 9 times, both weak never. Your words: "all of are like both fine is the most good answer for all of them". So the new way did not
-  win, and by the rule above it is not proved. Whether it stays on, goes off or is changed again is your decision (open).
+  win, and by the rule above it is not proved. **Your decision the same day: it stays on** ("you should keep that if you have made it"). Its next test is the first stream edited with it.
 
 **3. What viewers watch again** (`fun --replays`)
 - Read from the public "most replayed" curves of 34 good gaming videos of other people (993 places). Clear so far is one thing: a meme that fills the picture (67, everything else the editors add stands at 59, an ordinary second at 50). "Angry", "sad about nothing" and "a fail" may follow; four videos more every week.
