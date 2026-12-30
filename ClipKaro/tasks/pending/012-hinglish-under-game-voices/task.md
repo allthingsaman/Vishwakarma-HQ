@@ -1,11 +1,11 @@
 # CK-012: Your Hinglish is recognised, also when the game talks English
 
-- **Status:** waiting for yes
+- **Status:** approved
 - **Project:** ClipKaro
 - **Kind:** fix, proposed by Claude
 - **Size:** one window (small)
 - **Asked:** 30 December 2026: "write the task for language mix-up ... if you found some gap, then please write the task as well"
-- **Approved:** not yet
+- **Approved:** 30 December 2026: "yes build ck-012 after" the decoration (CK-010) is done
 - **Spec:** [spec.md](spec.md)
 
 ## What you want
