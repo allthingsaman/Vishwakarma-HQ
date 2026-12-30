@@ -75,7 +75,7 @@ EditKaro's.
 | EK-047 | [An advert for your website, app or product, in your own voice](tasks/pending/047-adverts-in-your-own-voice/task.md) | feature | approved (28 Dec 2026; two phases) |
 | EK-048 | [Three modes: basic, standard and advanced](tasks/pending/048-basic-standard-advanced/task.md) | feature and docs | approved; phase 1 built (30 Dec 2026), phase 2 to come |
 | EK-049 | [The gaming library comes with your first gaming video, not before](tasks/done/049-gaming-library-only-for-gamers/task.md) | feature | done (29 Dec 2026) |
-| EK-050 | [Moving graphics drawn on the graphics card](tasks/pending/050-moving-graphics-on-the-card/task.md) | feature (speed) | approved (30 Dec 2026; one small window) |
+| EK-050 | [Moving graphics drawn on the graphics card](tasks/done/050-moving-graphics-on-the-card/task.md) | feature (speed) | done (31 Dec 2026: measured, no faster on the card, so nothing changes) |
 | EK-051 | [In a stream, good gameplay counts too, even when you are quiet](tasks/done/051-action-counts-too/task.md) | feature | done (29 Dec 2026) |
 
 EK-001 to EK-007 came from the owner's review of a benchmark re-edit (15 Dec 2026). EK-008 and EK-009 were Claude's
@@ -95,7 +95,7 @@ next release together with what is left:
 3. EK-047 phases 1 and 2 (adverts; phase 1 needs his recording at its end)
 4. SH-004 phase 2 (his viewers; phase 1 in PostKaro is built), when a long video has enough viewers: YouTube gives the numbers only from about 1,000 real plays
 
-EK-050 (graphics on the card) is approved (30 Dec 2026). The order since that evening: EK-045's stream, EK-050, EK-047, then EK-048 phase 2.
+EK-050 (graphics on the card) is done (31 Dec 2026: measured, no gain). The video of point 1 was made in the night of 30 to 31 December and waits for him to watch it. After it: EK-047, then EK-048 phase 2.
 
 ## Build order (EK-032 to EK-040)
 

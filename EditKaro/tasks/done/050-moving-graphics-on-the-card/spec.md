@@ -35,3 +35,8 @@ A made-up answer of the trial: yes, no, an error; the switch off gives today's c
 Half a window (est.). The risk: the card is busy with something else at the same time; `card.py` already asks for it.
 
 ## Changes while building
+1. No trial on each computer and no setting `"graphics_gpu"`: the answer was no, so there is nothing to switch. The engine is called exactly as before, and a test holds it.
+2. Maps are not drawn by this engine but by EditKaro's own code; a line of years took the map's place in the ten.
+3. The engine's experimental fast capture was measured too: 18 % faster, left out.
+4. The line in `gpu` has a table of its own (`card.DRAWN`), so that the list of the video jobs, which a test compares letter by letter, stays the same.
+5. The engine's newest version was 0.10.82 on 30 Dec 2026; EditKaro stays on 0.10.41, the one it was tested with.
