@@ -137,3 +137,41 @@ Phase 1 (the trial), 30 December 2026, on the branch `decor-trial`.
 - **Docs:** no user docs and no line in since-v1.1.md, as this spec says (phase 2), since nothing reaches `develop`.
 - **Not tried on real clips:** the frozen picture and the drawn joke. No good place was found in these clips. Green-screen
   memes are not supported yet.
+
+Phase 2 (after "keep"), 30 December 2026, on `develop`.
+
+- **Research again:** one search for newer rules on memes and film pieces in gaming Shorts found nothing that changes the
+  plan.
+- **The picking step** is `run.py decor <project>`, after `cut`. Code takes a moment or two from each cut clip (game-over
+  screens, mood sounds, frame events, laughter, jumps in the sound and the webcam, a sentence followed by a pause) and
+  offers only what the rules allow there. One helper chooses for all clips from small picture sheets, a second one who
+  did not choose checks every addition. Why: the trial's way cost about 15 to 20 thousand tokens a clip.
+- **Cost, measured** on the stream's 44 picked clips with Sonnet 5.6 helpers, new tokens counted from Claude Code's
+  logs: 144 thousand in the first run, 127 thousand in the second, about 3 thousand a clip. The code step took about
+  2 minutes.
+- **Twitch streams** have no YouTube category. They count as gameplay when their own categories (Twitch writes them as
+  chapters) are a game for at least half the time; talking categories never count, and a talking part of a game stream
+  gets nothing. A recording of one's own still needs one command (`decor --entertainment yes --why "..."`), which the
+  skill's step names.
+- **Memes on a new computer:** EK-049's first set is used through EditKaro (ClipKaro reads EditKaro's own place). Its
+  filling code was not copied into ClipKaro: it needs its own speech model and search, and a list of film names, which
+  is a lot to keep twice. Without any library the other effects still work.
+- **New memes on the owner's laptop:** a new copy of the library from the Windows PC, or files in `memes/<feeling>/`.
+  No new service.
+- **Mode rules in code:** basic mode picks only when asked; live clipping never; a mark already made is drawn in any
+  mode unless the video says "plain clips" or the setting is off.
+- **The large face** from a wide or tall webcam is the square around the face, so nothing is stretched. A round webcam
+  looks as in the trial.
+- **Studio:** PostKaro 0.22.0 lists **Added things** with a switch each.
+- **Credit line:** "Meme clips: <film, show or person>" for a meme that is a piece of one, and a licence's own credit
+  text for a sound that asks for it.
+- **Docs:** also a README picture (a GIF with a grey moment from the owner's own stream) and a line in
+  `docs/requirements.md` on the cost. No release and no version number for ClipKaro.
+
+- **Large face and captions (fixed after the build):** the face was at one fixed height, so with the game on top the
+  words ran across the mouth. It is now placed by the clip's caption line: words high up (face on top) keep the old
+  picture; words lower down get a slightly smaller circle wholly above them.
+- **Render into another folder:** `edit --out` now saves its own plan file, so a plain copy no longer removes the meme
+  credit that `post` reads.
+- **Politicians:** the code itself now never offers or uses a meme or meme sound the library marks as a politician,
+  not only the helper's instruction.

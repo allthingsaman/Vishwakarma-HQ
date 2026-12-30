@@ -1,6 +1,6 @@
 # CK-012: Your Hinglish is recognised, also when the game talks English
 
-- **Status:** approved
+- **Status:** building (since 30 December 2026)
 - **Project:** ClipKaro
 - **Kind:** fix, proposed by Claude
 - **Size:** one window (small)

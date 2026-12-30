@@ -1,6 +1,6 @@
 # CK-010: Decorated gaming clips (a meme, a large face or a freeze, where the moment needs it)
 
-- **Status:** building (phase 1, the trial, done and kept; phase 2 since 30 December 2026)
+- **Status:** done
 - **Project:** ClipKaro
 - **Kind:** feature, as a trial: he keeps it or drops it after seeing real clips
 - **Size:** big (in phases, one window each)
@@ -63,3 +63,21 @@ that, and if I find that feature is good, then we are going to keep it, or other
 - A podcast and a normal video come out as before: tests hold this, and one film review clip edited before and after gave
   the same picture and sound.
 - The code is on the branch `decor-trial` on the laptop only. Nothing of it is on `develop`.
+
+**Phase 2: built.** (30 December 2026, on `develop`, not released yet)
+
+- Gaming and entertainment videos now get this by themselves in standard and advanced mode. Basic mode only when the
+  message asks. Never in live clipping. "Plain clips" or "no decoration" turns it off for one video,
+  `"decorate": "off"` for good.
+- Podcasts, live podcasts, talks and tutorials are refused: tests hold this. A Twitch gameplay stream is accepted.
+- Tried once as the skill describes it on a copy of the GTA 6 stream: 6 of 44 clips got something (1 meme, 2 times your
+  face large, 1 frozen picture, 1 drawn joke, 1 grey moment). The second look took out one large face.
+- The frozen picture and the drawn joke are now seen on real clips. The six clips, each plain and decorated, are in
+  `output/zz-decor-phase2/for-you/` in the ClipKaro folder.
+- It costs about 3 thousand tokens a clip (the trial cost 15 to 20 thousand).
+- PostKaro 0.22.0: every added thing has its own switch in the Studio. Clicked once in a browser on a
+  separate copy: it shows the saved state and sends the right change.
+- Fixed after the check: words no longer cross the large face when the game is on top; politicians' memes are left out by the
+  code; a plain copy no longer removes the meme credit. 345 tests pass, and the start-to-end test too.
+- Still to see: your own watching of the new clips, with sound.
+

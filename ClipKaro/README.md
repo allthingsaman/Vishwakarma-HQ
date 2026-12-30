@@ -28,9 +28,9 @@ captions that appear word by word, in Hindi, Hinglish and English.
 | CK-007 | [Lips and voice stay together, and "more clips" shows every good idea](tasks/done/007-lips-in-step-and-saved-ideas/task.md) | fix | done (23 Dec 2026) |
 | CK-008 | [Use the graphics card wherever it saves time, and never crash when it is busy](tasks/pending/008-use-the-graphics-card/task.md) | feature | building (phase 1 of 4 done, 23 Dec 2026) |
 | CK-009 | [Face on top, game below (the new default for gameplay clips)](tasks/done/009-face-on-top/task.md) | feature | done (30 Dec 2026) |
-| CK-010 | [Decorated gaming clips (a meme, a large face or a freeze, where the moment needs it)](tasks/pending/010-decorated-gaming-clips/task.md) | feature | building (the trial was kept, 30 Dec 2026; phase 2 of 2) |
+| CK-010 | [Decorated gaming clips (a meme, a large face or a freeze, where the moment needs it)](tasks/done/010-decorated-gaming-clips/task.md) | feature | done (30 Dec 2026) |
 | CK-011 | [Fast listening in basic mode](tasks/done/011-fast-listening-basic/task.md) | feature | done (30 Dec 2026) |
-| CK-012 | [Your Hinglish is recognised, also when the game talks English](tasks/pending/012-hinglish-under-game-voices/task.md) | fix | approved (30 Dec 2026; after CK-010) |
+| CK-012 | [Your Hinglish is recognised, also when the game talks English](tasks/pending/012-hinglish-under-game-voices/task.md) | fix | building (30 Dec 2026) |
 
 Work before December 2026 is recorded in ClipKaro's own docs (`docs/roadmap-v3.md` and the release pages).
 
