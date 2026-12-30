@@ -93,7 +93,7 @@ next release together with what is left:
 1. EK-045: the first stream edited with it (his picks on the joke page were a draw; the new way stays on, his word of 30 Dec 2026)
 2. EK-048 phase 2 (the modes measured in three real edits, then all the docs)
 3. EK-047 phases 1 and 2 (adverts; phase 1 needs his recording at its end)
-4. SH-004 (his viewers), when the first stream videos have been online for a week; its first phase in the PostKaro folder
+4. SH-004 phase 2 (his viewers; phase 1 in PostKaro is built), when a long video has enough viewers: YouTube gives the numbers only from about 1,000 real plays
 
 EK-050 (graphics on the card) is small and fits in anywhere, after his yes.
 
@@ -158,4 +158,4 @@ made the edit: elsewhere, build with the unit tests and leave that check as an o
 | ID | Task | Projects | Status |
 |---|---|---|---|
 | SH-001 | [The Vishwakarma website](../shared/tasks/pending/001-vishwakarma-website/task.md) | all six | online since 26 Dec 2026: [its page on the website](https://allthingsaman.github.io/vishwakarma/editkaro.html) |
-| SH-004 | [EditKaro learns from your own viewers](../shared/tasks/pending/004-learn-from-real-viewers/task.md) | PostKaro, EditKaro | approved (28 Dec 2026; PostKaro first, then EditKaro) |
+| SH-004 | [EditKaro learns from your own viewers](../shared/tasks/pending/004-learn-from-real-viewers/task.md) | PostKaro, EditKaro | approved; phase 1 (PostKaro) built (30 Dec 2026), phase 2 (EditKaro) to come |

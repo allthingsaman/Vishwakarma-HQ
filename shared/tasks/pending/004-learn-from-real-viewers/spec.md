@@ -1,8 +1,8 @@
 # Spec SH-004: EditKaro learns from your own viewers
 
 - **Written:** 28 Dec 2026
-- **Research last checked:** 28 Dec 2026
-- **Code:** PostKaro (phase 1) on a branch of its own, EditKaro (phase 2) on `develop`
+- **Research last checked:** 30 Dec 2026 (for phase 1)
+- **Code:** PostKaro (phase 1, built) and EditKaro (phase 2) on `develop`
 
 Read [task.md](task.md) first: it says what is wanted. This spec says how.
 It is a plan, not a contract: if you find a better way while building, take it and write it under "Changes while
@@ -60,3 +60,21 @@ PostKaro: README, its how-it-works page. EditKaro: `docs/usage.md`, `docs/test.m
 - A bump shows that people went back, not why: they may also have missed a word. So single moments are shown, and only patterns are learned.
 
 ## Changes while building
+### Phase 1 (30 Dec 2026)
+Step 0: Google's pages were read again (nothing newer for retention; its last change is of May 2024), and the open points were settled with real requests, reading only.
+- **On `develop`, not on a branch of its own:** his word when he started the window.
+- **The five metrics go in one request.** Views can't be asked together with them (error 400, "not supported"). So the number of viewers comes from the curve itself: the sum of `startedWatching` was within 1% of
+  `engagedViews` on all four videos that had a curve. It counts plays, not people.
+- **Too few viewers:** YouTube answers with an empty list. 23 Shorts with 1,000 views or more were asked: none up to about 900 engaged plays had a curve, those from about 1,100 had one. Google names no number. No long video could be checked yet.
+- **Each point is the END of its hundredth** (0.01 to 1.0): point k covers `(at - 0.01)` to `at` of the video's length.
+- **YouTube's days are US Pacific ones.** With the upload's UTC date as the start, a video that went live before about 13:30 in India loses its first hours. The curve asks from a day earlier. PostKaro's older 7-day numbers
+  still have this fault; it is not part of this task.
+- **YouTube answers 500 at times:** the request is repeated twice, and a failed read is tried again after 12 hours, so a day's curve isn't lost. That is why the curves have their own "due" check instead of hanging on the numbers' one.
+- **Each curve holds everything since the upload,** not one week: small videos reach the needed plays sooner. The later one replaces the earlier one.
+
+### For phase 2
+- `python3 run.py stats --json --curves`: each post has `curves`, oldest first. Take the last one with `points` 100. `points` 0 with a `note` means too few viewers; `error` means it couldn't be read; an empty list means nothing was
+  read yet. The fields are in PostKaro's `docs/how-it-works.md`, "Who kept watching".
+- **The limit of 200 engaged views in step 8 never comes into play:** below about 1,000 there is no curve at all. Take `plays` for "how many people".
+- **For smaller videos** YouTube still gives the average share watched (`raw.week.avg_view_pct`), even with very few views. It says nothing about moments, but the page can show it beside "too few to tell".
+- **Only posts of the PostKaro on the same computer are there.** A video uploaded by hand, or from the other system, has no curve: say so in plain words.

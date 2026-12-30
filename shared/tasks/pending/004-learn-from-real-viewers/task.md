@@ -1,6 +1,6 @@
 # SH-004: EditKaro learns from your own viewers
 
-- **Status:** approved
+- **Status:** approved; phase 1 (PostKaro) built (30 Dec 2026), phase 2 (EditKaro) to come
 - **Project:** PostKaro (reads the numbers), EditKaro (learns from them)
 - **Kind:** feature
 - **Size:** big (two phases, one window each: PostKaro first, then EditKaro)
@@ -42,3 +42,12 @@ Nothing now. The eight stream videos have to be uploaded first; the first useful
 - Titles and thumbnails: Gravity.
 
 ## Result
+**Phase 1 (PostKaro reads the numbers) was built on 30 December 2026 (PostKaro 0.21.0, on `develop`). Phase 2 (EditKaro learns from them) is still to come,** so you see nothing new in EditKaro yet.
+
+- Built (fd2dd41, afa5732, 41de9a4, 085deee): of every YouTube video over 3 minutes that PostKaro posted, it reads 3, 7 and 28 days after the upload how many are still watching at each of 100 points,
+  how that compares with videos of about the same length, and how many plays it is based on. `python3 run.py stats --json --curves` hands it to EditKaro. Nothing changes on PostKaro's page or in posting.
+- Tested: 148 tests (12 new), real requests to YouTube from a copy (reading only), and the app on another home and port. What ClipKaro reads is the same as before, post for post.
+- **What we learned: YouTube gives this curve only to videos with about 1,000 real plays** (none up to about 900, a curve from about 1,100; measured on Shorts, because there was no long video with enough viewers yet).
+  For a smaller video the honest answer is "too few to tell". So the first lessons come with the first long videos that reach that many, not ten days after any upload.
+- **Only videos posted through PostKaro count.** One uploaded by hand in YouTube Studio is not in its list.
+- PostKaro has to be restarted once before it reads the curves by itself.

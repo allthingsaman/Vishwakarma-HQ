@@ -36,4 +36,13 @@ specify the game screen should be above and the person should be below, then cli
 - The size of the webcam, its zoom and its margins stay as they are.
 
 ## Result
-Not built yet.
+Built on 30 December 2026 on ClipKaro's `develop` (not released yet): `fb3bd7d` (code and tests), `ec3c586` (the b-roll
+fix), `e963cd2` (docs and the new GIF). 302 tests pass (8 new).
+
+- A gameplay clip now shows the face on top and the game below, with the captions on the line between.
+- "Game on top" gives the picture of before: the filter is the same letter for letter, and a clip of the Lucia stream
+  cut again came out the same frame for frame.
+- Looked at on real clips: three with the face on top (one with a hook title), one with the game on top, one with a
+  made-up 16:9 webcam. The face was clear on top and no text or emoji covered it.
+- Different from the plan: see the spec's "Changes while building". Still to judge on a phone: the game's own
+  subtitles at the bottom.

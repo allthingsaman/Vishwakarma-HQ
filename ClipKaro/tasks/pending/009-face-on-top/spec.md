@@ -1,7 +1,7 @@
 # Spec CK-009: Face on top, game below
 
 - **Written:** 29 December 2026
-- **Research last checked:** 29 December 2026
+- **Research last checked:** 30 December 2026
 - **Code:** ClipKaro, built on `develop`
 
 Read [task.md](task.md) first: it says what is wanted. This spec says how.
@@ -71,4 +71,21 @@ README (the gameplay part and its picture), `docs/usage.md`, `docs/user-guide.md
 - PostKaro's posted clips and drafts are finished files and do not change.
 
 ## Changes while building
-None yet.
+Checked again on 30 December 2026: no app publishes safe zones for normal posts, guides still disagree, and face on
+top with the captions on the line between is still a common layout. The numbers in `layout.py` stay.
+
+- **The order of an old video** is also read from its clips: each clip now notes its order, so a video that lost the
+  note in project.json still keeps it. A clip without the note counts as game on top.
+- **The margins turn around with the order:** `"top"` in `facecam_margins` is the side towards the captions and
+  `"bottom"` the outer edge.
+- **The "LATER" label** (off unless asked) sat at the top, on the face now. It goes under the webcam.
+- **A "fit" b-roll picture** first came out in the middle of the screen, behind the captions (the old filter took the
+  smaller of "centred" and "this far down"). Fixed, with a test that renders both places.
+- **A compilation** carries the saved order of its first video.
+- **The game's own subtitles** now sit at the very bottom of the clip, where the apps write the title. The crop was
+  not moved: the game panel already shows the whole height of the game, so moving the lines up would mean zooming
+  in or an empty strip. To look at on a phone.
+- **The 16:9 webcam** was checked on a made-up video (a webcam rectangle pasted over the Lucia stream), not on a
+  real stream.
+- **The pictures:** the README's gameplay GIF is new, made from the Lucia stream. The other pictures of gameplay
+  clips still show the game on top; the README says so.
