@@ -68,7 +68,7 @@ Step 0: Google's pages were read again (nothing newer for retention; its last ch
 - **Too few viewers:** YouTube answers with an empty list. 23 Shorts with 1,000 views or more were asked: none up to about 900 engaged plays had a curve, those from about 1,100 had one. Google names no number. No long video could be checked yet.
 - **Each point is the END of its hundredth** (0.01 to 1.0): point k covers `(at - 0.01)` to `at` of the video's length.
 - **YouTube's days are US Pacific ones.** With the upload's UTC date as the start, a video that went live before about 13:30 in India loses its first hours. The curve asks from a day earlier. PostKaro's older 7-day numbers
-  still have this fault; it is not part of this task.
+  had the same fault; it was fixed the same day with his yes (PostKaro 0.21.1), and older posts are read once more.
 - **YouTube answers 500 at times:** the request is repeated twice, and a failed read is tried again after 12 hours, so a day's curve isn't lost. That is why the curves have their own "due" check instead of hanging on the numbers' one.
 - **Each curve holds everything since the upload,** not one week: small videos reach the needed plays sooner. The later one replaces the earlier one.
 
