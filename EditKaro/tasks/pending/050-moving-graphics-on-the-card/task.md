@@ -1,11 +1,11 @@
 # EK-050: Moving graphics drawn on the graphics card
 
-- **Status:** waiting for yes
+- **Status:** approved
 - **Project:** EditKaro
 - **Kind:** feature (speed), proposed by Claude
 - **Size:** one small window
 - **Asked:** 29 Dec 2026, in the chat, after a find in Tulika AI's research (TA-001)
-- **Approved:**
+- **Approved:** 30 Dec 2026: "yes, I approve EK-050"
 - **Spec:** [spec.md](spec.md)
 
 ## What you want

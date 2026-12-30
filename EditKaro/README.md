@@ -75,7 +75,7 @@ EditKaro's.
 | EK-047 | [An advert for your website, app or product, in your own voice](tasks/pending/047-adverts-in-your-own-voice/task.md) | feature | approved (28 Dec 2026; two phases) |
 | EK-048 | [Three modes: basic, standard and advanced](tasks/pending/048-basic-standard-advanced/task.md) | feature and docs | approved; phase 1 built (30 Dec 2026), phase 2 to come |
 | EK-049 | [The gaming library comes with your first gaming video, not before](tasks/done/049-gaming-library-only-for-gamers/task.md) | feature | done (29 Dec 2026) |
-| EK-050 | [Moving graphics drawn on the graphics card](tasks/pending/050-moving-graphics-on-the-card/task.md) | feature (speed) | waiting for yes (written 29 Dec 2026) |
+| EK-050 | [Moving graphics drawn on the graphics card](tasks/pending/050-moving-graphics-on-the-card/task.md) | feature (speed) | approved (30 Dec 2026; one small window) |
 | EK-051 | [In a stream, good gameplay counts too, even when you are quiet](tasks/done/051-action-counts-too/task.md) | feature | done (29 Dec 2026) |
 
 EK-001 to EK-007 came from the owner's review of a benchmark re-edit (15 Dec 2026). EK-008 and EK-009 were Claude's
@@ -90,12 +90,12 @@ done at once, the rest became tasks. EK-040 is his wish of the same evening, for
 
 One fresh window for each line, opened in the EditKaro folder, on `develop`. Built in the night of 29 to 30 December 2026: EK-049, EK-046, EK-051, EK-045 (all four phases) and EK-048 phase 1. They become the
 next release together with what is left:
-1. EK-045: the first stream edited with it (his picks on the joke page were a draw; the new way stays on, his word of 30 Dec 2026)
+1. EK-045: the first stream edited with it, his next new stream (30 Dec 2026: no old stream only for testing; a new one gives a test and a video to post) (his picks on the joke page were a draw; the new way stays on, his word of 30 Dec 2026)
 2. EK-048 phase 2 (the modes measured in three real edits, then all the docs)
 3. EK-047 phases 1 and 2 (adverts; phase 1 needs his recording at its end)
 4. SH-004 phase 2 (his viewers; phase 1 in PostKaro is built), when a long video has enough viewers: YouTube gives the numbers only from about 1,000 real plays
 
-EK-050 (graphics on the card) is small and fits in anywhere, after his yes.
+EK-050 (graphics on the card) is approved (30 Dec 2026). The order since that evening: EK-050 and EK-047 first; EK-045's stream and EK-048 phase 2 wait for his new recordings.
 
 ## Build order (EK-032 to EK-040)
 
