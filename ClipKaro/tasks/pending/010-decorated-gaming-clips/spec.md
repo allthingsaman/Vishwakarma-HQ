@@ -1,7 +1,7 @@
 # Spec CK-010: Decorated gaming clips
 
 - **Written:** 29 December 2026
-- **Research last checked:** 29 December 2026
+- **Research last checked:** 30 December 2026
 - **Code:** ClipKaro, on a branch of its own (`decor-trial`) from `develop`; merged only after the owner's yes
 
 Read [task.md](task.md) first: it says what is wanted. This spec says how.
@@ -118,4 +118,22 @@ CHANGELOG, `docs/since-v1.1.md` (marked ⚠, costs more).
 - **Taste:** a wrong meme is worse than none. That is why the owner decides on real clips.
 
 ## Changes while building
-None yet.
+Phase 1 (the trial), 30 December 2026, on the branch `decor-trial`.
+
+- **Research again:** nothing newer changed the plan. Search results were mostly general advice. YouTube's help pages still
+  say that unedited pieces of films do not earn in Shorts by themselves, and that added value of one's own matters
+  ([Shorts monetisation](https://support.google.com/youtube/answer/12504220),
+  [channel monetisation](https://support.google.com/youtube/answer/1311392)).
+- **Which videos:** `gaming` in project.json is true for any webcam, so a live podcast with a webcam would have passed. The
+  test is now: YouTube's category Gaming on a live stream or webcam video, else `"entertainment": true` with
+  `"entertainment_why"`. The trial's stream has no Gaming category (it comes from Twitch), so the flag was written in the
+  trial's working copy. `"entertainment": false` is always no.
+- **The marks** have one more field, `"after"`: the second of what the mark answers. Without it the code cannot know the
+  second in which something happens. Also `"from"` (start later inside a long meme) and `"text"` (the joke).
+- **Rules in code:** nothing from 0.1 s before to 1 s after such a second (the mood sounds' seconds count too); 0.3 s
+  between two added things; memes, freezes and jokes never while words are said.
+- **The large face** is the webcam's circle made large on a soft wash of its own colours, placed under the caption line.
+- **Way back:** `edit --no-decor` gives plain clips from the same marks. The setting `"decorate"` stays in phase 2.
+- **Docs:** no user docs and no line in since-v1.1.md, as this spec says (phase 2), since nothing reaches `develop`.
+- **Not tried on real clips:** the frozen picture and the drawn joke. No good place was found in these clips. Green-screen
+  memes are not supported yet.

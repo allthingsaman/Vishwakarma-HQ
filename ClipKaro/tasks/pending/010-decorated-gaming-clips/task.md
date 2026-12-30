@@ -1,6 +1,6 @@
 # CK-010: Decorated gaming clips (a meme, a large face or a freeze, where the moment needs it)
 
-- **Status:** approved (the trial; keeping it is a second yes)
+- **Status:** building (phase 1, the trial, is made on 30 December 2026; it waits for his keep or drop)
 - **Project:** ClipKaro
 - **Kind:** feature, as a trial: he keeps it or drops it after seeing real clips
 - **Size:** big (in phases, one window each)
@@ -51,4 +51,13 @@ that, and if I find that feature is good, then we are going to keep it, or other
 - Music under a clip stays off.
 
 ## Result
-Not built yet.
+**Phase 1 (the trial) is made. It waits for your keep or drop.** (30 December 2026)
+
+- Ten clips of the GTA 6 stream exist twice, plain and decorated, in the folder `trial-decor/` inside the stream's project
+  on the laptop, with `what-was-added.md` that lists every addition.
+- Six clips have one addition each: two memes, one grey moment, three times your face large. Four clips are the same in
+  both versions: two on purpose, two because a second viewer said the addition made them worse.
+- No frozen picture and no drawn joke: no good place for them in these clips, so you cannot judge those two yet.
+- A podcast and a normal video come out as before: tests hold this, and one film review clip edited before and after gave
+  the same picture and sound.
+- The code is on the branch `decor-trial` on the laptop only. Nothing of it is on `develop`.
