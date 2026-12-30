@@ -1,7 +1,8 @@
 # VD-002: Vidur watches for new repos and tech that would improve a Vishwakarma project
 
-- **Status:** building (phase 2, the watcher, is live on the server since 23 December 2026 and only writes a log until
-  three nights of it have been read; phase 3, tech news, waits for his sources)
+- **Status:** building (phase 2, the watcher, is live on the server since 23 December 2026 and only writes a log. The log
+  was read on 30 December 2026: 93 repos in four nights, no message, two finds for the Sunday list, no good repo lost, and a
+  blind second reviewer agrees. Switching the messages on waits for his yes; phase 3, tech news, waits for his sources)
 - **Project:** Vidur
 - **Kind:** feature
 - **Size:** big (in phases, one window each)
