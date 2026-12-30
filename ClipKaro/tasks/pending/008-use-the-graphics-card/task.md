@@ -85,8 +85,8 @@ Already on the card: writing down the words, careful listening, the edit's final
 - 375 tests pass, and the start-to-end test too.
 - Not tried: a real older NVIDIA card, a card that fills up in the middle of a cut with two clips at once, and a whole real
   compilation (single pieces were measured).
-- Found on the way, older and not touched: `edit` stops when the project lies on another drive than ClipKaro (Windows).
-  Projects in ClipKaro's own `output/` folder are fine.
+- Found on the way, older: `edit` stopped when the project lies on another drive than ClipKaro (Windows). Repaired on
+  31 December after the owner's yes (ClipKaro `625f0db`), with the wide version and the review Studio, which stopped too.
 
 **Phase 3, cards of other makes: done 31 December 2026** (ClipKaro `32fd550` and `5a6e483` on `develop`, not released yet).
 - **The second card in this laptop makes clips.** The small AMD chip inside the processor made ten webcam clips in 111 and 105
