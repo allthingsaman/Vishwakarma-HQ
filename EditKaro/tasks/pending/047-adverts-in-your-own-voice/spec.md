@@ -1,7 +1,7 @@
 # Spec EK-047: An advert for your website, app or product, in your own voice
 
 - **Written:** 28 Dec 2026
-- **Research last checked:** 28 Dec 2026
+- **Research last checked:** 30 Dec 2026
 - **Code:** EditKaro, built on `develop`
 
 Read [task.md](task.md) first: it says what is wanted. This spec says how.
@@ -96,3 +96,10 @@ Then freely, about two minutes together, not read: What did you do yesterday? Ex
 - The model needs its own large packages: kept apart from EditKaro's, or an update of one breaks the other.
 
 ## Changes while building
+Phase 1 (31 Dec 2026):
+- **The voice model stays the one of the demo video.** Three newer ones were read about on 30 December and not tried; they are listed in EditKaro's `docs/research.md` for later, if somebody is not happy with the copy.
+- **Clips are 3 to 10 seconds,** not 5 to 10: the short lines are shorter than that.
+- **"Is it the same person?"** is answered by the small model that tells the speakers of a podcast apart (it is in EditKaro already), not by the voice tool's own part.
+- **Numbers and English words:** the speech model writes numbers as digits, and the same English word once in English letters and once in Devanagari. So there is a number table and a list, `data/loan_words.txt`.
+- **A clip whose words differ from its line is heard once more, alone.** The words of a clip have to be exact, and in a long recording a small word can be missed.
+- **The sample runs as a program of its own:** the voice model needs the whole card.

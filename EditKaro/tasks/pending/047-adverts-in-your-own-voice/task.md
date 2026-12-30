@@ -1,6 +1,6 @@
 # EK-047: An advert for your website, app or product, in your own voice
 
-- **Status:** approved
+- **Status:** approved; phase 1 (your voice, and Jahnavi) built on 31 Dec 2026, waits for your recording; phase 2 (the advert) not started
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** big (two phases, one window each)
@@ -60,3 +60,19 @@ It is only used when asked for; no other edit changes. Nothing is downloaded wit
 - Fixing a word you said wrong in a normal video with your copied voice: possible afterwards, a task of its own.
 
 ## Result
+
+**Phase 1, built on 31 December 2026** (in the night, on `develop`; EditKaro commits a025689, 3c41c91, 183db55, 45b5ade). Phase 2, the advert itself, is not started.
+- **`docs/your-voice.md`** has the 11 lines, each with its feeling, the three free questions, and where to put the recording. "Make my voice: (path)" finds the lines in the recording, also when they were said twice or in another order, and
+  names a line that is missing or too noisy.
+- **Permission first, without a switch.** No copy without line 0 in the same voice. Lines by somebody else are left out and named.
+- **A sample, then a yes.** Only after "yes, that's me" is the voice used, and the yes counts for exactly these clips. "Forget my voice" shows what goes, then deletes it.
+- **How you talk:** a page about speed, pauses, favourite words, for whoever writes a script in that voice.
+- **Jahnavi** is the one ready voice. Without an NVIDIA card EditKaro says so and writes a page to read the lines yourself.
+- **Tried for real** on an NVIDIA card with 4 GB: a whole made-up recording from the first line to "forget my voice"; Jahnavi with 15 lines in Hinglish and 12 in English, every word heard as written. About half a minute a line.
+- **Not tried:** the download of the voice model from start to end (this computer had it already), and any other computer.
+
+Open, only you can do it:
+- [ ] Read the 11 lines of `docs/your-voice.md` into your phone, alone with the page, and say "make my voice: (path)".
+- [ ] Is the sample you? Also against the copy in the demo video, without knowing which is which.
+- [ ] Is "how you talk" right?
+- [ ] Does Jahnavi sound as she did when you chose her?

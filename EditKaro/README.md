@@ -72,7 +72,7 @@ EditKaro's.
 | EK-044 | [The watch page: the finished video, its storyboard, and boxes for your feedback](tasks/done/044-watch-page/task.md) | feature | done (28 Dec 2026) |
 | EK-045 | [Humour that stays current in gaming videos](tasks/pending/045-humour-that-stays-current/task.md) | feature | built (30 Dec 2026), waits for his look |
 | EK-046 | [More than one video from a stream, only when it is really there](tasks/done/046-more-videos-from-one-stream/task.md) | feature | done (29 Dec 2026) |
-| EK-047 | [An advert for your website, app or product, in your own voice](tasks/pending/047-adverts-in-your-own-voice/task.md) | feature | approved (28 Dec 2026; two phases) |
+| EK-047 | [An advert for your website, app or product, in your own voice](tasks/pending/047-adverts-in-your-own-voice/task.md) | feature | approved; phase 1 built (31 Dec 2026), waits for his recording; phase 2 to come |
 | EK-048 | [Three modes: basic, standard and advanced](tasks/pending/048-basic-standard-advanced/task.md) | feature and docs | approved; phase 1 built (30 Dec 2026), phase 2 to come |
 | EK-049 | [The gaming library comes with your first gaming video, not before](tasks/done/049-gaming-library-only-for-gamers/task.md) | feature | done (29 Dec 2026) |
 | EK-050 | [Moving graphics drawn on the graphics card](tasks/done/050-moving-graphics-on-the-card/task.md) | feature (speed) | done (31 Dec 2026: measured, no faster on the card, so nothing changes) |
@@ -92,10 +92,10 @@ One fresh window for each line, opened in the EditKaro folder, on `develop`. Bui
 next release together with what is left:
 1. EK-045: the first stream edited with it: one of his streams that has no video yet, so the test also gives him a video to post (30 Dec 2026) (his picks on the joke page were a draw; the new way stays on, his word of 30 Dec 2026)
 2. EK-048 phase 2 (the modes measured in three real edits, then all the docs)
-3. EK-047 phases 1 and 2 (adverts; phase 1 needs his recording at its end)
+3. EK-047 phase 2 (the advert; phase 1, his own voice and Jahnavi, is built since 31 Dec 2026 and waits for his recording of the 11 lines)
 4. SH-004 phase 2 (his viewers; phase 1 in PostKaro is built), when a long video has enough viewers: YouTube gives the numbers only from about 1,000 real plays
 
-EK-050 (graphics on the card) is done (31 Dec 2026: measured, no gain). The video of point 1 was made in the night of 30 to 31 December and waits for him to watch it. After it: EK-047, then EK-048 phase 2.
+EK-050 (graphics on the card) is done (31 Dec 2026: measured, no gain). The video of point 1 was made in the night of 30 to 31 December and waits for him to watch it. EK-047 phase 1 was built in the same night. After it: EK-048 phase 2, then EK-047 phase 2.
 
 ## Build order (EK-032 to EK-040)
 
