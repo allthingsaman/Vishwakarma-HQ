@@ -30,7 +30,7 @@ captions that appear word by word, in Hindi, Hinglish and English.
 | CK-009 | [Face on top, game below (the new default for gameplay clips)](tasks/done/009-face-on-top/task.md) | feature | done (30 Dec 2026) |
 | CK-010 | [Decorated gaming clips (a meme, a large face or a freeze, where the moment needs it)](tasks/done/010-decorated-gaming-clips/task.md) | feature | done (30 Dec 2026) |
 | CK-011 | [Fast listening in basic mode](tasks/done/011-fast-listening-basic/task.md) | feature | done (30 Dec 2026) |
-| CK-012 | [Your Hinglish is recognised, also when the game talks English](tasks/pending/012-hinglish-under-game-voices/task.md) | fix | building (30 Dec 2026) |
+| CK-012 | [Your Hinglish is recognised, also when the game talks English](tasks/done/012-hinglish-under-game-voices/task.md) | fix | done (30 Dec 2026) |
 
 Work before December 2026 is recorded in ClipKaro's own docs (`docs/roadmap-v3.md` and the release pages).
 

@@ -1,6 +1,6 @@
 # CK-012: Your Hinglish is recognised, also when the game talks English
 
-- **Status:** building (since 30 December 2026)
+- **Status:** done
 - **Project:** ClipKaro
 - **Kind:** fix, proposed by Claude
 - **Size:** one window (small)
@@ -39,4 +39,12 @@ settings.json, as today.
 - Other languages than Hindi, Hinglish and English.
 
 ## Result
-Not built yet.
+Built on 30 December 2026 on `develop`, not released yet.
+
+- ClipKaro now listens in up to 16 places of a video and counts the ones where you speak Hindi. Your GTA 6 stream,
+  given without any word about the language, comes out as Hinglish.
+- Tested: your talk recordings and three public Hinglish gameplay videos are Hinglish; nine public English videos
+  (gameplay, talks, Indian speakers) stay English, none with a single Hindi place.
+- It says in one line what it found and how to change it. On a close one Claude reads the first lines by itself.
+- No Claude usage, about 5 seconds more per video.
+- Not tried on a real live stream, and no story game where an English-speaking streamer talks over Hindi voices.

@@ -85,4 +85,52 @@ Measured on the owner's laptop on 30 December 2026.
   videos are tested before the numbers are set.
 
 ## Changes while building
-None yet.
+**Step 0 (30 December 2026).** Nothing better to take. The 2026 paper's Indian-language model has 115 million
+parameters, no released weights were found and it reports nothing on mixed Hindi and English; no other small free
+model for spoken Hinglish was found. The small model ClipKaro has stays.
+
+**What differs from the plan:**
+- **The numbers are 2 places and 10 %**, not 3 and 15 %. No English video had a single Hindi place, so 2 keeps a
+  clear distance there; the thinnest Hinglish video had 3 of 15, which 3 and 15 % would only just have passed.
+- **A video under 16 minutes** is heard minute by minute (not 6 places), so a 10-minute live piece gets 10.
+- **A live stream's pieces are counted together**, and once a piece is Hinglish the next ones stay Hinglish
+  (`fetch --heard-before`), so the language cannot flip back and forth.
+- **A close one** is also: a Hindi title over a video where no Hindi was heard, and Hinglish by the average with
+  too few Hindi places.
+- A basic-mode video that is heard again the careful way keeps the language it had.
+- The video page's language is kept as `page_language`; only Hindi or Urdu there counts.
+- Found while building: `fetch` run as a script was a second module next to the one the quick listen uses, so basic
+  mode would have asked without the title. Fixed.
+
+### The table (30 December 2026)
+Public videos are parts of 15 to 25 minutes, sound only. "Hindi places" counts places at 50 % or more and above
+English. Seconds are the check alone on a quiet laptop.
+
+| Recording | Minutes | Before | Now | Hindi places | Average Hindi / English | Highest Hindi in a place | Seconds before → now |
+|---|---|---|---|---|---|---|---|
+| the GTA 6 stream | 154 | English (wrong) | Hinglish | 4 of 13 | 29 / 33 % | 87 % | 4 → 8 |
+| Hinglish gameplay 1 | 15 | Hinglish | Hinglish (by the count) | 3 of 15 | 17 / 70 % | 91 % | 3 → 8 |
+| Hinglish gameplay 2 | 25 | Hinglish | Hinglish | 5 of 15 | 34 / 47 % | 98 % | 5 → 8 |
+| Hinglish gameplay 3 | 19 | Hinglish | Hinglish | 5 of 16 | 25 / 62 % | 80 % | 4 → 9 |
+| the owner's five talk recordings | 3 to 8 | Hinglish | Hinglish | all of 3 to 8 | 75 to 97 / 1 to 15 % | 93 to 100 % | 2 to 3 → 2 to 5 |
+| English gameplay 1 | 20 | English | English | 0 of 16 | 0 / 97 % | 1 % | 5 → 9 |
+| English gameplay 2 | 20 | English | English | 0 of 10 | 0 / 96 % | 0 % | 4 → 6 |
+| English gameplay 3 | 20 | English | English | 0 of 16 | 0 / 100 % | 0 % | 4 → 9 |
+| English gameplay 4 (hardly any talk) | 20 | English | English | 0 of 1 | 0 / 98 % | 0 % | 3 → 2 |
+| English talk, Indian speaker 1 | 20 | English | English | 0 of 16 | 4 / 93 % | 19 % | 5 → 10 |
+| English talk, Indian speakers 2 | 25 | English | English | 0 of 16 | 6 / 92 % | 20 % | 5 → 9 |
+| English talk 1 | 18 | English | English | 0 of 16 | 0 / 100 % | 0 % | 4 → 9 |
+| English talk 2 | 20 | English | English | 0 of 16 | 0 / 84 % | 0 % | 4 → 9 |
+| English talk 3 | 20 | English | English | 0 of 16 | 0 / 54 % | 0 % | 4 → 9 |
+| Hindi-titled stream, no one talking | 25 | English | English, close | 0 of 2 | 0 / 93 % | 0 % | 5 → 3 |
+
+So the check costs at most about 5 seconds more per video. With the laptop busy with other programs it took up to
+3 times as long, the old check too.
+
+### Through `fetch` (30 December 2026)
+- The first 20 minutes of the GTA 6 stream on a local copy, no `--lang`: Hinglish (Hindi in 7 of 16 places).
+- The same with `--lang hinglish`: 96 % of the words the same (1837 and 1895 words). The difference is not from the
+  language: the speech model's retries are random, so two runs of one video differ. With the random seed fixed, on
+  the first 5 minutes, "no `--lang`" and `--lang hinglish` gave the same 498 words with the same times.
+- 10 minutes of an English talk: English, and all 1160 words the same as with the code from before.
+
