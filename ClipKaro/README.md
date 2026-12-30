@@ -26,7 +26,7 @@ captions that appear word by word, in Hindi, Hinglish and English.
 | CK-005 | [Eagle Eye: ClipKaro watches the video, not only hears it (quiet gameplay moments and webcam reactions)](tasks/done/005-eagle-eye/task.md) | feature | done (21 Dec 2026) |
 | CK-006 | [Eagle Eye finds long fights too (it uses the gunfire and crash marks ClipKaro already makes)](tasks/done/006-eagle-eye-long-fights/task.md) | fix | done (22 Dec 2026) |
 | CK-007 | [Lips and voice stay together, and "more clips" shows every good idea](tasks/done/007-lips-in-step-and-saved-ideas/task.md) | fix | done (23 Dec 2026) |
-| CK-008 | [Use the graphics card wherever it saves time, and never crash when it is busy](tasks/pending/008-use-the-graphics-card/task.md) | feature | building (phase 1 of 4 done, 23 Dec 2026) |
+| CK-008 | [Use the graphics card wherever it saves time, and never crash when it is busy](tasks/pending/008-use-the-graphics-card/task.md) | feature | building (phases 1 and 2 of 4 done, 30 Dec 2026) |
 | CK-009 | [Face on top, game below (the new default for gameplay clips)](tasks/done/009-face-on-top/task.md) | feature | done (30 Dec 2026) |
 | CK-010 | [Decorated gaming clips (a meme, a large face or a freeze, where the moment needs it)](tasks/done/010-decorated-gaming-clips/task.md) | feature | done (30 Dec 2026) |
 | CK-011 | [Fast listening in basic mode](tasks/done/011-fast-listening-basic/task.md) | feature | done (30 Dec 2026) |

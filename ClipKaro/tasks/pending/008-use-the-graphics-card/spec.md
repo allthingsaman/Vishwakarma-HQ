@@ -1,7 +1,7 @@
 # Spec CK-008: Use the graphics card wherever it saves time
 
 - **Written:** 23 December 2026
-- **Research last checked:** 23 December 2026
+- **Research last checked:** 30 December 2026 ([the report](../../../../research-2026-12-30/CK-008-step0.md))
 - **Code:** ClipKaro, built on `develop`
 
 Read [task.md](task.md) first: it says what is wanted. This spec says how.
@@ -182,3 +182,17 @@ Step 0: nothing newer replaces the plan. For phase 3, the README of CTranslate2 
 - **The wait is one limit for a whole job,** not for each stretch, and there is none during live clipping.
 - `run.py relisten` and the wide copy (`landscape`) use the manager too. `"device": "cpu"` also covers Eagle Eye.
 - One commit, not one per step: the steps share one file and one set of tests.
+
+### Phase 2 (30 December 2026)
+Measured on the owner's laptop on Windows (ffmpeg 9.0.2, RTX 3050) with ten clips of 17 to 36 s from a 1080p60 stream.
+- **Cut's quality is `-cq 21`, not 26.** 23 was enough for 12 clips with ffmpeg 7.1. With 9.0, 4 of 10 clips fell below
+  `libx264 -crf 17` at 23 (worst clip 0.9912 against 0.9924), one at 22, none at 21 (average 0.9948 against 0.9937, files
+  1.27x; the webcam part alone is up to 0.0005 lower on two clips). Compilations: `-cq 21` against `-crf 15` holds (0.9957 against 0.9933 on 6 pieces, 1.46x).
+- **The encoder is tested with each step's real arguments,** once a run (0.6 s), not with a bare test picture: ffmpeg refuses
+  temporal AQ, B-frames or B-frames as reference on older cards. Refused = a simpler set without those three, then libx264.
+  A card with no room for the test is not judged: the next clip asks again.
+- **Two clips at once only with the card.** With libx264 four clips took 61 s either way: one encode already keeps every core
+  busy. With the card: 29 s instead of 34. The memory rule counts the pieces of a clip (1.0 GB for one piece, 2.4 GB for 11).
+- **The seconds before the first clip** went from 36 to 30 s for ten clips, not more: every picture of a 60 fps stream has to
+  be read, and one reader already fills the processor. Idea for later, not built: let the card read them.
+- **`edit` shares cut's rule** for two at once; its own could not read the free memory on Windows.

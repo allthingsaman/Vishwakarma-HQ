@@ -1,6 +1,6 @@
 # CK-008: Use the graphics card wherever it saves time, and never crash when it is busy
 
-- **Status:** building (phase 1 of 4 done, 23 December 2026)
+- **Status:** building (phases 1 and 2 of 4 done, 30 December 2026)
 - **Project:** ClipKaro
 - **Kind:** feature
 - **Size:** big (in four phases, one window each)
@@ -72,3 +72,18 @@ Already on the card: writing down the words, careful listening, the edit's final
   could fail. It now has a lighter way that needs 2.4 GB.
 - To watch: when the card stays busy for longer than the wait, Hinglish on the processor takes about 4 times the length
   of the sound until the card is free again.
+
+**Phase 2, cut and compilations: done 30 December 2026** (ClipKaro `2b3f896` to `626dce1` on `develop`, not released yet).
+- **Cut is 2.2 times as fast.** Ten webcam clips of your own stream: 251 and 231 seconds before, 113 and 104 now, everything
+  included. Making the clips alone went from about 20 seconds each to about 8.
+- **The picture is at least as good.** Compared with a perfect copy, none of the ten clips is worse than before. The files are
+  about 1.3 times as big.
+- **Two clips at once** when the card makes the video and enough memory is free. `edit` now does it on Windows too; it never
+  did there, because it could not read the free memory (4 clips: 50 seconds instead of 63).
+- **Older NVIDIA cards** that refuse some of the newest options get a simpler way by themselves. A card that fails twice in a
+  row is left alone for five minutes, so a broken one does not cost time on every clip.
+- 375 tests pass, and the start-to-end test too.
+- Not tried: a real older NVIDIA card, a card that fills up in the middle of a cut with two clips at once, and a whole real
+  compilation (single pieces were measured).
+- Found on the way, older and not touched: `edit` stops when the project lies on another drive than ClipKaro (Windows).
+  Projects in ClipKaro's own `output/` folder are fine.
