@@ -1,6 +1,6 @@
 # EK-045: Humour that stays current in gaming videos
 
-- **Status:** built (30 Dec 2026), waits for the first stream edited with it
+- **Status:** done (31 Dec 2026)
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** big (four phases, one window each)
@@ -50,7 +50,7 @@ settings.json: `"fun_now": false` (no list of trends), `"joke_versions": 1` (jok
 - Trends for thumbnails: Gravity has its own.
 
 ## Result
-Built in the night of 29 to 30 December 2026, on `develop`, all four phases. **It waits for one thing:** the first stream edited with it. Until then the task stays open.
+Built in the night of 29 to 30 December 2026, on `develop`, all four phases. The first stream edited with it was made in the night of 30 to 31 December and once more with EK-052 on 31 December. You watched it: "better than the previous one ... good, acceptable, and I will post it". So the task is closed.
 
 **1. What people laugh about now** (`python run.py fun --now`)
 - The first list has 27 things: 17 for the editor (4 rising, 13 everywhere), 1 old by now, 9 that wait because their use was only guessed. Each says how it is used, where it was seen and since when.
