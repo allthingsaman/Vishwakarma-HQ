@@ -186,3 +186,28 @@ README (what it does, honestly: what it cannot do yet), `docs/usage.md`, `docs/r
 - **A film's actor is refused by the head-setter too,** not only by the mover.
 - **The soft redraw over the whole picture stays, with a warning.** It is no longer in the recommended way: it changes a known face.
 - **Rounds of the critic are counted by the thumbnail's file name.** Keep the name while fixing.
+
+**Phase 3 (1 Jan 2027):**
+- **Blur is measured in four directions, and the softest counts.** The usual measures did not find a hand that waved: it is sharp along its way and soft across it.
+- **The finished picture decides, not the photo alone.** A still that is soft in the photo but clear in the result is a question, not a stop.
+- **"Enlarged already" cannot be measured for sure.** Three things say it: the written-down origin, a smaller file beside it, or no fine detail at all.
+- **The usual way to cut is "auto"** (one look, a closer look only when the head guard finds a dent), instead of one winner.
+- **A whole head can still look broken** (the critic's first round): the hero's own short hair ended in a square corner, seen only because a dark still stood before something bright. New question, never a stop. Measured on 39 cut-outs: 32
+  of 35 good heads lie between 29 and 56 degrees, three get a needless question, none is stopped; really cut heads 91. What mended the picture was not another cut but the light: the dark side of the head goes into a dark part of the ground.
+- Not in the plan: the memory of the cut-out, one big model at a time on the whole computer, the true skin after enlarging, and `guard <photo>` before a photo is used.
+
+**Phase 4 (1 Jan 2027):**
+- **The frames come from the clip's copy without captions.** Else half a sentence stands on the cover.
+- **A clip is too narrow for a cut-out:** the shoulders ended at the clip's edges, and the guard stopped the first film cover. New: the same moment uncut from the recording (`--wide`).
+- **The face is measured by the width** (30 % or more), not by the height. No length sits on a cover, so no corner rule.
+- **One cover for a clip, not three:** no platform tests covers against each other, so a cover is not asked about later as thumbnails are.
+- The critic has a part "A cover", with one more must: a word or a piece of the main face cut off at 3:4, 4:5 or as a square.
+- A channel's page of short videos gives its covers, so the check has real neighbours.
+
+**What phase 5 has to do first (from the four marks):**
+1. **One light for the whole picture.** A real head or person keeps its shape but must get the light of the place: a warm edge only on the side that faces the sun, the other side darker. The soft light of phase 2 does not do this, and it is
+   used for heads only, not for a whole person.
+2. **One grain and one colour finish over everything,** as the last step of every build, and coloured speckles taken out of dark stills first.
+3. **One ground.** Two backgrounds are never faded into each other: the thing above keeps its own ground, continued downwards.
+4. **Air between words, heads and things** as a measured line in the check (40 dots at full size), as well as the shadow of words that must fade out before its layer ends.
+5. **Which frame of the owner:** eyes to the viewer or to the thing the picture is about, a clear feeling, no screen mirrored in the glasses. The sheet of best frames should say this beside each frame.

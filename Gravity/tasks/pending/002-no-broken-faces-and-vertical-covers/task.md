@@ -98,3 +98,25 @@
   - The event must be readable at phone size: the house was brown on brown smoke, the rope looked like a leg of the house. This is what phase 3 checks.
   - A face with real pores beside smooth drawn arms shows that two pictures were put together.
   - After two rounds of repairs the marks were 8.5 and 8, no higher than before them. More repairs do not lift a drawing whose pose is weak: a new drawing does.
+
+**Phase 3 (1 Jan 2027): built, 0.5.0. The guards work; the one thumbnail made with them did not reach the mark.**
+- **No broken faces: done, on the real pictures.** Every build looks at each face that is laid in. The thumbnail of 28 December (the one that was not used) is stopped by five findings: a piece of the character's hair is missing, her
+  face is blurred, both of his hands are blurred, his photo ends too early and is stretched into streaks. The film thumbnails of 24 December pass. On 359 finished thumbnails of other channels it would stop 16 (4.5 %), nearly all for a
+  really soft face.
+- **Where code can be wrong** (caps, long hair, arms around the head, a square corner on a head) it asks the critic. A question without an answer keeps the thumbnail back.
+- **Cut first, enlarge after: done.** The same character, cut from the small first picture and enlarged afterwards, keeps all her dark hair.
+- **Two ways to cut, compared on six pictures: done with the two ways the present weights allow.** Neither always wins; the guard's number picks the right one each time, by itself. A second set of weights was not downloaded (it needs a yes).
+- **Two faults found on the way:** one cut needed 18 GB of memory (now 7, the same result), and the enlarging left a straight line across a cheek and skin like wax (now the real skin and grain stay).
+- **The proof, a film thumbnail made again from official stills:** the critic gave 6 of 10 in the first round (a square black corner behind the hero's head) and 8.2 in the second, with nothing broken any more. Under 9.5, so it was not
+  shown. What is missing: the two people do not meet (two portraits beside each other), no colour rules the picture, and coloured speckles in one still give away that it is two photos.
+
+**Phase 4 (1 Jan 2027): built, 0.6.0. The covers are made and measured right; the two real ones did not reach the mark.**
+- **Covers for Shorts and Reels: done.** "A cover for this Short" takes a finished clip (or an edit, or any video), shows its best frames on a numbered sheet, and makes a cover of 2160 x 3840, laid out new, never a thumbnail squeezed.
+- **Three ways:** the thing above, 2 to 4 words in the middle, the host below (gaming); a real still behind and the host in front, no words (film); or simply the clip's best frame.
+- **Nothing important is cut off: done.** The check shows the cover on a channel's page (3:4), in a search (9:16), cut to 4:5 and to a square, among covers of other channels, and names every cut that takes a word or a piece of the face.
+- **Two real covers, one gaming, one film: 6.5 of 10 each, so neither was shown.** Both suit their video and keep its promise. Both have the same fault: it shows that two pictures were put together. In the gaming one the sign stands on
+  nothing above a blurred city; in the film one the host is in flat room light before a sunlit, grainy still.
+- **Honest:** no measured proof was found that a cover brings a Short or Reel more views. One platform takes only a frame of the video; the sheet of best frames names the second to choose.
+- A normal thumbnail is built dot for dot as before.
+
+**What the four marks say (8.5, 8.2, 6.5, 6.5):** nothing is broken any more, and every one of the four was held back for the same reason: the parts do not look like one photo. Phase 5 begins with that (see the spec), before new layouts.
