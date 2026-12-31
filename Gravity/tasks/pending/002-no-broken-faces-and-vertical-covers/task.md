@@ -78,7 +78,7 @@
 ## Result
 **Phase 1 (31 Dec 2026): done,** the three trials and their numbers: [trial-report.md](trial-report.md).
 
-**Phase 2 (31 Dec 2026): built, 0.4.0. The proof thumbnails are not made yet, so the box stays open.**
+**Phase 2 (31 Dec 2026): built, 0.4.0. The proof thumbnails were made and did not reach the mark, so the box stays open.**
 - **The gate: done.** A known character must be that character: a number from code to the first real picture (a drawn face: to the other real pictures), then a blind look at two faces without a name. Under 95 of 100 it is dropped. On the first test scene
   the number passed (0.79) and the blind look said 92: dropped, as it should be.
 - **Faces of a game: done.** Official pictures of a hero and of a place, sorted by feeling and size; drawn art is marked and never a guide for a face. The sorting by feeling is a help, not a judge: look at the sheet.
@@ -93,3 +93,8 @@
 - **Three versions, three ideas: done.** While there are no photos of the owner: three without his face. The result of YouTube's test is asked for once, 14 days after, and written into the lessons.
 - **Small pictures better, the same person: done.** A head loses 0.00 to 0.03 of its likeness, in 17 to 45 seconds.
 - One test scene put together from all pieces: 0.79 to the real picture against a mark of 0.75.
+- **The proof on a real video (31 Dec 2026): three rounds, no thumbnail reached 9.5, so none was shown.** Best mark 8.5. What it taught:
+  - A real, unmoved face passes the blind look (96 to 98 of 100). The same face moved to a strong shock does not (88 to 94). So a strong feeling needs a real picture that has it, large enough; else a milder feeling.
+  - The event must be readable at phone size: the house was brown on brown smoke, the rope looked like a leg of the house. This is what phase 3 checks.
+  - A face with real pores beside smooth drawn arms shows that two pictures were put together.
+  - After two rounds of repairs the marks were 8.5 and 8, no higher than before them. More repairs do not lift a drawing whose pose is weak: a new drawing does.
