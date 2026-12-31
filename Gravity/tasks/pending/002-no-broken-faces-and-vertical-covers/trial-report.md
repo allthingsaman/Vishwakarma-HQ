@@ -52,6 +52,12 @@ No thumbnail was made. The tools have no names here; they are in `private/`.
 - **Licences:** the mover's code and weights: MIT. Its usual face finder may not be used on a channel that earns money: **not fetched, not loaded**. Instead the free finder Gravity has already (MIT), then the mover's own
   point model (MIT). The number: Apache 2.0. The expression model: Apache 2.0.
 
+## The fresh look (31 Dec 2026, a helper that saw only the numbered sheets, no names, no key)
+- **The feelings:** 20 of 20 read as meant, 11 of them for sure. Not sure: all four fears ("could be shock"), three of the four calm faces, and two of the owner's (his grin could be pain, his anger could be strain).
+- **Natural or not:** three of the four shocks look pulled or rubbery (a dark mouth without teeth, the chin too long), and so do the owner's anger and grin. Best: the boss's grin and anger, the hero's anger.
+- **What follows for phase 2:** shock and big smiles are moved less, or a real picture with teeth is used; fear needs more than the face (a hand, the light, the scene), because the face alone reads as shock.
+- **The sharper picture:** quality lift 2 best in all four rows; its "only the fine detail" form is as good as it to the eye. Lift 1 worst in three rows (loose hairs, leather skin), today's enlarging without a lift worst in one.
+
 ## Trial B: a sharper picture without a new face
 Four faces made four times bigger. "Falls by" = the change of the number to the person's other real pictures, mean of six looks. A pass: less than 0.03, and picked as the sharper one.
 
