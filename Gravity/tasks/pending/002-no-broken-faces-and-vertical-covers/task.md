@@ -76,3 +76,20 @@
 - **Tools whose licence forbids business use.** Your channel earns money.
 
 ## Result
+**Phase 1 (31 Dec 2026): done,** the three trials and their numbers: [trial-report.md](trial-report.md).
+
+**Phase 2 (31 Dec 2026): built, 0.4.0. The proof thumbnails are not made yet, so the box stays open.**
+- **The gate: done.** A known character must be that character: a number from code to the first real picture (a drawn face: to the other real pictures), then a blind look at two faces without a name. Under 95 of 100 it is dropped. On the first test scene
+  the number passed (0.79) and the blind look said 92: dropped, as it should be.
+- **Faces of a game: done.** Official pictures of a hero and of a place, sorted by feeling and size; drawn art is marked and never a guide for a face. The sorting by feeling is a help, not a judge: look at the sheet.
+- **The feeling for the idea: done for a game's characters.** A real picture first, else the nearest one is moved. Shock, anger, a grin, laughing and fear all pass by the number (0.86 to 0.95; the mark is 0.75); the blind look is stricter. Partly: teeth are
+  invented, new wrinkles hardly come, fear alone reads as shock.
+- **The join does not show: partly.** Jaw, neck, collar, hair, hands with their sleeves, colour, grain and sharpness: good on the test scene. Not possible: a hard shadow, a warm edge of light on the hair, a head turned far away from the
+  drawn neck. Only one scene has been looked at closely.
+- **The idea first, in words: done.** A page of ideas is checked before a picture is made; then the words for the picture and every step are written.
+- **The critic's mark of 9.5: done as a rule, not proven.** It is told what the video is about and says first whether the thumbnail suits it. Under 9.5: at most 3 rounds, then one plain message and no picture. On the test scene the critic said 7.5 and named what is
+  missing (a brighter face in one skin colour, no seams, a sign that he did it himself). How often 9.5 is reached is not known.
+- **Real actors stay real pictures: done.** Gravity refuses to move them, draw over them or set them on a drawn body.
+- **Three versions, three ideas: done.** While there are no photos of the owner: three without his face. The result of YouTube's test is asked for once, 14 days after, and written into the lessons.
+- **Small pictures better, the same person: done.** A head loses 0.00 to 0.03 of its likeness, in 17 to 45 seconds.
+- One test scene put together from all pieces: 0.79 to the real picture against a mark of 0.75.

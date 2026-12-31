@@ -172,3 +172,17 @@ README (what it does, honestly: what it cannot do yet), `docs/usage.md`, `docs/r
 - The gate has two numbers: to the picture a face was made from, and to the other real pictures. A strong feeling lowers the second one in real people too, so it says "look twice" instead of stopping.
 - The quality lift that won is used as "fine detail only": its fine texture over the original's shapes.
 - Trial C was not needed.
+
+**Phase 2 (31 Dec 2026):**
+- **A moved face is never its own witness.** The gate first measured a finished thumbnail against the moved head and said 0.90. Measured to the real picture it was made from it is 0.79. Now every made picture remembers its first real
+  picture, and the gate always goes back to it.
+- **Where the likeness goes:** moved and turned 0.86, enlarged 0.85, set into the scene 0.79 (0.82 without the light), finished 0.79. The light costs about 0.02. So: turn a head only as far as needed.
+- **"Looks like rubber" is measured against the same head calmly turned,** not against the start picture: a turned head was called rubber by mistake.
+- **The quality lift** drops a head only when it falls by more than 0.05; from 0.02 it says "look". At 0.03 good heads were dropped.
+- **The light on the head** uses the soft light only (nine soft shapes on an egg). It follows side, strength and colour. It cannot make a hard shadow: that is written into the words for the scene ("evening, haze").
+- **Hands on the hair needed more than a switch.** The first real scene showed skin spots in the hair, hair beyond the hands, a covered sleeve and a cheek cut out as "shirt". A hand must now come from outside the head, its sleeve comes
+  along, and the hair ends behind it.
+- **The drawn head and the real one often look different ways.** The program says by how many degrees and names the command.
+- **A film's actor is refused by the head-setter too,** not only by the mover.
+- **The soft redraw over the whole picture stays, with a warning.** It is no longer in the recommended way: it changes a known face.
+- **Rounds of the critic are counted by the thumbnail's file name.** Keep the name while fixing.
