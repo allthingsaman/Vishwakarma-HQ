@@ -72,3 +72,14 @@ On the owner's computer: `D:/EditKaro/output/stream-gta5-ep2-10-15min/` (`timeli
 - Moving an opening part off the line can cut a word in half: the part keeps whole words, and the check of step 2 hears it once.
 
 ## Changes while building
+- *The opening:* strong moments come from a new measurement of its own (`opening.signals`), not from `gameplay.py`: that one looks for good play without words, not for the second in which something breaks. Same numbers for a whole stream and for a video.
+- *A flat measurement decides nothing* (a card game, a black picture): then nothing is moved and nothing refused. A choice made before EK-052 (its input asked for no `"seen"`) is only moved, never refused for the missing word.
+- *The look before the build* uses the helper that is there (`editkaro-video-judge`, JOB: OPENING) instead of a new one. It also runs on autopilot, and `autopilot --check` names it when it is missing.
+- *Words in the teaser:* only his own lines. In the test video two of the four parts were lines of the game's characters; they are recognised by the game's subtitles, and English while the game talks is nobody's.
+- *The judge* gets only the words before the joke (the spec: "the last words heard"), not the ones after it, and no name of the scene and no story of the video either: both were the reader's explanation. The trend line ("people say this a lot right now") stays: a viewer knows it.
+- *`--judge --again` is new:* judged answers are kept for ever, so a video judged before EK-052 needs a way to ask once more. The old answers are laid aside, not deleted.
+- *The look at the picture:* the words on the screen are read on the pictures themselves (the game's scan keeps only its subtitles); that is how the small phone message in the corner is found. At most about 170 pictures (a longer video: further apart).
+- *Quiet stretches:* measured with the middle (median) of the longest quiet stretches of the earlier videos, 18 s today, not with the longest of all: one video has a single stretch of 34 s, and with that nothing would ever be listed. Without an earlier video: 20 s
+  (`docs/knowledge/gaming.md`, "Within 20 seconds something happens").
+- *Answers to quiet stretches* are kept in polish.json `"quiet": [{"line": "L45", "why": "..."}]`; `polish --check` says how many are open (a line, not a stop).
+- *Tests:* the ones for the picture are in a new file, `tests/test_funseen.py`; the way back in `tests/test_way_back.py`.

@@ -1,6 +1,6 @@
 # EK-052: a stream video's teaser shows its biggest moments, and its jokes are understood and as many as before
 
-- **Status:** approved
+- **Status:** done (31 Dec 2026)
 - **Project:** EditKaro
 - **Kind:** fix
 - **Size:** one window
@@ -53,3 +53,19 @@ Looked up on 31 Dec 2026 in the video's own files:
 - New kinds of jokes or memes.
 
 ## Result
+- **The opening of a stream video is chosen by what is seen:** the seconds in which something falls, breaks or blows up, with your reaction. A fresh helper looks at pictures of each part before the video is built.
+  For a video that is made already: `stream <video> --opening`.
+- **Words in the opening:** a line of yours that is hard to hear stands on the picture, and so does your strongest one. Never what somebody in the game says.
+- **The joke judge knows only what a viewer knows:** two pictures and the last words heard. "I don't get it" throws a joke out.
+- **Jokes from the picture, always:** a helper who hears nothing goes through pictures of the whole video; its finds compete with those from your words, and nobody tells the judge which is which.
+- **A second look at the quiet stretches,** and a count beside your earlier videos. No number is a rule.
+- **The way back,** one by one: `"stream_teaser": "words"`, `"teaser_words": false`, `"joke_stranger": false`, `"fun_from_picture": false`. With all four set back a stream's project is made letter by letter as before (a test holds
+  fingerprints made by the code before it).
+- Built in 1499c20 to 9d4bf5b. Tests: the whole suite on 9d4bf5b (31 Dec 2026): 116 files, 2,773 tests, none failed, 1 skipped.
+- **The video of 30 December, made again** (31 Dec 2026), as a project of its own; the first version stays as it was. It is 13:10 long and stands on the watch page.
+  - The opening (23 seconds) shows three things that happen, with your reaction, and your hard-to-hear line with its words on the picture. The part you asked for (the fall) and the blast with both hands on the head are in it.
+  - The joke at your name is out. 13 jokes come from the picture alone, one of them a running joke; the look at the pictures found 29 moments, the judge and two strangers threw the weaker ones out.
+  - The count: 67 pieces of fun against 47 before (34 written jokes against 21, 16 memes against 13, 11 pieces of music against 7); the middle of your earlier videos is 80. The longest stretch with nothing in it is 21 seconds (33 before).
+  - Two viewers who knew nothing about it gave 7.6 and 7.4 and would both watch to the end. The critic gave 9.4, and 9.9 after the corrections.
+  - What the first real run showed: the helper who looks at the pictures and the strict judge work as planned. Small faults found on the way are written down for later (a stop with only a sound is drawn black; the check of the plan takes 74 seconds).
+  - Found at the very end: 21 places where a frozen picture stood without any sound (your liked videos have 0 to 5). The jokes got sounds that last; 3 short ones are left. A check for this in EditKaro itself is on the later list.
