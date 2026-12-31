@@ -94,7 +94,7 @@ next release together with what is left:
 1. EK-045: the first stream edited with it: one of his streams that has no video yet, so the test also gives him a video to post (30 Dec 2026) (his picks on the joke page were a draw; the new way stays on, his word of 30 Dec 2026)
 2. EK-048 phase 2 (the modes measured in three real edits, then all the docs)
 3. EK-047 phase 2 (the advert; phase 1, his own voice and Jahnavi, is built since 31 Dec 2026 and waits for his recording of the 11 lines)
-4. SH-004 phase 2 (his viewers; phase 1 in PostKaro is built), when a long video has enough viewers: YouTube gives the numbers only from about 1,000 real plays
+4. SH-004 phase 2 (his viewers) is built (31 Dec 2026); its first real answer comes when a long video has about 1,000 real plays
 
 EK-050 (graphics on the card) is done (31 Dec 2026: measured, no gain). The video of point 1 was made in the night of 30 to 31 December and waits for him to watch it. EK-047 phase 1 was built in the same night. After it: EK-048 phase 2, then EK-047 phase 2.
 
@@ -159,4 +159,4 @@ made the edit: elsewhere, build with the unit tests and leave that check as an o
 | ID | Task | Projects | Status |
 |---|---|---|---|
 | SH-001 | [The Vishwakarma website](../shared/tasks/pending/001-vishwakarma-website/task.md) | all six | online since 26 Dec 2026: [its page on the website](https://allthingsaman.github.io/vishwakarma/editkaro.html) |
-| SH-004 | [EditKaro learns from your own viewers](../shared/tasks/pending/004-learn-from-real-viewers/task.md) | PostKaro, EditKaro | approved; phase 1 (PostKaro) built (30 Dec 2026), phase 2 (EditKaro) to come |
+| SH-004 | [EditKaro learns from your own viewers](../shared/tasks/done/004-learn-from-real-viewers/task.md) | PostKaro, EditKaro | done (31 Dec 2026) |

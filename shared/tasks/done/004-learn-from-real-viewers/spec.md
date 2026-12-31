@@ -1,8 +1,8 @@
 # Spec SH-004: EditKaro learns from your own viewers
 
 - **Written:** 28 Dec 2026
-- **Research last checked:** 30 Dec 2026 (for phase 1)
-- **Code:** PostKaro (phase 1, built) and EditKaro (phase 2) on `develop`
+- **Research last checked:** 31 Dec 2026 (for phase 2; nothing newer for the retention report)
+- **Code:** PostKaro (phase 1) and EditKaro (phase 2), both built, on `develop`
 
 Read [task.md](task.md) first: it says what is wanted. This spec says how.
 It is a plan, not a contract: if you find a better way while building, take it and write it under "Changes while
@@ -78,3 +78,16 @@ Step 0: Google's pages were read again (nothing newer for retention; its last ch
 - **The limit of 200 engaged views in step 8 never comes into play:** below about 1,000 there is no curve at all. Take `plays` for "how many people".
 - **For smaller videos** YouTube still gives the average share watched (`raw.week.avg_view_pct`), even with very few views. It says nothing about moments, but the page can show it beside "too few to tell".
 - **Only posts of the PostKaro on the same computer are there.** A video uploaded by hand, or from the other system, has no curve: say so in plain words.
+
+### Phase 2 (31 Dec 2026)
+- **Before the first video has enough viewers,** and not after it, as the build order said: the owner wanted the night for work on the program. So it was tried with made-up viewers and with his nine real videos ("too few to tell").
+- **A project is found by its length when nothing else fits.** The eight stream videos were posted from one hand-made kit, so PostKaro knows no project for them. One project whose finished video is as long within half a second is the one; two
+  such projects: it asks (`--post`). A video more than a second longer or shorter is another cut: no answer.
+- **The first 30 seconds are "the opening" and never a moment.** Everywhere on YouTube the curve falls steeply there; the first version called that fall a finding 1.6 times in every video.
+- **What is clear:** the curve at a moment against a line laid through the eight points on each side of it. It has to be three times as large as the ups and downs this video and this number of viewers make by themselves. That gave 0 to 0.18 false alarms
+  a video with made-up viewers.
+- **A table of its own (`viewers` in library.db)** instead of a new kind of finding: a finding is one place he changed, this is a measured value of every moment of a video, and the comparison between videos needs all of them.
+- **A pattern needs three videos and has to beat chance and the other things on screen.** So "people go back to memes" is not offered when they go back just as often to everything else.
+- **The limit of 200 views is not in the code:** under about 1,000 there is no curve at all.
+- **Comments:** only how many name a time and which moment they mean is kept. The words are shown to Claude once for the answer.
+- Not in the studio or polish skill: the edit-video skill tells it, and the editor's input holds the confirmed lines.

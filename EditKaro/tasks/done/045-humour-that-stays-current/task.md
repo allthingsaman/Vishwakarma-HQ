@@ -13,7 +13,7 @@
 - For gaming videos: "editing is the most important, because you have to be a best editor out there ... an intelligent editor and updated with trending
   things and humor". Your film reviews stay as they are: there you say what you want yourself.
 - "Learning from real views." What **your own** viewers do is its own task, because PostKaro has to read it:
-  [SH-004](../../../../shared/tasks/pending/004-learn-from-real-viewers/task.md). What viewers of **other popular gaming videos** do is in here.
+  [SH-004](../../../../shared/tasks/done/004-learn-from-real-viewers/task.md). What viewers of **other popular gaming videos** do is in here.
 
 ## Why
 - EditKaro finds new meme files once a week. It does not know what people are joking about now: phrases, ways of telling a joke, news of the game.

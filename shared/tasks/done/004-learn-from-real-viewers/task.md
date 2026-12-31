@@ -1,6 +1,6 @@
 # SH-004: EditKaro learns from your own viewers
 
-- **Status:** approved; phase 1 (PostKaro) built (30 Dec 2026), phase 2 (EditKaro) to come
+- **Status:** done (31 Dec 2026); its first real numbers come with the first long video that reaches about 1,000 plays
 - **Project:** PostKaro (reads the numbers), EditKaro (learns from them)
 - **Kind:** feature
 - **Size:** big (two phases, one window each: PostKaro first, then EditKaro)
@@ -42,7 +42,18 @@ Nothing now. The eight stream videos have to be uploaded first; the first useful
 - Titles and thumbnails: Gravity.
 
 ## Result
-**Phase 1 (PostKaro reads the numbers) was built on 30 December 2026 (PostKaro 0.21.0, on `develop`). Phase 2 (EditKaro learns from them) is still to come,** so you see nothing new in EditKaro yet.
+**Both phases are built. Nothing real can be shown yet: your nine long videos have 0 to 62 plays, and YouTube gives the numbers only from about 1,000 on.** Each of them says "too few to tell".
+
+### Phase 2: EditKaro learns from them (on `develop`)
+- Built (81af499): `python run.py viewers <project>`, or just ask "what did my viewers do?". It lays YouTube's curve over your edit and names the three moments people went back to, the three where they left, how many the opening kept, and every scene.
+- **You don't have to ask.** Once a day EditKaro looks whether a video has enough viewers now. Then you get one line in the chat, and the clear moments stand on the watch page, each with a button.
+- **Honest about chance.** A small bump that this video also makes elsewhere is called "could be chance". Two jokes in the same 6 or 7 seconds share a number, so the scene gets it.
+- **A rule only with your yes,** when three of your videos show the same. No viewer's name and no comment is kept.
+- Tested: 31 new tests; made-up viewers counted one by one (40 videos each with 1,200, 5,000 and 30,000 viewers): less than one false alarm in five videos where nothing happens. For real: your nine videos are in the list, and the
+  eight stream videos were matched to their projects by their length alone.
+- The way back: settings `"learn_viewers": false`.
+
+### Phase 1: PostKaro reads the numbers (30 December 2026, PostKaro 0.21.0, on `develop`)
 
 - Built (fd2dd41, afa5732, 41de9a4, 085deee): of every YouTube video over 3 minutes that PostKaro posted, it reads 3, 7 and 28 days after the upload how many are still watching at each of 100 points,
   how that compares with videos of about the same length, and how many plays it is based on. `python3 run.py stats --json --curves` hands it to EditKaro. Nothing changes on PostKaro's page or in posting.
