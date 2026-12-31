@@ -77,6 +77,7 @@ EditKaro's.
 | EK-049 | [The gaming library comes with your first gaming video, not before](tasks/done/049-gaming-library-only-for-gamers/task.md) | feature | done (29 Dec 2026) |
 | EK-050 | [Moving graphics drawn on the graphics card](tasks/done/050-moving-graphics-on-the-card/task.md) | feature (speed) | done (31 Dec 2026: measured, no faster on the card, so nothing changes) |
 | EK-051 | [In a stream, good gameplay counts too, even when you are quiet](tasks/done/051-action-counts-too/task.md) | feature | done (29 Dec 2026) |
+| EK-052 | [A stream video's teaser shows its biggest moments, and its jokes are understood and as many as before](tasks/pending/052-stream-teasers-and-jokes/task.md) | fix | waiting for yes (31 Dec 2026) |
 
 EK-001 to EK-007 came from the owner's review of a benchmark re-edit (15 Dec 2026). EK-008 and EK-009 were Claude's
 ideas, approved by the owner. EK-010 to EK-012 were the owner's ideas of 16 Dec 2026, built in phases, one window
