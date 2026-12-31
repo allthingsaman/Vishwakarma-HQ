@@ -135,3 +135,19 @@
 - **Is the mark of 9.5 the right one? Measured for the first time.** Three real thumbnails of popular channels, among the most watched of each, went to a fresh critic without a word about where they come from: 8.5 (44 million views), 9
   (3 million) and 7 (209,000, more than five times that channel's usual). None reached 9.5, so Gravity would have shown none of them. A small test (three pictures, one critic). The owner decides whether 9.5 stays the mark for showing, or
   stays the goal while he sees the best one from about 8.5 on, with its mark and what is missing beside it.
+
+**Phase 5 (1 Jan 2027): built, 0.8.0, without the fonts.**
+- **A thumbnail can be finished by hand now.** One command prints an address; there the picture lies with its pieces. Click one, drag it, make it larger or smaller, mirror it, lighter or darker, bring it forward or back, hide it, type
+  other words, give one word another colour. Beside it, always: the picture at phone size between other thumbnails, and a cover also in its three cuts.
+- **What you see is what is saved.** Every picture on the page comes from the real builder, only smaller. A change shows after 0.23 to 0.54 seconds; while you drag, an outline and a copy follow the hand at once. Saving takes 12 seconds.
+- **Your version lies beside the first one,** in full size, and nothing of Gravity ever undoes it. What the checks find stands there in simple words and stops nothing.
+- **Keys as in an editor,** undo as far as you like, few buttons. The `?` lists the keys.
+- **Four new layouts:** a giant against a tiny one, a head that fills half the frame, everything grey except one thing, strips for "1 against N".
+- **Words:** one word in another colour (`*word*`), and a line that gets smaller until it fits.
+- **The sheet of best frames names a blurred hand,** and the check never puts a picture beside itself any more.
+- Thirteen real recipes from before give the same picture, dot for dot. 306 tests, none failed.
+- **Honest:** the page changes what is there. It cannot add a new photo, cut somebody out, or change a face. Only a program and hidden screenshots have tried it: how it feels in the hand only the owner can say. No critic has looked at
+  the four layouts.
+- **Open: the fonts.** No font was downloaded (that needs a yes), so Hindi letters cannot be written yet; the page says so.
+
+**What keeps this task open:** a thumbnail he would upload (his word on the page and on the mark), his real face with a strong feeling (the posed clip), and the fonts.

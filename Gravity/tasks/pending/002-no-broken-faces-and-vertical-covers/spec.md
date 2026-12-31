@@ -222,3 +222,13 @@ README (what it does, honestly: what it cannot do yet), `docs/usage.md`, `docs/r
 - Not in the plan: a light layer can take a small lamp spot away.
 - **Still open:** the sheet of best frames does not know which hands are blurred (only `guard` and `build` say it, after the picture was chosen); a look upward past the camera is not always seen.
 - **The mark:** 9.5 was never held against real thumbnails before. Test and numbers: the task page. Until he decides, 9.5 stays.
+
+**Phase 5 (1 Jan 2027, 0.8.0):**
+- **No drawing in the browser.** A browser's own preview would show another shadow and another edge of light than the saved picture. The builder itself became quick instead: it remembers the picture up to every layer and builds only from
+  the one that changed.
+- **Two sizes:** a quick one after each step (640 wide), a sharper one when the hand rests (1280). The grain is left out in both: it is finer than their dots.
+- **Lights go with their piece.** The recipes lay small pools of light on a face; when the face moves, they move too. They cannot be chosen by themselves.
+- **Two things have a control although "no button for what a key does" holds:** lighter or darker (no key says how much) and a new line of words.
+- **`fit` got a box** (a width, or a width and a height) besides yes and no. Words never get larger by it.
+- **A blurred hand is told in two steps** on the sheet, "hand blurred" and "hand soft": near the mark the eye was not sure either. Fingertips at the frame's edge are not seen.
+- **Fonts:** three free ones with Hindi and English letters were found (Open Font License, 0.3 to 2.2 MB). A font alone is not enough: Hindi letters join and change places, which needs one more small free library. One yes for both.
