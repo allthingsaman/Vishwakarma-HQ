@@ -42,6 +42,9 @@ What went wrong in that thumbnail was looked up on 31 Dec 2026:
      head-swap add-on for it, your real head set in and blended) and the best one stays. If none is good enough on your 4 GB card, Gravity says so plainly and names what would be (a bigger model, or a picture service you
      start yourself), with what it costs. Asked before any download.
    - **A film's real actors stay real pictures** (your word of 23 Dec); a game's characters may be drawn new.
+   - **A known character is really that character, and looks as the game looks** (your words of 31 Dec 2026, on the first tries): "You have to be like 95% sure that they are the same person, then only you can go ahead",
+     and "thumbnail should express the game itself": a realistic game gets a realistic picture, an anime-style game an anime one; how the hero looks while playing, not the drawn pictures of the loading screen.
+     The guide pictures come from the game's maker (official in-game pictures), never from frames of your stream ("my video don't have good quality"). A picture that fails this check is never shown to you.
    - **Three thumbnails:** with your face, without it, and one experiment Gravity chooses. Each with Gravity's own honest rating out of 10 and what is weak. The YouTube test's result is asked for and written into the lessons.
    - Done when the gaming thumbnail of 28 Dec, made again this way, stands beside your handmade one and you would upload it; and three for your newest gaming video.
 1. **No broken faces** (phase 2).

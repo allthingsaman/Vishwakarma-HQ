@@ -85,6 +85,17 @@ that were in no frame. The hero's face was near, not exact: fine for a game's dr
    None good enough: say so, and research what is (a bigger model with the processor's help, a newer small one, a picture service he starts himself with a prompt Gravity writes: his handmade thumbnail of 28 Dec was made that way).
    Never promise more than the trial showed.
 4. **Real actors:** rule 15 stays: a film's real people are real stills, laid in as today (with the guards of phase 2). Game and cartoon characters may be drawn new from their frames.
+4a. **The likeness check** (his words of 31 Dec 2026; a gate, not a hint). For every known character in a thumbnail (a game's hero, later his own face):
+   - **the guide pictures:** official in-game pictures from the game's maker (character pictures, official screenshots), found online and kept by game in the research folder on D; never frames of his stream. The drawn key art
+     of a loading screen is not how the game looks: the look while playing decides (realistic, anime, pixel: whatever the game is);
+   - **a number from code:** the face in the thumbnail against the official pictures (the face-match model of OpenCV's zoo; the threshold from the official pictures against each other, and against other characters of
+     the same game as the "not him" side). Under the threshold: the try is dropped;
+   - **a blind look:** a fresh helper gets only the thumbnail's face beside the official picture (no name, no hint which is which) and answers "the same person? how sure, 0 to 100", and names the game's look it sees.
+     Under 95: the try is dropped. Both must pass; the sheet `likeness.jpg` and the numbers stay in the thumbnail's folder, and the critic gets them;
+   - **nothing passes:** Gravity says so in one line and takes the next way (another official picture whose feeling fits, the character's real in-game picture laid in and blended, or a stronger model: asked first).
+   The trials of 31 Dec 2026 (FLUX.2 klein 4B, 4 and 8 steps, one or two guide pictures, seven wordings): the clothes, the hair and the game's look are kept, the face is not: a new feeling on the face gave a stranger every
+   time (drawn artwork as guide: a cartoon man; in-game pictures as guide: a soft lookalike, about 60 of 100). Describing the face in words made it worse ("stubble" became a beard): say what changes, never what he looks like.
+   So on this card a character's face must come from a real official picture until a stronger way is found; the scene around him is drawn new.
 5. **The three versions:** with his face, without it, and an experiment Gravity chooses (a format, a trend, a joke drawn as a real thing). `"versions"` in settings: `["without-face", "with-face", "experiment"]`; "trend" stays a
    kind of experiment. No face photos yet: three without his face.
 6. **Its own rating:** every thumbnail gets a number out of 10 and what is weak, from the blind critic, never from the maker; the critic gets the owner's handmade thumbnail of 28 Dec as the mark for a 9.
