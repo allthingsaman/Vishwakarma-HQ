@@ -120,3 +120,18 @@
 - A normal thumbnail is built dot for dot as before.
 
 **What the four marks say (8.5, 8.2, 6.5, 6.5):** nothing is broken any more, and every one of the four was held back for the same reason: the parts do not look like one photo. Phase 5 begins with that (see the spec), before new layouts.
+
+**It looks like one photo (1 Jan 2027, the same night): built, 0.7.0. This was the open part "The join does not show" of phase 2, now for whole people and whole pictures.**
+- **One light, one grain, one black, by themselves.** Gravity looks at the background and gives a person its light (from where, how strong, which colour): the far side a little darker and cooler, a weak warm edge only where the light
+  falls, never a line around the person, and nothing at all when the place has no clear light side. Coloured dots go out of the shadows of a dark still.
+- **One place instead of two.** A wide picture above a face goes on downwards by itself, like a wet street that shows what stands above it. Gravity asks when a sharp picture still fades out over another one.
+- **Air is measured:** how far the words stand from a head, and whether one head touches another face. The words' shadow no longer ends in a straight line.
+- **The sheet of best frames says what weakens a frame:** eyes aside or down, a screen in the glasses, a half-spoken word. The better ones come first.
+- Eight real recipes from before give the same picture, dot for dot. New ones have it switched on; one setting turns it off.
+- **The proof, the same three pictures made again, each with a fresh critic:** gaming cover 6.5 -> **8.0**, film cover 6.5 -> **7.5**, film thumbnail 8.2 -> **8.0**. No critic found a serious fault any more, and nobody called them
+  "pasted". All three are still under 9.5, so none was shown.
+- **What is missing now is not the craft but the picture itself:** a stronger, livelier face of the owner (that needs the posed clip and photos of [GR-001](../001-thumbnails-titles-descriptions/task.md), phase 1), and two people who
+  react to each other instead of standing side by side.
+- **Is the mark of 9.5 the right one? Measured for the first time.** Three real thumbnails of popular channels, among the most watched of each, went to a fresh critic without a word about where they come from: 8.5 (44 million views), 9
+  (3 million) and 7 (209,000, more than five times that channel's usual). None reached 9.5, so Gravity would have shown none of them. A small test (three pictures, one critic). The owner decides whether 9.5 stays the mark for showing, or
+  stays the goal while he sees the best one from about 8.5 on, with its mark and what is missing beside it.

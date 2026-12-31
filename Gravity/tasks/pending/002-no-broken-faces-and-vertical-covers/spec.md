@@ -204,10 +204,21 @@ README (what it does, honestly: what it cannot do yet), `docs/usage.md`, `docs/r
 - The critic has a part "A cover", with one more must: a word or a piece of the main face cut off at 3:4, 4:5 or as a square.
 - A channel's page of short videos gives its covers, so the check has real neighbours.
 
-**What phase 5 has to do first (from the four marks):**
+**What had to be done first after the four marks (all five built the same night, see below):**
 1. **One light for the whole picture.** A real head or person keeps its shape but must get the light of the place: a warm edge only on the side that faces the sun, the other side darker. The soft light of phase 2 does not do this, and it is
    used for heads only, not for a whole person.
 2. **One grain and one colour finish over everything,** as the last step of every build, and coloured speckles taken out of dark stills first.
 3. **One ground.** Two backgrounds are never faded into each other: the thing above keeps its own ground, continued downwards.
 4. **Air between words, heads and things** as a measured line in the check (40 dots at full size), as well as the shadow of words that must fade out before its layer ends.
 5. **Which frame of the owner:** eyes to the viewer or to the thing the picture is about, a clear feeling, no screen mirrored in the glasses. The sheet of best frames should say this beside each frame.
+
+**It looks like one photo (1 Jan 2027, 0.7.0):**
+- **The light of the place is left out more often than planned.** Lamps above a person have no side: then nothing is done, and the designer may name weak numbers himself (the gaming cover does).
+- **A real actor from a real still gets only the darker side,** no edge of light. An unknown face counts as an actor.
+- **Grain is only added, never smoothed away.** A very grainy still stays the grainiest part; the coloured dots, which gave it away, are gone.
+- **The ground is the picture itself, turned over, softer and darker the further down.** What a crop left away below is used first.
+- **Faces for the air lines are looked for in the source pictures,** not in the finished one: there a cloud was taken for a face and a masked face was missed. One false alarm is known (a mask's chin).
+- **"Calm eyes" is measured without the brows:** a nod moves them as much as a feeling does.
+- Not in the plan: a light layer can take a small lamp spot away.
+- **Still open:** the sheet of best frames does not know which hands are blurred (only `guard` and `build` say it, after the picture was chosen); a look upward past the camera is not always seen.
+- **The mark:** 9.5 was never held against real thumbnails before. Test and numbers: the task page. Until he decides, 9.5 stays.
