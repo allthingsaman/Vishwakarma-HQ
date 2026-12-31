@@ -1,11 +1,11 @@
 # EK-052: a stream video's teaser shows its biggest moments, and its jokes are understood and as many as before
 
-- **Status:** waiting for yes
+- **Status:** approved
 - **Project:** EditKaro
 - **Kind:** fix
 - **Size:** one window
 - **Asked:** 31 Dec 2026, in the chat: your review of the video made in the night of 30 to 31 December
-- **Approved:**
+- **Approved:** 31 Dec 2026, "yes, I approve EK-052", with one wish more (the last point under "What you want")
 - **Spec:** [spec.md](spec.md)
 
 ## What you want
@@ -16,6 +16,10 @@
   - "This is for only stream videos ... for last ... review, you have made it pretty good teaser with the hook. So I would say there your selection is top notch, but here it is lacking."
 - A joke you did not get: your name and "Adha sahi hai bhai": "I didn't get the context."
 - "Some of the joke were not up to the mark. And also ... you have uses less number of jokes, like as comparing of our other video ... I really liked your previous videos, but that I would not say exactly at the same level."
+- **EditKaro's own jokes, always (added with your yes, 31 Dec 2026):** in an earlier video a man on a bike was hit by accident, and EditKaro made a joke of it by itself. "On most of the places, you make jokes yourself by seeing
+  the picture and surrounding ... that's a good quality edit karo already have ... And not only for if the joke is less, you should always use your that capability. Maybe by that way you could find a better joke or a funny moment
+  or entertaining factor which is like better than the whole jokes I made on the video or the reaction I made on the video."
+- About the joke at your name: "a really bad joke because that needs explanation, and that also not for the user because you ... make that joke for me."
 
 ## Why
 Looked up on 31 Dec 2026 in the video's own files:
@@ -33,6 +37,9 @@ Looked up on 31 Dec 2026 in the video's own files:
   it or waiting for it. A check looks at pictures of each part before the video is built and says what is seen.
 - **Words in the teaser:** a line that is hard to hear gets its words on screen, and so does your best line.
 - **A joke is judged the way a viewer meets it:** the judge gets the picture and the last words only, never the explanation; "I don't get it" throws the joke out; "none of these" is used when it is true.
+- **Jokes from the picture, in every video made to entertain:** the editor goes through the whole video a second time by what is seen, without your words: who is standing there, what happens behind you, what the game itself
+  writes, who had bad luck. What it finds stands beside the jokes found by your words, and the better one wins the place, also against your own line. It never waits for the count to be low.
+- **A joke is for the viewer:** never one that only you could get.
 - **As rich as the ones you liked, without a number as a rule:** after the first pass the editor looks again at every long stretch with nothing in it and either finds the moment or says why there is none. The count is
   told beside the counts of your earlier videos.
 - **The video of 30 December is made again with all of this** (its teaser, the joke at your name, the thin stretches) and stands on the watch page for you.

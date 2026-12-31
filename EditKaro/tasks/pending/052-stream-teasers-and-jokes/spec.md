@@ -43,19 +43,28 @@ On the owner's computer: `D:/EditKaro/output/stream-gta5-ep2-10-15min/` (`timeli
    a time; `"teaser_words": false` = none.
 4. **The judge as a stranger** (`funjokes.py`, the judge's job text, `"joke_stranger": true`): the judge's input drops "what happens"; it gets the two pictures and the last words heard. A new answer "I don't get it"
    counts as "none". The writer's explanation stays in the file for the editor, never for the judge.
-5. **The second look** (the polish skill, 2b; `fun <project> --quiet`): after the first pass code lists every stretch longer than the longest quiet stretch of his liked videos (measured from their files, not a fixed
+5. **Jokes from the picture, always** (his wish with the yes, 31 Dec 2026; the polish skill, 2b, a step of its own between "go through the transcript" and "for each"). Today the first pass goes through the transcript, and clips are
+   looked for by *his* words; the best jokes of his liked videos came from something else (`polish.json` of three of them: somebody in the game who did nothing gets a name and a voice, comes back three times, and writes last on the
+   end card; the game's own small message nobody saw; two rows of a score between him and a bus).
+   - **By the picture:** one fresh helper gets picture sheets of the finished cut (a picture every few seconds, closer where the game scan saw something happen), the game's own words on screen, and **no transcript**. It lists what is
+     funny, unlucky, absurd or beautiful to see, with the second, who or what it is, and which of them come back (a running joke needs three). New input: `fun <project> --look`, answer `polish/jokes/seen.json`.
+   - The editor joins both lists. One place, two candidates: both go to the judge as ideas of the same moment, not marked which is from the picture. The better one wins, also against his own line.
+   - `polish --check` says when `seen.json` is missing in a video made to entertain (a line, not a stop); in "basic" mode the look is left out. `"fun_from_picture": false` = as before.
+   - Each entry keeps `"from": "picture"` or `"words"`; `--count` tells both numbers, so his next review shows which kind he likes.
+6. **The second look** (the polish skill, 2b; `fun <project> --quiet`): after the first pass code lists every stretch longer than the longest quiet stretch of his liked videos (measured from their files, not a fixed
    number); the editor goes through each: a moment found, or one line why there is none. `fun <project> --count` prints this video's pieces beside the earlier videos'. No number is a rule.
-6. **The video of 30 December again:** the opening (the fall itself, the blast with his reaction, words on the first line), the joke at his name out or made clear, the quiet stretches. On the watch page; his feedback
+7. **The video of 30 December again:** the opening (the fall itself, the blast with his reaction, words on the first line), the joke at his name out or made clear, the quiet stretches. On the watch page; his feedback
    there decides.
 
 ## Tests
 - `tests/test_stream.py`: a made-up stream (Ramayan scenes): an opening part chosen by a line is moved to the strong moment of its scene; a part with a still picture is refused.
 - `tests/test_teaser.py`: a line with unsure words gets its words; `"teaser_words": false` draws none.
 - `tests/test_funjokes.py`: the judge's input holds no "what happens"; "I don't get it" throws the joke out.
-- With the three settings set back, a stream project builds letter by letter as before.
+- `tests/test_funjokes.py`: the input of `--look` has no word he said; two candidates of one place reach the judge unmarked; `"fun_from_picture": false` = the input as before.
+- With the four settings set back, a stream project builds letter by letter as before.
 
 ## Docs to update
-`docs/knowledge/gaming.md` (the opening: the event itself), `docs/usage.md` (the three settings, `--opening`, `--quiet`, `--count`), the edit-video and polish skills, the two helpers, `CHANGELOG.md`, one line in `CLAUDE.md`.
+`docs/knowledge/gaming.md` (the opening: the event itself), `docs/usage.md` (the four settings, `--opening`, `--look`, `--quiet`, `--count`), the edit-video and polish skills, the two helpers, `CHANGELOG.md`, one line in `CLAUDE.md`.
 
 ## Cost and risk
 - One window. The remake of the video is the heavy part (polish builds, a preview): about as long as a round of fixes, not a new edit.
