@@ -1,4 +1,4 @@
-# Spec GR-002: Gravity makes its own picture: no pasted photos, covers for vertical videos, and a page to finish by hand
+# Spec GR-002: thumbnails at a designer's level: the real face with the right feeling, checked before he sees it; then covers for vertical videos and a page to finish by hand
 
 - **Written:** 2026-12-31
 - **Research last checked:** 2026-12-31
@@ -7,7 +7,7 @@
 Read [task.md](task.md) first: it says what is wanted. This spec says how.
 It is a plan, not a contract: if you find a better way while building, take it and write it under "Changes while
 building", with why. A change to *what* the task does (not *how*) needs the owner's yes first.
-This repo is public: the friend's tool and the channels are named only in `private/sources.md` (on the owner's computer).
+This repo is public: the friend's tool, the channels and the tools that are only candidates are named in `private/sources.md` (on the owner's computer).
 
 ## Step 0: research again (always, before any code)
 1. Search online for anything newer since "Research last checked": the platforms' cover rules, cut-out models.
@@ -69,39 +69,57 @@ On the owner's computer only: `D:/EditKaro/research/thumbnail-maker/pictures/ver
 
 ## The plan
 
-### Phase 1: Gravity makes its own picture (the owner's wish of 31 Dec 2026; it comes first)
-What changes: until now a thumbnail was real pictures cut out and laid over each other (`compose.py`), and the picture model drew only places. Now the sources are the model's guide and the whole scene is drawn as one picture.
-The trial of 31 Dec: `scene --ref <a frame of the hero> --ref <a frame of the house>` with the words of a new scene gave a usable picture in 43 s (FLUX.2 klein 4B, 4 steps, 1280x720, the card's 4 GB): one light, a pose and a feeling
-that were in no frame. The hero's face was near, not exact: fine for a game's drawn artwork, not good enough for a real person.
-1. **The scene writer.** The skill's step 2 ends in a written scene for each of the three ideas: who, the pose, the feeling on each face, the one thing that tells the joke, what is behind, where the light comes from, where the
-   words will go (kept empty). `knowledge/scene-words.md`: how to word a scene for this model (what worked, what failed), filled from the trials.
-2. **`remake`** (new command, `model.py`): the written scene and up to the model's limit of guide pictures -> several tries with different seeds, at a size the card holds; a sheet of the tries; Claude chooses by looking.
-   Then `sharpen` to full size. The guide pictures are cropped first so that nothing unwanted is in them (a webcam circle, subtitles, the game's map).
-3. **The owner's face, three ways side by side on three scenes** (ask before a download; one heavy job at a time):
-   a. the model with his posed photo as a guide picture and the words of the new feeling and clothes;
-   b. the head-swap add-on for the same model (research of 30 Dec: MIT, his own face only);
-   c. today's `headset` + `blend`: his real head set over the drawn body, his true eyes, nose and mouth put back.
-   Measured: is it still him (the face-match model of OpenCV's zoo; the threshold from his own photos against each other), and looked at at full size. The best way becomes the usual one; the others stay as switches.
-   None good enough: say so, and research what is (a bigger model with the processor's help, a newer small one, a picture service he starts himself with a prompt Gravity writes: his handmade thumbnail of 28 Dec was made that way).
-   Never promise more than the trial showed.
-4. **Real actors:** rule 15 stays: a film's real people are real stills, laid in as today (with the guards of phase 2). Game and cartoon characters may be drawn new from their frames.
-4a. **The likeness check** (his words of 31 Dec 2026; a gate, not a hint). For every known character in a thumbnail (a game's hero, later his own face):
-   - **the guide pictures:** official in-game pictures from the game's maker (character pictures, official screenshots), found online and kept by game in the research folder on D; never frames of his stream. The drawn key art
-     of a loading screen is not how the game looks: the look while playing decides (realistic, anime, pixel: whatever the game is);
-   - **a number from code:** the face in the thumbnail against the official pictures (the face-match model of OpenCV's zoo; the threshold from the official pictures against each other, and against other characters of
-     the same game as the "not him" side). Under the threshold: the try is dropped;
-   - **a blind look:** a fresh helper gets only the thumbnail's face beside the official picture (no name, no hint which is which) and answers "the same person? how sure, 0 to 100", and names the game's look it sees.
-     Under 95: the try is dropped. Both must pass; the sheet `likeness.jpg` and the numbers stay in the thumbnail's folder, and the critic gets them;
-   - **nothing passes:** Gravity says so in one line and takes the next way (another official picture whose feeling fits, the character's real in-game picture laid in and blended, or a stronger model: asked first).
-   The trials of 31 Dec 2026 (FLUX.2 klein 4B, 4 and 8 steps, one or two guide pictures, seven wordings): the clothes, the hair and the game's look are kept, the face is not: a new feeling on the face gave a stranger every
-   time (drawn artwork as guide: a cartoon man; in-game pictures as guide: a soft lookalike, about 60 of 100). Describing the face in words made it worse ("stubble" became a beard): say what changes, never what he looks like.
-   So on this card a character's face must come from a real official picture until a stronger way is found; the scene around him is drawn new.
-5. **The three versions:** with his face, without it, and an experiment Gravity chooses (a format, a trend, a joke drawn as a real thing). `"versions"` in settings: `["without-face", "with-face", "experiment"]`; "trend" stays a
-   kind of experiment. No face photos yet: three without his face.
-6. **Its own rating:** every thumbnail gets a number out of 10 and what is weak, from the blind critic, never from the maker; the critic gets the owner's handmade thumbnail of 28 Dec as the mark for a 9.
-7. **Proof:** the thumbnail of 28 Dec again, beside his handmade one; three for the newest gaming video. The words by code, as today.
+The order was turned around on 31 Dec 2026 at the owner's word ("there is no meaning of just generating random thumbnail ... let's first research on that and make a solid foolproof plan"): first a trial by numbers, then the
+build of what won. The report he read: `D:/EditKaro/research/thumbnail-maker/REPORT-2026-12-31-what-gravity-lacks.md`; the tool research with every source: `local-models-2026-12-31.md` beside it (both on his computer).
 
-### Phase 2: no broken faces (for what is still laid in: a film's real stills, and anything he asks to be used as it is)
+### What the trials of 31 Dec 2026 showed (so nobody tries them again)
+About 40 pictures for one gaming video, the picture model of 0.3.0 (4 and 8 steps, one or two guide pictures, seven wordings):
+- **A place, an event, a body in a new pose:** good and realistic in 45 s. A guide picture of the place keeps the place.
+- **A known face: no.** The game's drawn key art as guide gave a cartoon stranger (he: "anime art style or cartoon ... thumbnail should express the game itself"); in-game pictures gave a soft lookalike.
+  "Change only his expression" on an official picture gave another man. Describing the face in words made it worse ("stubble" became a beard): say what changes, never what he looks like.
+- **The measure** (the face-match model of OpenCV's zoo, cosine): official pictures of one hero among themselves 0.78 to 0.81 (0.62 to 0.67 for a small tilted one); another character 0.36 to 0.38; the cartoon tries 0.22 to
+  0.36; the lookalikes 0.60 to 0.79; the real head set on a drawn body 0.92 to 0.95. A soft repaint over the finished picture: at strength 0.10 nothing changes, at 0.16 the face falls to 0.72, at 0.25 to 0.60. So no
+  repaint goes over a face.
+- **What worked:** the scene drawn without people; the same scene again with a stand-in whose head faces as the official picture does (hands on the head are fine); the official head set on (`headset`), with four changes
+  tried in a copy of the code: the shirt taken out of the head's cut-out by colour; a softer and higher fade at the jaw and at the sides; where the drawn body's fingers lie on the hair they stay in front of it; less
+  colour change for a small head in coloured light (it turned blue). Then 4 times bigger, words by code.
+- **A strict blind critic** gave the three 5, 5.5 and 4 of 10: the face sits like a mask (a line at the jaw, flat light), the mouth is shut where the pose shouts, the place was not the game's place, a bill without its
+  number, a head too small for a phone, a sign whose joke is its smallest line. It was "about 95 %" sure of the face. The owner: "All three are bad."
+
+### Phase 1: the trial night (numbers decide; nothing is built into Gravity yet)
+One window, opened in the Gravity folder. Everything in a trial folder on D; a tool is downloaded only after the owner's yes to its size and licence; one heavy job at a time.
+1. **`alike`** first (it is the ruler for everything after): `python run.py alike <official pictures> <picture>`: the biggest face of each picture against the official set; the pass mark comes from the official pictures
+   against each other, the "not him" side from other characters of the same game. A sheet side by side. Tests on made-up faces.
+2. **The test set, the same for every trial:** two game characters (five official in-game pictures each) and, when his posed photos are there, the owner (five photos). For each: "mouth open in shock", "brows up, eyes wide",
+   "a smirk", "head turned a little to the side".
+3. **Trial A, the face mover** (named in `private/sources.md`; free licence for code and weights once its face finder is one with a free licence too: check that first, it decides whether the trial may run).
+   Does it run on 4 GB, or on the processor in bearable time? For each face and feeling: the likeness number, the time, the picture. Pass: 95 of 100 by the gate and it looks alive, not bent.
+   Also tried: a game face (not a photo), a small face, a face with a hand near it.
+4. **Trial B, the quality lift,** two ways: a restoring model that the picture program already in use can run (free licence), and "fine detail only": the enhanced copy's fine texture laid over the original's shapes.
+   Pass: the likeness stays within the official pictures' own spread, and the skin looks better at full size.
+5. **Trial C, only if A fails:** the newer small picture model with guide pictures (several GB; ask first), the same test set.
+6. **The result:** `trial-report.md` in the trial folder: one table (way, likeness, seconds, picture, "use it" / "no"), what failed and why, and the way recommended for phase 2. Nothing passes: say so in the first line, and
+   name what is left (many real faces instead of a moved one; a picture service as his own step, with its price).
+
+### Phase 2: the real face with the right feeling (what won becomes Gravity)
+1. **The gate** (`alike` + a blind helper who gets only the two faces, no name, and answers "the same person? how sure, 0 to 100"). Both must pass; under 95 the try is dropped. Every known character in the picture gets
+   its sheet (`likeness-<who>.jpg`); the critic gets them.
+2. **`faces --game "<game>" "<character>"`:** official in-game pictures from the game maker's pages and the game's own picture pages, kept by game on D, each with its feeling (code: mouth open, brows, where it looks) and
+   its size. The look while playing decides; drawn key art is marked and never a face guide. `--place "<place>"`: the real place the same way. Never a frame of his stream.
+3. **The feeling for the idea:** the scene writer asks for a feeling; `faces` gives the real picture that has it; none: the mover makes it from the nearest one, behind the gate; never redrawn.
+4. **`headset` with the four changes above as its normal way,** and the head lit like the body: the side toward the scene's light brighter and in its colour, the same grain and sharpness as the drawn body. The stand-in
+   is drawn with its head as in the chosen picture, and the same size.
+5. **The scene writer** (the skill's step 2): one sentence of the idea; who, the pose, the feeling on each face; the one thing that tells the story and what must be readable on it (a number); what is behind (with the
+   place's guide picture); where the words go. `knowledge/scene-words.md` holds what worked and what failed.
+6. **The quality step** that won, behind the gate.
+7. **The critic** gets what the video is about (the title and two sentences) and answers one more question first: does this thumbnail suit this video, and is its promise kept? Its mark for "a professional channel would
+   upload it" is 9; `"min_score": 9.5` in settings: under it Gravity fixes what the critic named and builds again (`"max_fix_rounds": 3`); still under: one plain message with the best number reached and what is
+   missing, and nothing is shown unless he asks. The critic never gets the maker's reasons.
+8. **Real actors:** a film's real people are real stills, laid in with the guards of phase 3.
+9. **Three versions,** three ideas: with his face, without it, an experiment. No face photos yet: three without. After each video the YouTube test's result is asked for once and written into `knowledge/lessons.md`.
+10. **Proof:** the thumbnail of 28 Dec again, beside his handmade one; three for the newest gaming video that pass the mark.
+
+### Phase 3: no broken faces (for everything that is laid in: a real head, a film's real stills, anything he asks to be used as it is)
 1. **Cut first, enlarge after.** `cut` warns when a picture looks enlarged; `sharpen` takes a cut-out and enlarges picture and shape together. The skill says the order.
 2. **Two ways to cut, compared:** the general weights and the portrait or matting weights of the same model (MIT; research of 30 Dec). Ask before the download. Three photos of him and two game frames; keep what wins.
 3. **Guards** (`guards.py`, setting `"guards": true`), before the build and on the result:
@@ -114,7 +132,7 @@ that were in no frame. The hero's face was near, not exact: fine for a game's dr
 5. **The critic:** a cut head and a blurred face are a "must", and it gets a large crop of every face beside the sheet.
 6. **One real thumbnail with a film's stills** (the film review's, made again). Look at it at full size and at phone size.
 
-### Phase 3: vertical covers
+### Phase 4: vertical covers
 1. `"shape": "vertical"` in a recipe: 1080x1920 in the recipe's parts, saved at 2160x3840 as a JPG.
 2. Every place that thinks in 16:9 asks the shape: sizes by the shorter side, a line of words that would leave the frame gets smaller, the check's sheet (grid of a channel page at 3:4, search at 9:16, 1:1), the safe part
    (y 420 to 1500), no corner rule.
@@ -123,24 +141,28 @@ that were in no frame. The hero's face was near, not exact: fine for a game's dr
 5. `knowledge/vertical.md`: the table above, the habits, how little is proven.
 6. Two real covers from his own clips.
 
-### Phase 4: new layouts, fonts, the page
+### Phase 5: new layouts, fonts, the page
 1. The four stagings as recipes with two new layer kinds at most: `grey` (all but one layer) and `strips`.
 2. `*word*` colour, `fit`, the fonts with their licences; `"font"` in settings still wins.
 3. The page (`python run.py page <recipe>`): a small local page, a fixed key in the address as on EditKaro's watch page. Drag, size, mirror, words, brightness; the phone-size picture beside it; "Save" writes the recipe
    and builds. The page shows quick low-size builds of the real builder, so that what he sees is what he gets. Keyboard as in an editor, icons, few buttons.
 
 ## Tests
-- `tests/test_gravity.py` and a new `tests/test_guards.py`: made-up pictures (a drawn head with a bite, a blurred square, a photo that ends early), words that would run out of a vertical frame, every crop's safe part.
-- Old recipes build byte for byte the same with `"guards": false` and no shape.
-- Real pictures: only on his computer, on copies.
+- `tests/test_gravity.py`, a new `tests/test_alike.py` (made-up faces: the same face twice, a second face, a face repainted) and `tests/test_guards.py` (a drawn head with a bite, a blurred square, a photo that ends early),
+  words that would run out of a vertical frame, every crop's safe part.
+- Old recipes build byte for byte the same with every new switch off.
+- Real pictures: only on his computer, on copies. The tests never fetch from the internet.
 
 ## Docs to update
-README (what it does), `docs/usage.md`, `docs/recipes.md`, `docs/installation.md` (fonts, second weights), `knowledge/lessons.md` (28 Dec: his verdict, in his words), `knowledge/designer-rules.md` (a rule only with his yes), the skill, the critic, CHANGELOG.
+README (what it does, honestly: what it cannot do yet), `docs/usage.md`, `docs/recipes.md`, `docs/installation.md` (what a trial added), `docs/research.md` (the trials' numbers), `knowledge/lessons.md` (his verdicts of
+31 Dec, in his words), `knowledge/designer-rules.md` (rule 15 and 16 say "never drawn": now also "never repainted"; a rule only with his yes), the skill, the critic (the 9.5 mark, the fit to the video), CHANGELOG.
 
 ## Cost and risk
-- **Risk of phase 1:** the small model changes faces. A drawn game hero may look a little different from the game; for the owner himself only the trial of step 3 can say.
-- One window a phase. Heavy jobs: the cut-out (about a minute, processor) and the picture model (graphics card): never beside a stream edit.
+- **The risk of phase 1 is that nothing passes.** Then phase 2 is built on real faces alone (many official pictures, his posed photos with every feeling), and the report says so. It is still better than today.
+- A face mover bends a face; with a strong setting it looks rubbery. The gate measures "the same person", not "alive": the look at full size decides the second.
+- Licences: only tools whose code AND weights may be used by a channel that earns money. Checked before a download, written into `docs/research.md`.
+- One window a phase. Heavy jobs (the picture model, a trial tool: the graphics card; the cut-out: the processor) never beside a stream edit.
 - The head guard can be wrong with caps, helmets and long hair: then it asks the critic instead of stopping.
-- Without the face bank his face stays a talking face. The phase can still be built and tested.
+- Without his posed photos his own face cannot be tried. Phases 1 and 2 can still be built and proven on game characters.
 
 ## Changes while building
