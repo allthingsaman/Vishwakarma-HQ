@@ -1,4 +1,4 @@
-# Spec GR-002: No broken faces, covers for vertical videos, and a page to finish a thumbnail by hand
+# Spec GR-002: Gravity makes its own picture: no pasted photos, covers for vertical videos, and a page to finish by hand
 
 - **Written:** 2026-12-31
 - **Research last checked:** 2026-12-31
@@ -69,7 +69,28 @@ On the owner's computer only: `D:/EditKaro/research/thumbnail-maker/pictures/ver
 
 ## The plan
 
-### Phase 1: no broken faces
+### Phase 1: Gravity makes its own picture (the owner's wish of 31 Dec 2026; it comes first)
+What changes: until now a thumbnail was real pictures cut out and laid over each other (`compose.py`), and the picture model drew only places. Now the sources are the model's guide and the whole scene is drawn as one picture.
+The trial of 31 Dec: `scene --ref <a frame of the hero> --ref <a frame of the house>` with the words of a new scene gave a usable picture in 43 s (FLUX.2 klein 4B, 4 steps, 1280x720, the card's 4 GB): one light, a pose and a feeling
+that were in no frame. The hero's face was near, not exact: fine for a game's drawn artwork, not good enough for a real person.
+1. **The scene writer.** The skill's step 2 ends in a written scene for each of the three ideas: who, the pose, the feeling on each face, the one thing that tells the joke, what is behind, where the light comes from, where the
+   words will go (kept empty). `knowledge/scene-words.md`: how to word a scene for this model (what worked, what failed), filled from the trials.
+2. **`remake`** (new command, `model.py`): the written scene and up to the model's limit of guide pictures -> several tries with different seeds, at a size the card holds; a sheet of the tries; Claude chooses by looking.
+   Then `sharpen` to full size. The guide pictures are cropped first so that nothing unwanted is in them (a webcam circle, subtitles, the game's map).
+3. **The owner's face, three ways side by side on three scenes** (ask before a download; one heavy job at a time):
+   a. the model with his posed photo as a guide picture and the words of the new feeling and clothes;
+   b. the head-swap add-on for the same model (research of 30 Dec: MIT, his own face only);
+   c. today's `headset` + `blend`: his real head set over the drawn body, his true eyes, nose and mouth put back.
+   Measured: is it still him (the face-match model of OpenCV's zoo; the threshold from his own photos against each other), and looked at at full size. The best way becomes the usual one; the others stay as switches.
+   None good enough: say so, and research what is (a bigger model with the processor's help, a newer small one, a picture service he starts himself with a prompt Gravity writes: his handmade thumbnail of 28 Dec was made that way).
+   Never promise more than the trial showed.
+4. **Real actors:** rule 15 stays: a film's real people are real stills, laid in as today (with the guards of phase 2). Game and cartoon characters may be drawn new from their frames.
+5. **The three versions:** with his face, without it, and an experiment Gravity chooses (a format, a trend, a joke drawn as a real thing). `"versions"` in settings: `["without-face", "with-face", "experiment"]`; "trend" stays a
+   kind of experiment. No face photos yet: three without his face.
+6. **Its own rating:** every thumbnail gets a number out of 10 and what is weak, from the blind critic, never from the maker; the critic gets the owner's handmade thumbnail of 28 Dec as the mark for a 9.
+7. **Proof:** the thumbnail of 28 Dec again, beside his handmade one; three for the newest gaming video. The words by code, as today.
+
+### Phase 2: no broken faces (for what is still laid in: a film's real stills, and anything he asks to be used as it is)
 1. **Cut first, enlarge after.** `cut` warns when a picture looks enlarged; `sharpen` takes a cut-out and enlarges picture and shape together. The skill says the order.
 2. **Two ways to cut, compared:** the general weights and the portrait or matting weights of the same model (MIT; research of 30 Dec). Ask before the download. Three photos of him and two game frames; keep what wins.
 3. **Guards** (`guards.py`, setting `"guards": true`), before the build and on the result:
@@ -80,9 +101,9 @@ On the owner's computer only: `D:/EditKaro/research/thumbnail-maker/pictures/ver
    Measured on the thumbnail of 28 Dec (must be caught) and on the film thumbnails of 24 Dec (must pass).
 4. **The smoothing leaves hands alone** and is off for a photo that is soft already.
 5. **The critic:** a cut head and a blurred face are a "must", and it gets a large crop of every face beside the sheet.
-6. **Two real thumbnails:** the one of 28 Dec again, and three for the newest gaming video. Choose a frame in which the character is lit. Look at them at full size and at phone size.
+6. **One real thumbnail with a film's stills** (the film review's, made again). Look at it at full size and at phone size.
 
-### Phase 2: vertical covers
+### Phase 3: vertical covers
 1. `"shape": "vertical"` in a recipe: 1080x1920 in the recipe's parts, saved at 2160x3840 as a JPG.
 2. Every place that thinks in 16:9 asks the shape: sizes by the shorter side, a line of words that would leave the frame gets smaller, the check's sheet (grid of a channel page at 3:4, search at 9:16, 1:1), the safe part
    (y 420 to 1500), no corner rule.
@@ -91,7 +112,7 @@ On the owner's computer only: `D:/EditKaro/research/thumbnail-maker/pictures/ver
 5. `knowledge/vertical.md`: the table above, the habits, how little is proven.
 6. Two real covers from his own clips.
 
-### Phase 3: new layouts, fonts, the page
+### Phase 4: new layouts, fonts, the page
 1. The four stagings as recipes with two new layer kinds at most: `grey` (all but one layer) and `strips`.
 2. `*word*` colour, `fit`, the fonts with their licences; `"font"` in settings still wins.
 3. The page (`python run.py page <recipe>`): a small local page, a fixed key in the address as on EditKaro's watch page. Drag, size, mirror, words, brightness; the phone-size picture beside it; "Save" writes the recipe
@@ -106,6 +127,7 @@ On the owner's computer only: `D:/EditKaro/research/thumbnail-maker/pictures/ver
 README (what it does), `docs/usage.md`, `docs/recipes.md`, `docs/installation.md` (fonts, second weights), `knowledge/lessons.md` (28 Dec: his verdict, in his words), `knowledge/designer-rules.md` (a rule only with his yes), the skill, the critic, CHANGELOG.
 
 ## Cost and risk
+- **Risk of phase 1:** the small model changes faces. A drawn game hero may look a little different from the game; for the owner himself only the trial of step 3 can say.
 - One window a phase. Heavy jobs: the cut-out (about a minute, processor) and the picture model (graphics card): never beside a stream edit.
 - The head guard can be wrong with caps, helmets and long hair: then it asks the critic instead of stopping.
 - Without the face bank his face stays a talking face. The phase can still be built and tested.

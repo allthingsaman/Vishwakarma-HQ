@@ -33,7 +33,7 @@ finished thumbnail and texts go on to PostKaro.
 | ID | Task | Kind | Status |
 |---|---|---|---|
 | GR-001 | [A thumbnail, titles and a description that earn the click](tasks/pending/001-thumbnails-titles-descriptions/task.md) | feature | building (five phases; phase 4 is built, 30 Dec 2026; the first part of phases 2 and 3 on 24 Dec) |
-| GR-002 | [No broken faces, covers for vertical videos, and a page to finish a thumbnail by hand](tasks/pending/002-no-broken-faces-and-vertical-covers/task.md) | fix and feature | waiting for yes (three phases) |
+| GR-002 | [Gravity makes its own picture: no pasted photos, covers for vertical videos, and a page to finish by hand](tasks/pending/002-no-broken-faces-and-vertical-covers/task.md) | fix and feature | approved (31 Dec 2026; four phases) |
 
 GR-001 was written as EK-015 in EditKaro's list on 23 Dec 2026 and moved here on 24 Dec, when the owner asked for a
 tool of its own.
