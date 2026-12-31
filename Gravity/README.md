@@ -33,7 +33,7 @@ finished thumbnail and texts go on to PostKaro.
 | ID | Task | Kind | Status |
 |---|---|---|---|
 | GR-001 | [A thumbnail, titles and a description that earn the click](tasks/pending/001-thumbnails-titles-descriptions/task.md) | feature | building (five phases; phase 4 is built, 30 Dec 2026; the first part of phases 2 and 3 on 24 Dec) |
-| GR-002 | [Thumbnails at a designer's level: the real face with the right feeling, checked before you see it; then vertical covers and a page](tasks/pending/002-no-broken-faces-and-vertical-covers/task.md) | fix and feature | approved (31 Dec 2026; five phases; phase 1 = the trial night) |
+| GR-002 | [Thumbnails at a designer's level: the real face with the right feeling, checked before you see it; then vertical covers and a page](tasks/pending/002-no-broken-faces-and-vertical-covers/task.md) | fix and feature | approved (31 Dec 2026; five phases; phase 1 done the same day: [report](tasks/pending/002-no-broken-faces-and-vertical-covers/trial-report.md); phase 2 waits for the yes) |
 
 GR-001 was written as EK-015 in EditKaro's list on 23 Dec 2026 and moved here on 24 Dec, when the owner asked for a
 tool of its own.

@@ -166,3 +166,9 @@ README (what it does, honestly: what it cannot do yet), `docs/usage.md`, `docs/r
 - Without his posed photos his own face cannot be tried. Phases 1 and 2 can still be built and proven on game characters.
 
 ## Changes while building
+
+**Phase 1 (31 Dec 2026, [trial-report.md](trial-report.md)):**
+- The face mover got its feelings from a neutral stranger drawn by Gravity's own picture model (the difference between calm and the feeling), not from sliders or somebody's photos: stronger, and free of rights.
+- The gate has two numbers: to the picture a face was made from, and to the other real pictures. A strong feeling lowers the second one in real people too, so it says "look twice" instead of stopping.
+- The quality lift that won is used as "fine detail only": its fine texture over the original's shapes.
+- Trial C was not needed.
