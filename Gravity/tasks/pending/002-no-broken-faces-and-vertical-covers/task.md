@@ -158,7 +158,7 @@
   7 were designed; the others are single pictures of the clip, because the channel never uploaded a cover. (The three thumbnails of long videos that the critic marked were designed ones; that test stands.)
 - **The glow around a character on Shorts covers** should not have been left out: "not using on every thumbnail, but can use on where it looks good."
 
-### Phase 6: real covers as the model, and the glow (planned 1 Jan 2027, waits for his go-ahead)
+### Phase 6: real covers as the model, and the glow (his go-ahead on 1 Jan 2027; built the same morning, 0.9.0)
 1. **Only designed covers count.** A new collection of at least 50 covers that somebody made on purpose, gaming and film, from channels that upload their own. Snapshots go out of the comparison, and every rule that was learned
    from them is looked at again.
 2. **The glow, as a choice.** A soft light in the colour of the ground, all around ONE character who stands on a simple coloured ground. Never in a scene that should look like one real photo, never as a white sticker edge, and not
@@ -168,4 +168,19 @@
 
 Done when he has seen at least one cover from 8.5 on with real covers beside it, and has said where the glow looks good.
 
-**What keeps this task open:** phase 6, a thumbnail he would upload, and his real face with a strong feeling (the posed clip).
+**Result of phase 6 (1 Jan 2027, 0.9.0):**
+- **Only covers somebody made count now.** Of the 70 covers collected earlier only 7 were made by somebody. A cover stands beside ours only when it was looked at and named as designed; when none was named, none is shown and the check says so.
+- **99 designed covers are collected** (46 for games, 53 for films and entertainment, nearly all Indian), out of about 2,800 covers looked through. They are counted, not guessed. The old sentence "the best frame is an honest answer" is
+  taken back.
+- **What they have in common:** 3 words on a game's cover, 4 on a film's; the words in the top third (games) or in the middle (films); the largest face 27 to 29 % of the width. **Honest:** 38 of the 46 for games come from four channels
+  and 36 of the 53 for films from four others, and nothing proves that a habit brings views.
+- **The glow is there as a choice:** a soft light in the ground's own colour around one figure, on a ground of one colour with rays. 22 of the 99 have a glow or a line, 20 of them for games and 1 or 2 for films. A slider on the page;
+  it never comes by itself.
+- **The proof covers, and why their marks don't count:** a gaming cover with and without the glow and a film cover, three rounds. Fresh critics gave 7.5, 7.5 and 7.2, then 8.6, 8.0 and 7.0; the third round was stopped. All of it was
+  judged beside the 99 collected covers.
+- **The owner's word the same morning:** most of those 99 covers look made by a picture model, and nothing good comes from measuring against bad work. He is right, and it was known while building. So the counted habits above are no
+  model either.
+- **On hold since then.** He sends channels whose thumbnails he wants to be measured by, for long videos and for vertical ones. What stays from this phase: the slider for the glow, the ground of one colour, and the rule that only
+  covers somebody has looked at and named stand beside a new one.
+
+**What keeps this task open (on hold):** his example channels, then a cover or a thumbnail he would upload, and his real face with a strong feeling (the posed clip).

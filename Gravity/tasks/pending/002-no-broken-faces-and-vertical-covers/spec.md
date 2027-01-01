@@ -233,7 +233,7 @@ README (what it does, honestly: what it cannot do yet), `docs/usage.md`, `docs/r
 - **A blurred hand is told in two steps** on the sheet, "hand blurred" and "hand soft": near the mark the eye was not sure either. Fingertips at the frame's edge are not seen.
 - **Fonts:** three free ones with Hindi and English letters were found (Open Font License, 0.3 to 2.2 MB). A font alone is not enough: Hindi letters join and change places, which needs one more small free library. One yes for both.
 
-## Phase 6: real covers as the model, and the glow (1 Jan 2027, waits for the owner's go-ahead)
+## Phase 6: real covers as the model, and the glow (1 Jan 2027, built the same day)
 
 **What was wrong.** The sheets of 31 Dec were read as "what channels put out". 63 of the 70 vertical covers are frames the platform took by itself. Two things rest on them: the neighbours in `check` and on the page, and the
 finding "the best frame is an honest third answer". The no to the glow came from his word about his own cut-out in a realistic thumbnail (15 Dec) and was wrongly stretched over every kind of picture.
@@ -252,3 +252,13 @@ a wide weak one). On the seven designed covers of a big gaming channel: a narrow
 - The page: one slider for it.
 
 **Way back:** leave `"glow"` out; `"designed_only": false` shows every collected cover again.
+
+**Changes while building (phase 6):**
+- **Code does not decide what is designed.** A frame can carry a caption, a designed cover can be one photo with a word. Somebody looks at the numbered sheets and names the numbers (`channel <folder> --designed 2 5 6`).
+- **The large channels were the wrong place to look:** about 100 of them make nearly no covers. Most designed ones came from smaller channels, found through search pages. At most 10 covers of one channel.
+- **The ground is a backdrop with a `"colour"`,** no new kind of layer, so everything that works on a background works on it.
+- **The glow is two lights,** a narrow strong one and a wide weak one: one alone looks like a hard line or like fog.
+- **Refused:** white and grey, and a glow together with the light or the finish of "one picture" (a place's light comes from one side, a glow from all).
+- **The check has one line more** when a glow is used on a thumbnail or around more than one figure: it looks cheap there.
+- **The page hides its yellow frame while a slider is held:** it lay exactly on the edge where the glow is.
+- **The film cover has no glow.** Films hardly do it; their habit is two stills with a band of words.
