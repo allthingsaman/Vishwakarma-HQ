@@ -69,8 +69,9 @@ One commit per step. New settings follow `common.for_new` where they change a pi
 8. `tone` (in `fun.py`, read by the editor before anything is written): from the reader's marks and the strangers-free picture pass, two or three words for what the video lives from, with the lines that show it
    (`polish/fun/tone.json`). One of the fixed words is `adult`. The editor's input starts with it.
 9. The rule, rewritten in one place (`docs/knowledge/gaming.md`, then the skill and `fun.py`'s hint point at it): in a video whose tone is `adult`, and unless `"adult_humour": false`, EditKaro's own jokes, clips and
-   sounds may be cheeky and have a double meaning. Never, in any video: naked or explicit pictures, anything sexual with a child or a teenager, a real private person shown that way. The joke writer gives at least one idea
-   of three in the video's tone.
+   sounds are cheeky, have a double meaning or are controversial: they are looked for like every other good joke (his words with his yes, 1 Jan 2027: "don't treat them different like they are some taboo thing to add").
+   His three limits, in any video: nobody fully naked, nothing pornographic, nobody under 18 in such a way. What was out before for another reason stays out of what EditKaro adds by itself: a real person's death, a real child
+   who is hurt, hate against a religion or a caste. The joke writer gives at least one idea of three in the video's tone. Such a place is named for him on top of the storyboard, never weakened.
 10. The library: `funfetch.py` keeps `sexual` as a reason to leave a clip out only for explicit pictures; a cheeky clip gets the mark `adult` and is offered only to a video with that tone. The trend scout's line changes the
     same way. `lookfirst.py` names every such place on top of the storyboard, as for `double` today.
 11. `funmend` (in `fun.py`): `polish --check` compares with the build before. A meme or joke that went out without another thing within 8 seconds of its place = a NOTE that asks for one, or for the reason. The count

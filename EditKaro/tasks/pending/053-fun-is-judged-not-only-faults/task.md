@@ -1,11 +1,11 @@
 # EK-053: a gaming video is judged by whether it is fun, and its jokes fit the video's own tone
 
-- **Status:** waiting for yes
+- **Status:** building
 - **Project:** EditKaro
 - **Kind:** fix
 - **Size:** big (two phases, one window each)
 - **Asked:** 1 Jan 2027, in the chat: your review of the third video made from the stream of GTA 6, episode 2
-- **Approved:**
+- **Approved:** 1 Jan 2027, "with these changes, I am giving you a go ahead. I am approving EK053" (the changes: the last point under "What you want")
 - **Spec:** [spec.md](spec.md)
 
 ## What you want
@@ -17,6 +17,9 @@
 - "This is the video mainly based on dual meaning jokes and adult jokes ... I think you are ignoring adult and dual meaning jokes, so you have to be intelligent enough to understand that as well, and then use similar kind of
   clips or jokes based on that." "You have to be open-minded about double meaning jokes and adult clips as well, depending on the situation, because I am not making video for kids."
 - "For gaming video, we have to improvise on [the critic] ... the stranger gives 7.5 both times. So this stranger, we can give more priority here because 7.5 is not good. It should have to be 9.5."
+- **Added with your yes (1 Jan 2027):** "Look for the adult humor, double meaning jokes, and controversial thing. I said you to don't hold back in any of my project, because these things is not something to worry about. They are
+  opportunity ... if they can go viral. Don't treat them different like they are some taboo thing to add. We are not making videos for child ... But we keep a limit. We will not show fully naked things, pornographic content, a
+  person under 18 in exotic way ... these three is all boundaries we have to follow." And: "when it will be completed, I want you to edit this video again and give it to me."
 
 ## Why
 Looked up on 1 Jan 2027 in the code and in the video's own files:
@@ -45,8 +48,8 @@ Looked up on 1 Jan 2027 in the code and in the video's own files:
 
 **Phase 2: the writer**
 - **The video's tone is found first and written down** (what it lives from: here flirting and double meanings; in another one fear, or bad luck). Written jokes, clips and sounds are then chosen in that tone.
-- **Adult humour is used where the video is adult** (your words: not for kids, depending on the situation): double meanings, cheeky clips and sounds, also from EditKaro itself. What stays out, for every video: naked or
-  explicit pictures, and anything of that kind with somebody who is or looks under 18.
+- **Adult humour is looked for, not only allowed:** double meanings, cheeky clips and sounds and controversial jokes, also from EditKaro itself, treated like every other joke: the only question is whether it is funny here.
+  Your three limits, for every video: nobody fully naked, nothing pornographic, nobody under 18 in such a way.
 - **A fix never thins the video:** when a clip goes out in a round, its place gets another one or the reason why none fits. The count is told beside your earlier videos (no number as a rule).
 - **The game's voices are heard by themselves:** what was done by hand here becomes EditKaro's own step, and stronger: a line of the game that the story or a joke needs is as clear as your own voices, or it gets its words on
   screen.

@@ -78,7 +78,7 @@ EditKaro's.
 | EK-050 | [Moving graphics drawn on the graphics card](tasks/done/050-moving-graphics-on-the-card/task.md) | feature (speed) | done (31 Dec 2026: measured, no faster on the card, so nothing changes) |
 | EK-051 | [In a stream, good gameplay counts too, even when you are quiet](tasks/done/051-action-counts-too/task.md) | feature | done (29 Dec 2026) |
 | EK-052 | [A stream video's teaser shows its biggest moments, and its jokes are understood and as many as before](tasks/done/052-stream-teasers-and-jokes/task.md) | fix | done (31 Dec 2026) |
-| EK-053 | [A gaming video is judged by whether it is fun, and its jokes fit the video's own tone](tasks/pending/053-fun-is-judged-not-only-faults/task.md) | fix | waiting for yes (1 Jan 2027; two phases) |
+| EK-053 | [A gaming video is judged by whether it is fun, and its jokes fit the video's own tone](tasks/pending/053-fun-is-judged-not-only-faults/task.md) | fix | building (1 Jan 2027; two phases) |
 
 EK-001 to EK-007 came from the owner's review of a benchmark re-edit (15 Dec 2026). EK-008 and EK-009 were Claude's
 ideas, approved by the owner. EK-010 to EK-012 were the owner's ideas of 16 Dec 2026, built in phases, one window
