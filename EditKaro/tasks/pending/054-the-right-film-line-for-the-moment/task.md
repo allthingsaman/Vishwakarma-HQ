@@ -1,58 +1,61 @@
-# EK-054: the right film line for the moment, also when it is not in the library yet
+# EK-054: the right film line for the moment: a shelf for every kind of moment
 
 - **Status:** waiting for yes
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** big (two phases, one window each)
-- **Asked:** 1 Jan 2027, in the chat: your review of the video made again for EK-053
+- **Asked:** 1 Jan 2027, in the chat: your review of the video made again for EK-053, and your answers to the trial of the same day
 - **Approved:**
 - **Spec:** [spec.md](spec.md)
 
-## What you want
-- "The jokes were better than previous one, but ... still we can do better." The fun mark of 6.5 "is not above 9 ... and that's right, it should be above 9."
-- You named two moments and the film clip you would have put at each (which films: `private/notes.md`): the three of you staring with big eyes when she comes in, and all of you rushing to the door when she changes.
-  "Similarly, there are lots of funny clips which I can think of."
-- "You have to think on a broader way. Like, if you think that this thing can be funny, then you have to search for what makes this thing funnier than what is currently is, and what clips here we can put. Then you can query
-  the internet like you do for my movie reviews channel, but then ... it's like searching a pin in the desert, so it would be hard. So we have to find a way to handle these kind of thing."
-- "In future I want my complete editing, what I do right now, is handled by EditKaro."
-- "I want to present this video as 18 plus, so there should be 18 plus jokes ... its content will be amplified if we put this kind of jokes." Most of your viewers are around 24.
-- The new video is shorter than the one before, "and that's why it feels so fast".
+Written new on 1 Jan 2027 after the trial. The first plan (a helper invents lines for every moment, then searches) was not approved and is gone.
 
-## Why
-Looked up on 1 Jan 2027:
-- **The editor can only choose what is in the library.** It holds 440 clips. Neither of your two was in it, so nobody could have picked them, however well they fit.
-- **The idea is the hard part, not the search.** Tried the same day: searched by the words said in them, both of your clips came up in the first results, as short clips of 10 to 18 seconds. Searched by a description of
-  the scene, one of them did not come up at all. So it is no pin in the desert once somebody knows the line.
-- **Nobody is asked for the line.** The editor is shown the library and asked "which of these fits?". It is never asked the question you ask yourself: "which line from a film would a friend shout here?"
-- **A well-known clip alone is not funny** (EK-053: strangers laughed at 8 of 126). Your two are a different kind: the line says exactly what is seen on the screen at that second. That is the kind to look for.
-- **"Adult" is only on or off.** A video you call 18+ gets the same amount of such jokes as one that merely has a flirt in it.
+## What you want
+- "The jokes were better than previous one, but ... still we can do better." You named two moments and the film clip you would have put at each. "Similarly, there are lots of funny clips which I can think of."
+- "It's like searching a pin in the desert ... So we have to find a way to handle these kind of thing." In a film review the words narrow the search by themselves; "there we have a proper approach, but here we don't have."
+- "We need a foolproof logical plan for that", or else "it's better to use whatever we have already."
+- After the trial: more than one line can be good for a kind of moment ("the first three option is good. We can use all three for that kind of scenario"), "but this specific scenario, the first one which I picked will suit better."
+  "So you have to intelligently choose that yourself as well from future on, or if you want me to help you more, you could just ask me."
+- The gaming library gets the same care as the B-roll library: looked after every week, better copies replace worse ones.
+- "I want to present this video as 18 plus, so there should be 18 plus jokes." The video about 10 minutes: five felt too fast.
+
+## Why: what the trial showed (1 Jan 2027, one hour, ten scenes of one video)
+- **Two questions, not one.** Which lines suit this *kind* of moment (a shelf), and which of them suits *this scene* (the choice). The trial's page asked both with one button; your message took them apart.
+- **Shelves can be filled.** Searched by the words of the line, 54 of 63 lines came back as a clip with these words in it. Searched by the kind of moment: mostly junk. 16 of the 54 were thrown out after a look (wrong clip, a
+  remake, a child in it), so hearing alone is not enough.
+- **You found a clip you would use for 8 of the 10 scenes.** You ticked 13 of 38 clips: fewer than the half I had set as the mark for going on. A "No" meant "not for this scene", though, and for two kinds you said so
+  yourself.
+- **Lines from meme pages were better than my own ideas:** 7 of the 13 you answered were ticked, of mine 4 of 20.
+- **With shelves the choice works.** Fresh helpers that knew nothing of your answers chose for the same scenes. From a shelf, their first choice was one of yours in 6 and 7 of 8 scenes (by chance it would be 3 to 4), first or
+  second in all 8. From one pile of all 38 clips: first choice 4 and 3 of 8.
+- **Two things they can't do yet.** Where you said No to everything, they still took something (2 of 2). And your favourite for the first scene was named by none of the four: they joked about her, you joked about the three
+  of you staring. They had only read the scene, not seen your faces.
+- It is one video and ten scenes: enough to build on, not enough to promise a number.
 
 ## Done when
-**Phase 1: the line first, then the clip**
-- **For every funny moment somebody is asked for film lines, without seeing the library:** what is seen and said at that second goes in, and up to three lines come back, each with the film, who says it, the words, and why
-  it says what is on the screen. "None fits" is a good answer.
-- **Code fetches each line by its words,** listens whether these words are really said in what it found, cuts the clip to them, and keeps it in the library with the kind of moment it fits. Not found = said plainly; the
-  moment keeps its next best idea. Nothing is guessed.
-- **A clip you name is taken at once and remembered:** "2:40: <film>, <the line>" in the chat or on the watch page puts it there, and the library keeps it with that kind of moment, marked as your pick. The next video with
-  such a moment is offered it first.
-- **"This video is 18+":** then every flirty moment is looked at for an adult joke or clip, bolder than today, and the check counts them. Your three limits stay as they are.
-- **The proof, on the video of EK-053:** a fresh helper that was never told your two examples names lines for those two moments and for all others. You get the list. Done when you say of most moments "yes, one of these
-  I would have picked", and strangers laugh at such clips clearly more often than at the clips of before (8 of 126).
+**Phase 1: the shelves, the choice, and your help**
+- **About 30 kinds of moments** in plain words (staring, can't wait, hopes crushed, thrown out ...), each with its shelf of film lines. The trial's clips are the first ones on it. `python run.py fun --shelf "can't wait"` lists
+  one.
+- **Shelves are filled in the background, never while a video is edited:** from pages that publish such clips, found by the line's words, checked by ear, then looked at. Nothing with a child in it.
+- **For each funny moment the kind is named first, then the line is chosen for the scene:** by somebody who sees the pictures and your faces, and says who the line is about. "None" is a full answer. A clip that was in one of
+  your last videos steps back.
+- **When the choice is not clear, you are asked:** a small page with the scene and its two to four lines, one click each, and a box for a line of your own. Nothing waits for you: without an answer the first choice stays.
+- **Your answers are remembered the right way:** your pick comes first for scenes like it; "not here" never throws a line off its shelf; "never" does.
+- **A line you name is fetched and placed,** and stays on its shelf as yours.
+- **"This video is 18+"** makes every flirty moment look for an adult line first. Your three limits stay.
+- **The proof: the same video made again as 18+,** about 8 to 10 minutes, with the build-up and your reactions kept. Done when you would keep most of its film lines. The fun mark is measured and told, not promised.
 
-**Phase 2: a book of film lines, sorted by the moment they fit**
-- **A book of the lines people quote most,** from the comedy films and shows of the last 25 years (you can add films in one line), each with the kind of moment it fits (staring, can't wait, a lie, greed, thrown out,
-  scared, a plan that fails ...). Filled slowly in the background, each clip checked by ear, as the gaming library is filled today.
-- **`python run.py fun --book "staring"`** lists what it has for a kind of moment; the editor is shown the book's lines for each moment beside the fresh ideas.
-- **That video made again with all of it,** no shorter than its story needs, on the watch page with both marks.
+**Phase 2: the care (after your look at that video)**
+- **Every week, by itself:** the thinnest shelves get new lines, a clear copy replaces a poor one, lines used too often step back.
+- **Learning from other Indian gaming videos:** which line stands at which kind of moment. First tried on three videos; built only if that gives lines you would use.
 - EditKaro's tests pass, with new tests for each point (made-up examples).
 
 ## The way back
-- Settings: `"film_lines": false` = the editor chooses from the library alone, as today. `"adult_humour": true` instead of `"18+"` = as today. Clips fetched stay in the library; `library --memes --remove` takes them out.
-- Only videos begun after the build follow it.
+- `"film_shelves": false` = the editor chooses from the library as today. `"ask_film_lines": false` = never asked. `"adult_humour": true` = as today.
+- Clips stay in the library; `library --memes --remove` takes them out. Only videos begun after the build follow it.
 
 ## Not in this task
-- Film reviews and other kinds of video: unchanged.
-- Songs and music: the library has its own way for them (EK-041).
-- Thumbnails (on hold).
+- Film reviews and other kinds of video, songs and music, thumbnails: unchanged.
+- Searching the internet for one single moment while a video is edited (only for a line you name).
 
 ## Result
