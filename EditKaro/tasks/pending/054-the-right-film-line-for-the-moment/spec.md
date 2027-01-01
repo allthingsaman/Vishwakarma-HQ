@@ -100,3 +100,10 @@ One commit per step.
 ## Changes while building
 - **1 Jan 2027, at his approval:** the chooser answers per *beat*, not per moment: `at` (the second), `about` (the ones who look, the one looked at ...), `on_screen` (the webcam faces large, or the game), and a scene may carry two
   beats with two lines when their `about` differs. A line's own `about` on the shelf must agree with the beat's.
+- **The line and the faces on one picture** (his words at the approval: "with 3 of our faces"): a line about the ones who play can stand beside their webcam faces, large, on the side the one in the clip looks or points to (polish.json `"with_faces"`).
+  Not in the plan; built because the line he liked most only works when one sees whom it is about.
+- **A line may last 0.8 seconds.** His first choice for "hopes crushed" (1.7 seconds) was thrown out as too short before anybody listened to its words: a clip with words is measured by its words now, not by the length that was guessed.
+- **Film lines are not shown to the judge of the written jokes.** Two choosers decide them; a scene that has a line gets no written joke about the same thing.
+- **Most new lines come from the titles of pages that only publish such lines,** not from ideas that were thought up first (the trial's finding 4, now the way the shelves are filled).
+- **On autopilot the question stands on the watch page,** otherwise in the chat with the storyboard: one place, never two.
+- **The ten scenes of the trial were not run again on their own.** They stand among the scenes of the proof video, so the two choosers met them there; how that compares with his answers stands in the task's "Result".
