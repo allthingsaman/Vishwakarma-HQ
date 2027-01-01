@@ -1,6 +1,6 @@
 # EK-053: a gaming video is judged by whether it is fun, and its jokes fit the video's own tone
 
-- **Status:** building
+- **Status:** done (1 Jan 2027)
 - **Project:** EditKaro
 - **Kind:** fix
 - **Size:** big (two phases, one window each)
@@ -66,3 +66,20 @@ Looked up on 1 Jan 2027 in the code and in the video's own files:
 - Showing the finished video to real viewers and learning from what they did: that is SH-004, built.
 
 ## Result
+- **Two marks, told apart everywhere:** "clean edit" (the critic, as before) and "fun". Three fresh strangers with three tastes watch the video (one loves memes, one came for cheeky humour, one wants the story). For
+  every joke and clip they say one of four words (laughed, smiled, nothing, lost), and where they waited. Code adds that up; nobody gives a mark himself.
+- **The proof you asked for:** the new judges watched your refused video without being told anything. Of the five jokes you pointed at, they met four as you did; at the fifth all three smiled. Its fun mark was 4.1, and 5.8
+  for a video you liked. The old critic had given both 9.8 and 9.9.
+- **What the video lives from is written down first** (here flirting and double meanings), and jokes, clips and sounds are chosen for that. Cheeky jokes are jokes like any other, with your three limits. A shelf of 58 such
+  clips, songs and sounds is there; each one is used only after its pictures were looked at, and never one with a child in it.
+- **The game's voices are heard:** where nobody in the room talks, they are lifted by themselves (a line that lay 27 dB under your voices lies 5 dB under them now). A line you talk over is told to whoever writes the jokes, and its
+  words can stand on the picture.
+- **A joke that goes out leaves no hole unseen:** the check names the place, until something better stands there or a reason why not.
+- **Small things:** a clip can play only its last words; somebody cut out at the waist stands on the picture's lower edge.
+- **The way back,** one by one: `"fun_score": false`, `"strangers"`, `"adult_humour": false`, `"game_voice": "as recorded"`. Videos begun before stay as they are.
+- Built in 5fc4801 to 9dbfa79 on `develop` (local, not pushed). Tests: the whole suite on 9dbfa79 (1 Jan 2027): 123 files, 3,021 tests, none failed, 1 skipped.
+- **The video made again:** 5:13 instead of 9:25. Where the strangers waited is cut out, the game is louder and its key lines stand on the picture, and there are about two clips a minute instead of one.
+  - "Clean edit" 9.8. "Fun" 6.2 at the first look and **6.5 at the second** (the refused version: 4.1). **The goal of 9.5 is not reached.**
+  - The 6.5 was given before the last changes: 19 of the 25 weak places they named are cut out or changed since. Nobody has marked that last version; they look twice at most, and again only when he asks (`fun <project> --watch`).
+  - What they laughed at most: our own written jokes (18 of 66 looks), far more often than at a well-known clip (8 of 126). That stands in the guide and in what the editor reads now.
+- **Not tried:** judges that are another model than the one that writes. The research says a model is mild with its own kind of text; the four words and your own verdicts as the measure work against that, but not fully.

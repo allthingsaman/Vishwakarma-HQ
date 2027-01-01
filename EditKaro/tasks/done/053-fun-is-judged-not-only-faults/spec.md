@@ -99,3 +99,27 @@ One commit per step. New settings follow `common.for_new` where they change a pi
 - **Risk: three personas are theatre when one model plays all.** Step 5 measures it; if no persona agrees with him better than the plain stranger, keep one and spend the tokens on duels.
 
 ## Changes while building
+**The judges**
+- *Why the one stranger liked everything was found:* it read the editor's reason behind every joke and the reader's marks beside the lines. The strangers' input has neither, and the critic's has no reason any more for such a video.
+- *A judge who knows the verdict is no judge.* A helper started from a session reads that session's notes about you, and one line there said which videos you had liked. The strangers, the joke judge and the critic now start as a kind of helper that
+  reads no notes.
+- *Only what wants to make you laugh gets a word* (clips, written jokes, freezes, a funny title). Music, place titles, words and sounds are named only when they disturb.
+- *The jokes are an average,* so many weak ones never add up to a good mark.
+- *The scale was set by two finished videos* (this one, and one you had liked), once, before the new edit was made. With the first values the liked one got 3.6: the order was right, the scale of no use. What told the two apart was not how good the
+  average joke is (0.28 and 0.31) but how often somebody laughs and how long one waits. So "how often" became a part of its own.
+- *Two settings, not one:* `strangers` (how many at a time, in the mode table) and `fun_score` (on or off).
+- *`fun <project> --watch`, `--said`, `--agree` are new:* strangers for a finished video, your verdict on a joke or a clip, and how often they met it as you did.
+- *The joke judge has a second question:* does its own pick make it laugh? "Nothing" counts as none.
+- *Not tried:* one of the three on another model. All three ran on the same one.
+
+**The writer**
+- *The tone stands in a file of its own* (`fun <project> --tone`) and `polish --check` counts the jokes made of it.
+- *A cheeky set for the library* (72 clips, songs and sounds) came on top of the plan. Words alone let clips with children through, so each waits until its pictures were looked at once.
+
+**The game's voices**
+- *The game can't be taken out of the sound* (the streams are mono). It is lifted only where nobody in the room talks; a line under somebody's words goes on the picture as words.
+- *How far:* to 5 dB under the room. In the video you had watched the line before the slap lay 11 dB under, and you said too low; so more than 9 is called hard to hear.
+- *By itself wherever the sound is needed* (the saved video, the checks, DaVinci Resolve), so no step can be forgotten.
+- *A microphone on a track of its own:* then the track the video plays is measured.
+- **A well-known clip is not the better joke.** The plan said "a clip everybody knows mostly beats a written line". Measured on two versions of one video with six strangers: of 126 looks at clips 8 were a laugh and 75 nothing; of 66
+  looks at written jokes 18 were a laugh and 19 nothing. The hints for the editor say now what a clip needs: something nobody has said yet, never in front of the game's own punchline.
