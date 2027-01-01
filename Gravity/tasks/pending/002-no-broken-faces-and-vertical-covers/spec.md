@@ -51,7 +51,7 @@ The 14 first vertical videos of each of five channels, looked at as pictures (sh
 - a page with layers and a live look at phone size;
 - the kinds of hook with "the number or quote must be in the video" (Gravity's titles check does that already: use it for the words too).
 
-**Leave out:** a glowing outline around every figure and a flat red or purple ground (rules 13 and 14, the owner's no of 15 Dec); its cut-out model (weaker than Gravity's); ideas and backgrounds from an internet service.
+**Leave out:** a glowing outline around every figure and a flat red or purple ground (rules 13 and 14, the owner's no of 15 Dec; changed for Shorts covers on 1 Jan 2027, see phase 6); its cut-out model (weaker than Gravity's); ideas and backgrounds from an internet service.
 Copying a piece of its code instead of the idea: keep its MIT notice at the top of the file.
 
 ### The code today
@@ -232,3 +232,23 @@ README (what it does, honestly: what it cannot do yet), `docs/usage.md`, `docs/r
 - **`fit` got a box** (a width, or a width and a height) besides yes and no. Words never get larger by it.
 - **A blurred hand is told in two steps** on the sheet, "hand blurred" and "hand soft": near the mark the eye was not sure either. Fingertips at the frame's edge are not seen.
 - **Fonts:** three free ones with Hindi and English letters were found (Open Font License, 0.3 to 2.2 MB). A font alone is not enough: Hindi letters join and change places, which needs one more small free library. One yes for both.
+
+## Phase 6: real covers as the model, and the glow (1 Jan 2027, waits for the owner's go-ahead)
+
+**What was wrong.** The sheets of 31 Dec were read as "what channels put out". 63 of the 70 vertical covers are frames the platform took by itself. Two things rest on them: the neighbours in `check` and on the page, and the
+finding "the best frame is an honest third answer". The no to the glow came from his word about his own cut-out in a realistic thumbnail (15 Dec) and was wrongly stretched over every kind of picture.
+
+**What the friend's tool does** (looked at again): 5 of its 6 example covers have the glow. Always one figure, a ground of one colour with rays or haze, the glow in that colour (two soft shadows of the cut-out: a narrow strong one and
+a wide weak one). On the seven designed covers of a big gaming channel: a narrow coloured light on the edges, stronger on the side of the light, no even line.
+
+**Build**
+- `covers/` of a channel gets a `designed.json`: which pictures are designed (words that are not captions, a cut-out, a built ground). A helper looks at the sheet once; only those are neighbours and examples. No designed ones = the check
+  says so and shows none, never a snapshot.
+- A layer's `"glow"`: colour (`"ground"` = taken from the picture under it), width, strength; drawn from the cut-out's own alpha, under the figure. Off when it isn't named, so every recipe builds dot for dot as before.
+- A ground for it: one colour with depth (rays, haze), two covers in `recipes/`.
+- Where it may stand: one figure, a simple ground, a cover. In a scene built as one photo (`"one"`) the build refuses both together in one sentence.
+- The critic's page: a glow that belongs to a graphic cover is no fault; a white edge, or a glow in a realistic scene, stays one.
+- Rule 14 and "Never" in `designer-rules.md` get the exception (his yes to this phase is his yes to that sentence).
+- The page: one slider for it.
+
+**Way back:** leave `"glow"` out; `"designed_only": false` shows every collected cover again.

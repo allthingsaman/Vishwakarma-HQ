@@ -72,7 +72,7 @@
 - **Cutting your face photos out of the clip you record:** GR-001, phase 1. Built as soon as your clip is there.
 - **A cover on every clip in PostKaro by itself:** a shared task of ClipKaro, Gravity and PostKaro, written when the vertical covers are good.
 - **A picture service on the internet by itself.** Gravity stays on your computer. Whether a service may ever be a fallback for game pictures is your decision, asked once; your own photos never leave your computer by Gravity's hand.
-- **A glowing line around people** (you said no to it on 15 Dec).
+- **A glowing line around people** (you said no to it on 15 Dec). Changed on 1 Jan 2027: as a choice on Shorts covers, see phase 6.
 - **Tools whose licence forbids business use.** Your channel earns money.
 
 ## Result
@@ -150,4 +150,22 @@
   the four layouts.
 - **Open: the fonts.** No font was downloaded (that needs a yes), so Hindi letters cannot be written yet; the page says so.
 
-**What keeps this task open:** a thumbnail he would upload (his word on the page and on the mark), his real face with a strong feeling (the posed clip), and the fonts.
+**His word on 1 Jan 2027** (after looking at the pictures and the page):
+- The page: good, above all dragging the pieces. The thumbnails: "a little bit" good, "still we need to work on that".
+- **The mark: he sees a thumbnail from 8.5 on.** Done the same day (Gravity 0.8.1); 9.5 stays the goal, and under it the mark and what is missing stand beside the picture.
+- **No Hindi letters:** Hindi words in Roman letters. So no font is needed, and that point is closed.
+- **The covers of other channels that the page shows beside his are no real covers:** "just snapshot from their video ... You have to see the real thumbnails". He is right: of the 70 vertical covers collected on 31 Dec,
+  7 were designed; the others are single pictures of the clip, because the channel never uploaded a cover. (The three thumbnails of long videos that the critic marked were designed ones; that test stands.)
+- **The glow around a character on Shorts covers** should not have been left out: "not using on every thumbnail, but can use on where it looks good."
+
+### Phase 6: real covers as the model, and the glow (planned 1 Jan 2027, waits for his go-ahead)
+1. **Only designed covers count.** A new collection of at least 50 covers that somebody made on purpose, gaming and film, from channels that upload their own. Snapshots go out of the comparison, and every rule that was learned
+   from them is looked at again.
+2. **The glow, as a choice.** A soft light in the colour of the ground, all around ONE character who stands on a simple coloured ground. Never in a scene that should look like one real photo, never as a white sticker edge, and not
+   by itself on his own face. On the page it is one more slider.
+3. **With and without, side by side:** two covers of the same idea, a fresh critic that doesn't know which is which, and both for his eye.
+4. **The critic's marks held against designed covers,** mixed with Gravity's own, without saying which is which.
+
+Done when he has seen at least one cover from 8.5 on with real covers beside it, and has said where the glow looks good.
+
+**What keeps this task open:** phase 6, a thumbnail he would upload, and his real face with a strong feeling (the posed clip).
