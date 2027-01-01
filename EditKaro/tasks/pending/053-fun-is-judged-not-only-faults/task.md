@@ -1,0 +1,65 @@
+# EK-053: a gaming video is judged by whether it is fun, and its jokes fit the video's own tone
+
+- **Status:** waiting for yes
+- **Project:** EditKaro
+- **Kind:** fix
+- **Size:** big (two phases, one window each)
+- **Asked:** 1 Jan 2027, in the chat: your review of the third video made from the stream of GTA 6, episode 2
+- **Approved:**
+- **Spec:** [spec.md](spec.md)
+
+## What you want
+- "I don't say this video is live up to my expectation."
+- About the written jokes (five you pointed at, with pictures): "the way of showing is good, but the jokes itself is not so much up to the mark." One of them "I also have to look closely to understand", one is "very layman and
+  simple, doesn't make us laugh", and a clip with a character's name on it "doesn't make sense at all because the game sound is too low, so I didn't even hear what [she] was telling".
+- "I don't know how these jokes are passed because I have told you to put a critic on that. Now, what kind of logic you have put on critic that it's giving 9.8 ... in this video there are lots of weaknesses."
+- "You have uses less amount of clips."
+- "This is the video mainly based on dual meaning jokes and adult jokes ... I think you are ignoring adult and dual meaning jokes, so you have to be intelligent enough to understand that as well, and then use similar kind of
+  clips or jokes based on that." "You have to be open-minded about double meaning jokes and adult clips as well, depending on the situation, because I am not making video for kids."
+- "For gaming video, we have to improvise on [the critic] ... the stranger gives 7.5 both times. So this stranger, we can give more priority here because 7.5 is not good. It should have to be 9.5."
+
+## Why
+Looked up on 1 Jan 2027 in the code and in the video's own files:
+- **The 9.8 never meant "funny".** The critic is the same one as for a film review. It looks for faults (a cut inside a word, a card over a face, a clip that shows the wrong thing) and takes points off for each. No fault
+  left = about 10, also when no joke makes anybody laugh. It is a mark for "edited cleanly", shown as if it were a mark for the video.
+- **The stranger's 7.5 counted for nothing.** It is shown on the watch page, but no step waits for it: the rounds of fixes end when the critic's mark is reached. A video can be finished at 9.8 and 7.5.
+- **The stranger asks the wrong question of a joke.** It answers "does it fit this moment?" (`lands: true`), not "did I laugh?". Of your five, it called four fitting. A joke can fit and be flat.
+- **The stranger can't hear.** It reads pictures and words. So it can't notice that a character of the game is too quiet, and a joke that answers a line nobody heard passes.
+- **The writer, the judge and the stranger are the same head.** All of them are the same model as the one that wrote the jokes, so they share its taste. Research says such judges are mild with their own kind of text (spec).
+- **The writer kept away from what the video is about.** EditKaro's rule "what it adds itself is no sexual picture or sound" was read far too widely: every written joke was steered to the sink, the landlord and the rent,
+  although the scene, your own talk and your friends' laughing are all about flirting. The report even said so as if it were good.
+- **Fewer clips, counted:** 9 memes in 7.5 minutes (1.2 a minute). The videos you liked have 1.5 to 3.3 a minute. Three memes went out in this video's rounds of fixes because a stranger said so, and nothing came in their
+  place. Ten of the 21 written jokes are the same form (messages on a phone).
+- **The game's voices were lifted by hand for this video, and not enough:** you still could not hear the line before the clip.
+
+## Done when
+**Phase 1: the judges**
+- **A gaming video made to entertain has two marks, told apart:** "clean edit" (today's critic, unchanged) and **"fun"**. The fun mark is the one that decides, with your 9.5 as the goal; every place says which is which.
+- **The fun mark is added up by code from single answers,** as the critic's is, never one number a helper feels like: for every joke and clip "I laughed / I smiled / nothing / I didn't get it", for every stretch "I waited".
+- **Three strangers instead of one,** each fresh and with another taste (one of them came for exactly the cheeky humour of such a video). A joke that two of them meet with "nothing" or "didn't get it" goes out or is written
+  again; it is never kept because it "fits".
+- **They know what could not be heard:** code measures every line of the game that a joke leans on. Too quiet, or your own talk lies over it = the joke is marked before anybody judges it, and `polish --check` says so.
+- **Your own verdicts are the measure:** the five jokes of this review go into the list of jokes you refused, with your words. The proof that the new judges work: **on this very video, without being told, they call at least four
+  of your five weak, and its fun mark comes out clearly under the marks of the videos you liked.** If they don't, the phase is not done.
+- **An honest end:** when the rounds are over and the fun mark is under 9.5, the report says so in its first lines, with the weakest places. No mark is rounded up.
+
+**Phase 2: the writer**
+- **The video's tone is found first and written down** (what it lives from: here flirting and double meanings; in another one fear, or bad luck). Written jokes, clips and sounds are then chosen in that tone.
+- **Adult humour is used where the video is adult** (your words: not for kids, depending on the situation): double meanings, cheeky clips and sounds, also from EditKaro itself. What stays out, for every video: naked or
+  explicit pictures, and anything of that kind with somebody who is or looks under 18.
+- **A fix never thins the video:** when a clip goes out in a round, its place gets another one or the reason why none fits. The count is told beside your earlier videos (no number as a rule).
+- **The game's voices are heard by themselves:** what was done by hand here becomes EditKaro's own step, and stronger: a line of the game that the story or a joke needs is as clear as your own voices, or it gets its words on
+  screen.
+- **The third video of that stream gets its jokes and clips made again with all of this,** and stands on the watch page with both marks.
+- EditKaro's tests pass, with new tests for each point (made-up examples).
+
+## The way back
+- Settings: `"fun_score": false` = one mark as before, one stranger who only tells; `"adult_humour": false` = EditKaro adds nothing with a double meaning itself (your own words always stay); `"game_voice": "as recorded"`.
+- Only videos begun after the build follow it; the finished ones stay as they are.
+
+## Not in this task
+- The critic for film reviews and every other kind of video: unchanged.
+- Thumbnails (Gravity, on hold until your examples come).
+- Showing the finished video to real viewers and learning from what they did: that is SH-004, built.
+
+## Result
