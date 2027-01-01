@@ -62,3 +62,22 @@ Written new on 1 Jan 2027 after the trial. The first plan (a helper invents line
 - Searching the internet for one single moment while a video is edited (only for a line you name).
 
 ## Result
+
+**Phase 1 is built** (1 Jan 2027, on `develop`, not released; whether it is *done* you decide: would you keep most of the film lines of the video?).
+
+- 38 kinds of moments, each with its shelf; 564 clips stand on them, sorted once by helpers and looked at by pictures (297 from 25 shelves were on offer for this video). `fun --shelf` lists them.
+- Two fresh helpers see every funny scene with your faces beside it and choose: at 26 of 36 scenes both said the same, 10 were open. In all 8 scenes you had answered in the trial, they took a line you had ticked (not a
+  blind test: the shelf says what you picked before). About 2 minutes for both.
+- The open ones become a small question on the watch page. Nothing waits for it.
+- The same video was made again as 18+, and three test viewers watched it twice. What they teach:
+  - **A line that answers or accuses makes people laugh. A line that only says the same again gets nothing**, however famous the clip is.
+  - **A written joke that fits exactly beats a well-known clip.** The one all three laughed at most was a message from a neighbour.
+  - **After the story's last question is answered, they leave.** The first version went on for a minute after it, and all three were gone; now it ends there and all three stay.
+  - Their real faces beside a clip helped one time and not the next: no rule yet.
+- It is 7:49 long now (5 minutes before), with 9 film lines. The fun mark was measured on the version before the last repairs: 7.0 of 10 (6.5 before). Lowest: waiting, and only one of the three would send it to a friend.
+- Where test viewers and you disagree, your pick stays.
+
+**For phase 2, found on the way**
+- A line that is in the library already must not be fetched again under another name (45 doubles were put aside by hand).
+- A clip is checked for what its picture shows and for end cards, not only for its words (one famous line had only an ear in the picture).
+- The choosers hardly ever say "none" (1 of 36), although "none" is a full answer.
