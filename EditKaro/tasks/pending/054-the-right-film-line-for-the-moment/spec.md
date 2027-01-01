@@ -98,3 +98,5 @@ One commit per step.
 - **Stop rule:** when he would keep fewer than half of the film lines in the proof video, phase 2 is not built and we talk first.
 
 ## Changes while building
+- **1 Jan 2027, at his approval:** the chooser answers per *beat*, not per moment: `at` (the second), `about` (the ones who look, the one looked at ...), `on_screen` (the webcam faces large, or the game), and a scene may carry two
+  beats with two lines when their `about` differs. A line's own `about` on the shelf must agree with the beat's.
