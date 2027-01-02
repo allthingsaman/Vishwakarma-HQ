@@ -1,6 +1,6 @@
 # EK-054: the right film line for the moment: a shelf for every kind of moment
 
-- **Status:** approved
+- **Status:** approved; phase 1 done (the owner keeps the video as it is, 2 Jan 2027); phase 2 to come
 - **Project:** EditKaro
 - **Kind:** feature
 - **Size:** big (two phases, one window each)
@@ -63,7 +63,8 @@ Written new on 1 Jan 2027 after the trial. The first plan (a helper invents line
 
 ## Result
 
-**Phase 1 is built** (1 Jan 2027, on `develop`, not released; whether it is *done* you decide: would you keep most of the film lines of the video?).
+**Phase 1 is done** (built 1 Jan 2027, on `develop`, not released). Your look on 2 Jan 2027: "It's look good and better than the all previous edits of that topic. So I will upload it and finalize that." All nine film lines stay, so phase 2 may be
+built. And: "editing this is a subjective thing ... maybe I want some other things there which is funny for me. So if that's the case, then I will just say you."
 
 - 38 kinds of moments, each with its shelf; 564 clips stand on them, sorted once by helpers and looked at by pictures (297 from 25 shelves were on offer for this video). `fun --shelf` lists them.
 - Two fresh helpers see every funny scene with your faces beside it and choose: at 26 of 36 scenes both said the same, 10 were open. In all 8 scenes you had answered in the trial, they took a line you had ticked (not a

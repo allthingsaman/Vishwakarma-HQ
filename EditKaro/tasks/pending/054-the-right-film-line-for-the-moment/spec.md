@@ -8,6 +8,18 @@ Read [task.md](task.md) first: it says what is wanted. This spec says how.
 It is a plan, not a contract: if you find a better way while building, take it and write it under "Changes while
 building", with why. A change to *what* the task does (not *how*) needs the owner's yes first.
 
+## Start here: phase 2 (a fresh window)
+Phase 1 is done and its video is accepted (2 Jan 2027). What is left:
+1. Read [NEXT.md](../../../../NEXT.md), "Rules for every window", then the task's "Result" and "For phase 2, found on the way". Work in your own copy of the code (`ek-054-2`). You may use the graphics card.
+2. Build steps 9 and 10 of the plan, in this order, a commit after each:
+   - **No doubles:** before a line is fetched, its words are compared with the words of every clip on the shelves (45 doubles were put aside by hand in phase 1).
+   - **The look at a clip** also says what its picture shows (an ear, a wall, somebody's back) and whether an end card or a site's sign lies over it; code then shortens it or looks for a better copy.
+   - **The weekly care** in `funfresh.py`: the shelves with the fewest usable lines first, a clear copy for a poor one, lines used too often step back. Nothing of it runs while a video is edited.
+   - **"None" as an answer:** the choosers said it once in 36 scenes. Try one change of their text on the scenes of the accepted video, and keep it only when it takes away weak lines and no good one.
+   - **Learning from other videos:** three public gaming videos in Hindi, watched by link with the owner's free keys. He gets one page: which line stands at which kind of moment. Built on only after his look.
+3. Downloads: short clips through EditKaro's own fetching are approved (under 300 MB for the trial). Stop when drive D has less than 40 GB free.
+4. What he likes and his limits: `private/notes.md` in this folder (on this laptop only). Never tell them to a helper that judges.
+
 ## Step 0: research again (always, before any code)
 Tools change from week to week, and this spec may be older than the newest ones.
 1. Search online for anything newer, better or simpler than what this spec picked since "Research last checked":

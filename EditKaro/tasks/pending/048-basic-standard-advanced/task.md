@@ -1,6 +1,6 @@
 # EK-048: Three modes: basic, standard and advanced
 
-- **Status:** approved; phase 1 built (30 Dec 2026), phase 2 to come
+- **Status:** approved; phase 1 built (30 Dec 2026); phase 2 to come, in two windows: 2a the guides, 2b the measuring (needs a new recording of yours)
 - **Project:** EditKaro
 - **Kind:** feature and docs
 - **Size:** big (two phases, one window each)

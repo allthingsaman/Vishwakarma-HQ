@@ -8,6 +8,13 @@ Read [task.md](task.md) first: it says what is wanted. This spec says how.
 It is a plan, not a contract: if you find a better way while building, take it and write it under "Changes while
 building", with why. A change to *what* the task does (not *how*) needs the owner's yes first.
 
+## Start here: phase 2, the advert (a fresh window)
+1. Read [NEXT.md](../../../../NEXT.md), "Rules for every window", and the task's "Result" (phase 1: the voice, is built). Work in your own copy of the code (`ek-047-2`).
+2. Build steps 9 to 17 of the plan. **Nothing waits for the owner's recording:** build and try it with the ready voice Jahnavi. When his own voice is there (`python run.py myvoice` says so), the proof is made with it.
+3. The proof is one advert of 30 to 60 seconds for the public Vishwakarma website, on the watch page, not posted. Tone: professional, light humour, nothing against a god image or a belief.
+4. The graphics card is needed for the voice only (half a minute a line): look into `NOW.md` first.
+5. The voice tool and the voices lie in `D:/EditKaro/tools/voice`, `maya-src` and `maya-m`: read and use them, change and delete nothing there. No voice file ever goes into a repo or to a service.
+
 ## Step 0: research again (always, before any code)
 1. Search online for a newer or better voice model for Hindi and Hinglish that copies a voice, may be used for adverts, and runs on 4 GB. One to try beside today's:
    [svara-TTS, its voice-copying beta](https://huggingface.co/kenpath/svara-tts-voiceclone-beta) (Apache-2.0, about 10 s of voice, marks for feelings; its need for memory is not published).

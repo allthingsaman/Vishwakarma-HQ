@@ -8,6 +8,20 @@ Read [task.md](task.md) first: it says what is wanted. This spec says how.
 It is a plan, not a contract: if you find a better way while building, take it and write it under "Changes while
 building", with why. A change to *what* the task does (not *how*) needs the owner's yes first.
 
+## Start here: phase 2 (two fresh windows)
+Read [NEXT.md](../../../../NEXT.md), "Rules for every window", and the task's "Result" with "What phase 2 needs".
+
+**2a, the guides** (no graphics card, nothing needed from the owner; best after EK-054 phase 2 and EK-055 are joined): steps 9 to 11 of the plan, without the numbers.
+- Work in your own copy of the code (`ek-048-2a`).
+- Every page of `docs/` is read against what the program does now, page by page; `tests/test_docs*.py` finds wrong commands, not wrong sentences. What was built since 2.5.0 stands in `CHANGELOG.md`, "Unreleased".
+- `docs/modes.md` is written with the table from the code. Where a measured number belongs, the page says "not measured yet".
+- One fresh helper at the end reads README, `docs/modes.md` and BE-SMART-USER.md as somebody who never saw EditKaro, and says what it did not understand.
+
+**2b, the measuring** (the graphics card, 7 to 9 hours): step 8.
+- **The recording is a new one of the owner's, about 10 minutes, with films named in it.** Never a finished video edited again only as a test (his rule): the advanced version is the video he posts, standard and basic are made beside it from the same clean cut.
+- The short piece of a stream: 20 minutes of a stream recorded after 2 January 2027. None there: left out, and the pages say so.
+- Time from `timing`, tokens from `D:/EditKaro/tools/night/used.py "<start>"` (one window at a time, or the numbers mix). Then the numbers go into the pages of 2a.
+
 ## Step 0: research again (always, before any code)
 1. Check that the switches and the measured numbers below still hold.
 2. Read how ClipKaro's three modes are written (its README, "Three modes", and its `docs/usage.md`): the two apps use the same words.

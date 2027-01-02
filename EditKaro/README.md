@@ -73,13 +73,14 @@ EditKaro's.
 | EK-045 | [Humour that stays current in gaming videos](tasks/done/045-humour-that-stays-current/task.md) | feature | done (31 Dec 2026) |
 | EK-046 | [More than one video from a stream, only when it is really there](tasks/done/046-more-videos-from-one-stream/task.md) | feature | done (29 Dec 2026) |
 | EK-047 | [An advert for your website, app or product, in your own voice](tasks/pending/047-adverts-in-your-own-voice/task.md) | feature | approved; phase 1 built (31 Dec 2026), waits for his recording; phase 2 to come |
-| EK-048 | [Three modes: basic, standard and advanced](tasks/pending/048-basic-standard-advanced/task.md) | feature and docs | approved; phase 1 built (30 Dec 2026), phase 2 to come |
+| EK-048 | [Three modes: basic, standard and advanced](tasks/pending/048-basic-standard-advanced/task.md) | feature and docs | approved; phase 1 built (30 Dec 2026); phase 2 in two windows: the guides, then the measuring |
 | EK-049 | [The gaming library comes with your first gaming video, not before](tasks/done/049-gaming-library-only-for-gamers/task.md) | feature | done (29 Dec 2026) |
 | EK-050 | [Moving graphics drawn on the graphics card](tasks/done/050-moving-graphics-on-the-card/task.md) | feature (speed) | done (31 Dec 2026: measured, no faster on the card, so nothing changes) |
 | EK-051 | [In a stream, good gameplay counts too, even when you are quiet](tasks/done/051-action-counts-too/task.md) | feature | done (29 Dec 2026) |
 | EK-052 | [A stream video's teaser shows its biggest moments, and its jokes are understood and as many as before](tasks/done/052-stream-teasers-and-jokes/task.md) | fix | done (31 Dec 2026) |
 | EK-053 | [A gaming video is judged by whether it is fun, and its jokes fit the video's own tone](tasks/done/053-fun-is-judged-not-only-faults/task.md) | fix | done (1 Jan 2027) |
-| EK-054 | [The right film line for the moment: a shelf for every kind of moment](tasks/pending/054-the-right-film-line-for-the-moment/task.md) | feature | approved (1 Jan 2027; written new after the trial; two phases) |
+| EK-054 | [The right film line for the moment: a shelf for every kind of moment](tasks/pending/054-the-right-film-line-for-the-moment/task.md) | feature | approved; phase 1 done (2 Jan 2027, the owner keeps its video), phase 2 to come |
+| EK-055 | [Eight small faults from the last stream videos](tasks/pending/055-small-faults-from-the-last-videos/task.md) | fix | waiting for yes |
 
 EK-001 to EK-007 came from the owner's review of a benchmark re-edit (15 Dec 2026). EK-008 and EK-009 were Claude's
 ideas, approved by the owner. EK-010 to EK-012 were the owner's ideas of 16 Dec 2026, built in phases, one window
@@ -88,6 +89,10 @@ here. EK-016 to EK-021 came from his full edit of a film review (22-23 Dec 2026)
 EditKaro noted for itself during that edit. EK-022 to EK-029 came from a talk with the owner on 25 Dec 2026 about what
 EditKaro should do next. EK-032 to EK-039 are what was left on 26 Dec 2026, when the owner asked what could still be better: the urgent things were
 done at once, the rest became tasks. EK-040 is his wish of the same evening, for the videos from his live streams.
+
+## What comes next (2 January 2027)
+
+The order, what may run side by side, and a text to paste into a fresh window for each piece: [NEXT.md](../NEXT.md).
 
 ## Build order (EK-045 to EK-049, SH-004)
 
